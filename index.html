@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anggaran Hidup Sederhana — Simpel</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 16px 12px 48px; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f2f5f1; color: #16221b; }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 4px 0 2px; }
+  h2 { font-size: 17px; margin: 0 0 10px; }
+  .sub { color: #59695f; margin: 0 0 16px; }
+  .card { background: #fff; border: 1px solid #d9e3dc; border-radius: 14px; padding: 16px; margin: 0 0 12px; }
+  .big { font-size: 34px; font-weight: 700; line-height: 1.15; }
+  .big small { font-size: 15px; font-weight: 500; color: #59695f; }
+  .muted { color: #59695f; }
+  .pill { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+  .ok { background: #dcefe4; color: #14532d; }
+  .warn { background: #fbecd2; color: #7c4a03; }
+  .bad { background: #f9dedb; color: #7f1d1d; }
+  .card.alert { border-color: #e5a3a0; background: #fdf3f2; }
+  .bar { height: 10px; background: #e7eee8; border-radius: 999px; overflow: hidden; margin: 8px 0 4px; }
+  .bar > i { display: block; height: 100%; background: #1c7650; border-radius: 999px; }
+  .bar > i.over { background: #b3261e; }
+  .bar > i.full { background: #1c7650; }
+  .row { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid #e7eee8; }
+  .row:first-of-type { border-top: 0; }
+  .row b { white-space: nowrap; }
+  .in { color: #14532d; }
+  .out { color: #7f1d1d; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin: 4px 0; }
+  details { border-top: 1px solid #e7eee8; padding: 8px 0; }
+  details:first-of-type { border-top: 0; }
+  summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "›"; color: #59695f; }
+  details[open ] summary::after { content: "⌄"; }
+  .tx { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; font-size: 14px; }
+  .tx span:first-child { color: #33413a; }
+  .tx b { white-space: nowrap; font-weight: 600; }
+  form.add { display: grid; gap: 8px; }
+  form.add .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  input, select, button { font: inherit; padding: 10px; border: 1px solid #cbd8cf; border-radius: 10px; background: #fff; color: inherit; width: 100%; }
+  button { background: #1c7650; color: #fff; border: 0; font-weight: 700; cursor: pointer; }
+  button.ghost { background: #e7eee8; color: #16221b; }
+  .note { font-size: 13px; color: #59695f; }
+  footer { font-size: 13px; color: #59695f; margin-top: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Anggaran Hidup Sederhana</h1>
+  <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data per 6 Des 2026 &middot; Hari ke-12 dari 30, sisa 18 hari</p>
+
+  <section class="card alert" id="status-card">
+    <span class="pill bad" id="status-pill">LEWAT ANGGARAN</span>
+    <div class="big" style="margin-top:10px"><span id="out-total">Rp16,58 jt</span> <small>dari <span id="budget-total">Rp14,17 jt</span></small></div>
+    <p style="margin:8px 0 0">Lewat <b id="over-amount">Rp2,41 jt</b>. Penyebabnya satu: Lain-lain sudah lewat jauh dari jatahnya.</p>
+  </section>
+
+  <section class="card">
+    <h2>Uang yang tersisa</h2>
+    <div class="big" id="cash-left">Rp2,25 jt</div>
+    <p style="margin:8px 0 0">Artinya <b id="per-day">Rp124.917 / hari</b> untuk 18 hari ke depan, untuk semua kebutuhan.</p>
+    <p style="margin:8px 0 0">Jatah tabungan bulan ini <b>Rp4,66 jt</b>, tapi baru disetor <b>Rp0</b> — dan uang tersisa tidak cukup untuk menutupnya. Kurang <b id="save-short">Rp2,41 jt</b>. Jadi: tahan dulu pengeluaran Lain-lain, kalau tidak, tabungan bulan ini tidak bisa penuh.</p>
+  </section>
+
+  <section class="card">
+    <h2>Per pos — cuma 3 pos</h2>
+    <div id="pos-list"></div>
+    <p class="note" style="margin:10px 0 0">Pokok = kebutuhan pokok, termasuk transfer ke Ermila Mutia Rp7,05 jt. Cicilan = tagihan kartu BRI + BNI yang dibayar 25 Nov.</p>
+  </section>
+
+  <section class="card">
+    <h2>Tabungan</h2>
+    <div id="goals-list"></div>
+    <p style="margin:10px 0 0">Setoran bulan ini: <b>Rp0</b>. Setoran terakhir dana darurat Rp2.000.000 pada 21 Nov via BSI.</p>
+  </section>
+
+  <section class="card">
+    <h2>Cicilan — sisa Rp4,18 jt</h2>
+    <p style="margin:0">Total cicilan Rp13,36 jt, sudah lunas Rp9,18 jt. Selesai <b>Apr 2027</b>.</p>
+    <ul style="margin-top:8px">
+      <li>Rp2,80 jt — lunas Des 2026</li>
+      <li>Rp1,38 jt — lunas Apr 2027</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Rencana singkat</h2>
+    <ul>
+      <li><b>Fase 1 — Nov 2026–Apr 2027:</b> selesaikan cicilan, lalu isi dana darurat.</li>
+      <li><b>Fase 2 — Mei–Des 2027:</b> mulai dana kuliah anak Rp800 rb/bulan, dana darurat ke Rp50 jt, mulai investasi pensiun.</li>
+      <li><b>Fase 3 — 2028–2031:</b> investasi pensiun Rp6–8 jt/bulan, target Rp450 jt.</li>
+      <li><b>Fase 4 — 2032–2046:</b> terus investasi, pensiun umur 55 dengan Rp2,55 miliar.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Transaksi 25 Nov – 6 Des 2026</h2>
+    <p class="muted" style="margin-top:0"><span id="tx-count">63</span> catatan &middot; Pemasukan <span class="in" id="tx-in">Rp18,82 jt</span> &middot; Pengeluaran <span class="out" id="tx-out">Rp16,58 jt</span></p>
+
+    <form class="add" id="add-form">
+      <div class="grid">
+        <label>Tanggal<br><input type="date" id="f-tgl" value="2026-12-06" required></label>
+        <label>Jumlah (Rp)<br><input type="number" id="f-jml" min="1" placeholder="mis. 50000" required></label>
+      </div>
+      <label>Keterangan<br><input type="text" id="f-cat" maxlength="80" placeholder="mis. QRIS Warung makan" required></label>
+      <div class="grid">
+        <label>Pos<br><select id="f-pos">
+          <option value="lain">Lain-lain</option>
+          <option value="pokok">Kebutuhan pokok</option>
+          <option value="cicilan">Cicilan</option>
+          <option value="bonus">Pemasukan</option>
+        </select></label>
+        <label>&nbsp;<br><button type="submit">+ Catat</button></label>
+      </div>
+      <p class="note" style="margin:0">Catatan baru tersimpan di HP ini saja (bukan di file ini dan bukan di artifact Claude). Untuk menyimpan permanen, tambahkan barisnya ke daftar <code>TX</code> di dalam file ini.</p>
+      <button type="button" class="ghost" id="reset-btn">Hapus catatan tambahan di HP ini</button>
+    </form>
+
+    <div id="tx-list" style="margin-top:12px"></div>
+  </section>
+
+  <footer>
+    Versi sederhana dari artifact Claude “Anggaran Hidup Sederhana”. Angka di sini dihitung dari daftar transaksi di dalam file ini, jadi totalnya sama dengan artifact lama per 6 Des 2026. File ini berdiri sendiri: tidak perlu login Claude, tidak perlu internet, dan tidak mengubah artifact lama.
+  </footer>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // ---------- data (satu-satunya sumber angka; semua total dihitung dari sini) ----------
+  // tgl, pos: pokok | lain | cicilan | gaji | bonus, jumlah: + masuk, - keluar
+  var TX = [
+    ["2026-11-25","gaji",17779866,"Gaji"],
+    ["2026-11-25","bonus",45000,"PT Espay — pemasukan lain"],
+    ["2026-11-25","lain",-77000,"Top Up DANA 081283550679"],
+    ["2026-11-25","lain",-89200,"QRIS Alfamart Raya Banjarmasin"],
+    ["2026-11-25","lain",-56400,"QRIS Premium Laundry Express"],
+    ["2026-11-25","lain",-78000,"QRIS PT Aksara Komunitas Kita"],
+    ["2026-11-25","lain",-101000,"Transfer BNI Koperasi Pegawai"],
+    ["2026-11-25","lain",-2000,"Biaya BNI"],
+    ["2026-11-25","lain",-110000,"Lainnya BNI"],
+    ["2026-11-25","lain",-8000,"QRIS Bubur Ayam Kiky"],
+    ["2026-11-25","cicilan",-3286736,"Tokopedia VA — tagihan kartu BRI"],
+    ["2026-11-25","cicilan",-879848,"Pembayaran Kartu Kredit BNI"],
+    ["2026-11-25","pokok",-1050000,"Transfer BSI ke Ermila Mutia"],
+    ["2026-11-25","pokok",-6000000,"Transfer ke Ermila Mutia"],
+    ["2026-11-25","lain",-6500,"Biaya Transfer Antarbank"],
+    ["2026-11-26","lain",-300000,"Tarik Tunai ATM MM Ratih"],
+    ["2026-11-27","lain",-41300,"QRIS Alfagift Tangerang"],
+    ["2026-11-28","lain",-150000,"Tarik Tunai ATM Belitung Laut"],
+    ["2026-11-28","lain",-32448,"QRIS RS Suaka Insan Banjarmasin"],
+    ["2026-11-28","lain",-115100,"QRIS Alfagift Tangerang"],
+    ["2026-11-29","lain",-25196,"QRIS Trakteer.id"],
+    ["2026-11-29","lain",-50000,"Top Up GoPay 6281283550679"],
+    ["2026-11-29","lain",-1000,"Biaya Top Up GoPay"],
+    ["2026-11-30","lain",-11000,"Biaya Admin Rekening"],
+    ["2026-11-30","lain",-10000,"Biaya Admin Kartu"],
+    ["2026-11-30","lain",-20000,"Top Up GoPay 6281283550679"],
+    ["2026-11-30","lain",-1000,"Biaya Top Up GoPay"],
+    ["2026-11-30","lain",-69000,"QRIS Warung Mama Fachry"],
+    ["2026-11-30","lain",-17000,"Lainnya QK DBDB"],
+    ["2026-11-30","lain",-10000,"QRIS Kantin Dapur Kita"],
+    ["2026-11-30","lain",-7000,"QRIS JJ Canteen"],
+    ["2026-11-30","lain",-15000,"QRIS Kantin Dapur Kita"],
+    ["2026-12-01","bonus",1000000,"Transfer masuk dari Ermila Mutia"],
+    ["2026-12-01","lain",-266766,"Tokopedia Virtual Account"],
+    ["2026-12-01","lain",-810509,"Tokopedia Virtual Account"],
+    ["2026-12-01","lain",-152500,"Tokopedia Virtual Account"],
+    ["2026-12-01","lain",-1000000,"Tarik Tunai ATM Depo Gemilang 2"],
+    ["2026-12-01","lain",-38400,"QRIS Premium Laundry Express"],
+    ["2026-12-01","lain",-5000,"QRIS Kantin Dapur Kita"],
+    ["2026-12-01","lain",-8000,"QRIS JJ Canteen"],
+    ["2026-12-02","lain",-25196,"QRIS Trakteer.id"],
+    ["2026-12-02","lain",-12500,"QRIS Peruri"],
+    ["2026-12-02","lain",-63495,"QRIS Alfagift Tangerang"],
+    ["2026-12-02","lain",-104000,"QRIS Kopi Kenangan"],
+    ["2026-12-02","lain",-100000,"Tarik Tunai ATM MM Ratih"],
+    ["2026-12-02","lain",-2500,"Biaya Transfer BI-FAST"],
+    ["2026-12-02","lain",-43933,"Transfer BTPN — Muhammad Rendy Faisal"],
+    ["2026-12-02","lain",-50000,"Top Up DANA 081283550679"],
+    ["2026-12-03","lain",-41400,"QRIS Martplus Belitung"],
+    ["2026-12-03","lain",-113000,"QRIS Solaris Food"],
+    ["2026-12-03","lain",-12500,"QRIS Peruri"],
+    ["2026-12-03","lain",-86000,"QRIS Shopee Indonesia"],
+    ["2026-12-04","lain",-62400,"QRIS Premium Laundry Express"],
+    ["2026-12-04","lain",-100000,"Tarik Tunai ATM Belitung Laut"],
+    ["2026-12-04","lain",-50000,"QRIS Masjid Al Mujahidin"],
+    ["2026-12-04","lain",-111000,"QRIS My Telkomsel"],
+    ["2026-12-04","lain",-12300,"QRIS Alfamart Belitung"],
+    ["2026-12-04","lain",-200000,"Tarik Tunai ATM MM Ratih"],
+    ["2026-12-06","lain",-49000,"Top Up GoPay 6281283550679"],
+    ["2026-12-06","lain",-1000,"Biaya Top Up GoPay"],
+    ["2026-12-06","lain",-100000,"Top Up GoPay 6281283550679"],
+    ["2026-12-06","lain",-1000,"Biaya Top Up GoPay"],
+    ["2026-12-06","lain",-334225,"Tokopedia Virtual Account"]
+  ];
+  var ANGGARAN = { pokok: 8500000, lain: 1500000, cicilan: 4166584 };
+  // Jatah tabungan = gaji - pokok - lain-lain - cicilan (3.613.282) + pemasukan lain 1.045.000 ke pensiun
+  var JATAH_TABUNGAN = 4658282; // darurat 3.613.282 + pensiun 1.045.000
+  var SISA_HARI = 18;
+  var GOALS = [
+    { nama: "Dana darurat", saldo: 36000000, target: 60000000, ket: "Kurang Rp24 jt" },
+    { nama: "Investasi pensiun", saldo: 8000000, target: 2550000000, ket: "Pensiun umur 55, 20 tahun lagi" },
+    { nama: "Dana kuliah anak", saldo: 0, target: 305000000, ket: "Mulai Des 2027, Rp800 rb/bulan" }
+  ];
+  var POS_NAMA = { pokok: "Kebutuhan pokok", lain: "Lain-lain", cicilan: "Cicilan kartu" };
+  var KEY = "anggaran-sederhana-tambahan-v1";
+
+  // ---------- format ----------
+  var nf = new Intl.NumberFormat("id-ID");
+  function rp(n) { return "Rp" + nf.format(Math.round(n)); }
+  function rpj(n) {
+    var a = Math.abs(n);
+    function pendek(v, satuan) {
+      var t = v.toFixed(2).replace(".", ",");
+      if (t.slice(-3) === ",00") t = t.slice(0, -3);
+      else if (t.slice(-1) === "0") t = t.slice(0, -1);
+      return "Rp" + t + " " + satuan;
+    }
+    if (a >= 1e9) return pendek(a / 1e9, "miliar");
+    if (a >= 1e6) return pendek(a / 1e6, "jt");
+    return rp(n);
+  }
+  function tglID(t) {
+    var d = t.split("-");
+    var bln = ["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
+    return +d[2] + " " + bln[+d[1] - 1] + " " + d[0];
+  }
+
+  // ---------- data tambahan (hanya di HP ini) ----------
+  var tambahan = [];
+  try { tambahan = JSON.parse(localStorage.getItem(KEY) || "[]") || []; } catch (e) { tambahan = []; }
+  function semua() { return TX.concat(tambahan); }
+
+  // ---------- hitung ----------
+  function hitung() {
+    var s = { masuk: 0, keluar: 0, pokok: 0, lain: 0, cicilan: 0 };
+    semua().forEach(function (x) {
+      var j = x[2];
+      if (j > 0) s.masuk += j;
+      else { s.keluar += -j; if (s[x[1]] != null) s[x[1]] += -j; }
+    });
+    s.totalAnggaran = ANGGARAN.pokok + ANGGARAN.lain + ANGGARAN.cicilan;
+    s.sisaUang = s.masuk - s.keluar;
+    s.perHari = Math.max(0, Math.floor(s.sisaUang / SISA_HARI));
+    s.kurangTabungan = Math.max(0, JATAH_TABUNGAN - s.sisaUang);
+    return s;
+  }
+
+  // ---------- tampilkan ----------
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function render() {
+    var s = hitung();
+    document.getElementById("out-total").textContent = rpj(s.keluar);
+    document.getElementById("budget-total").textContent = rpj(s.totalAnggaran);
+    document.getElementById("over-amount").textContent = rpj(Math.max(0, s.keluar - s.totalAnggaran));
+    document.getElementById("status-pill").textContent = s.keluar > s.totalAnggaran ? "LEWAT ANGGARAN" : "MASIH AMAN";
+    document.getElementById("cash-left").textContent = rpj(s.sisaUang);
+    document.getElementById("per-day").textContent = rp(s.perHari) + " / hari";
+    document.getElementById("save-short").textContent = rpj(s.kurangTabungan);
+    document.getElementById("tx-count").textContent = semua().length;
+    document.getElementById("tx-in").textContent = rpj(s.masuk);
+    document.getElementById("tx-out").textContent = rpj(s.keluar);
+
+    var host = document.getElementById("pos-list");
+    host.innerHTML = "";
+    ["pokok", "cicilan", "lain"].forEach(function (k) {
+      var pakai = s[k], jatah = ANGGARAN[k], pct = Math.round(pakai / jatah * 100);
+      var div = el("div");
+      var head = el("div", "row");
+      head.appendChild(el("b", null, POS_NAMA[k]));
+      var st = el("span", "pill " + (pct >= 100 ? (k === "cicilan" ? "ok" : "bad") : pct >= 80 ? "warn" : "ok"),
+        k === "cicilan" ? "Lunas bulan ini" : pct >= 100 ? "Lewat" : pct >= 80 ? "Hati-hati" : "Aman");
+      head.appendChild(st);
+      div.appendChild(head);
+      div.appendChild(el("div", "big", rpj(pakai) + " "));
+      div.lastChild.appendChild(el("small", null, "dari " + rpj(jatah) + " (" + pct + "%)"));
+      var bar = el("div", "bar"), isi = el("i");
+      isi.className = pct >= 100 && k !== "cicilan" ? "over" : "full";
+      isi.style.width = Math.min(100, pct) + "%";
+      bar.appendChild(isi); div.appendChild(bar);
+      div.appendChild(el("p", "muted", pakai >= jatah ? (k === "cicilan" ? "Sudah dibayar penuh." : "Lewat " + rpj(pakai - jatah) + ".") : "Sisa " + rpj(jatah - pakai) + "."));
+      host.appendChild(div);
+    });
+
+    var gh = document.getElementById("goals-list");
+    gh.innerHTML = "";
+    GOALS.forEach(function (g) {
+      var pct = g.target ? Math.round(g.saldo / g.target * 1000) / 10 : 0;
+      var div = el("div");
+      div.appendChild(el("b", null, g.nama));
+      div.appendChild(el("div", "big", rpj(g.saldo) + " "));
+      div.lastChild.appendChild(el("small", null, "dari " + rpj(g.target) + " (" + pct + "%)"));
+      var bar = el("div", "bar"), isi = el("i");
+      isi.style.width = Math.min(100, pct) + "%";
+      bar.appendChild(isi); div.appendChild(bar);
+      div.appendChild(el("p", "muted", g.ket));
+      gh.appendChild(div);
+    });
+
+    var list = document.getElementById("tx-list");
+    list.innerHTML = "";
+    var byDate = {};
+    semua().slice().sort(function (a, b) { return a[0] < b[0] ? 1 : -1; }).forEach(function (x) {
+      (byDate[x[0]] = byDate[x[0]] || []).push(x);
+    });
+    Object.keys(byDate).sort().reverse().forEach(function (tgl, idx) {
+      var det = el("details");
+      if (idx === 0) det.open = true;
+      var items = byDate[tgl];
+      var total = items.reduce(function (a, x) { return a + x[2]; }, 0);
+      var sum = el("summary");
+      sum.appendChild(el("span", null, tglID(tgl) + " · " + items.length + " catatan"));
+      sum.appendChild(el("b", total >= 0 ? "in" : "out", (total >= 0 ? "+" : "−") + rpj(Math.abs(total)).replace("Rp", "Rp ")));
+      det.appendChild(sum);
+      items.forEach(function (x) {
+        var r = el("div", "tx");
+        r.appendChild(el("span", null, x[3]));
+        r.appendChild(el("b", x[2] >= 0 ? "in" : "out", (x[2] >= 0 ? "+ " : "− ") + rp(Math.abs(x[2]))));
+        det.appendChild(r);
+      });
+      list.appendChild(det);
+    });
+  }
+
+  document.getElementById("add-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var tgl = document.getElementById("f-tgl").value;
+    var jml = Math.round(+document.getElementById("f-jml").value);
+    var cat = document.getElementById("f-cat").value.trim();
+    var pos = document.getElementById("f-pos").value;
+    if (!tgl || !(jml > 0) || !cat) return;
+    tambahan.push([tgl, pos, pos === "bonus" ? jml : -jml, cat]);
+    try { localStorage.setItem(KEY, JSON.stringify(tambahan)); } catch (e) {}
+    document.getElementById("f-jml").value = "";
+    document.getElementById("f-cat").value = "";
+    render();
+  });
+  document.getElementById("reset-btn").addEventListener("click", function () {
+    tambahan = [];
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
