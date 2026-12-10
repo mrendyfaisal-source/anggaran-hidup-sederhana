@@ -66,12 +66,12 @@
 <body>
 <main>
   <h1>Anggaran Hidup Sederhana</h1>
-  <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data utama per 6 Des 2026 &middot; <span id="hari-info">Hari ke-12 dari 30, sisa 18 hari</span></p>
+  <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data utama per 9 Des 2026 &middot; <span id="hari-info">Hari ke-12 dari 30, sisa 18 hari</span></p>
 
   <section class="card alert" id="status-card" aria-live="polite">
     <span class="pill bad" id="status-pill">LEWAT ANGGARAN</span>
     <div class="big" style="margin-top:10px"><span id="out-total">Rp16,58 jt</span> <small>dari <span id="budget-total">Rp14,17 jt</span></small></div>
-    <p style="margin:8px 0 0">Lewat <b id="over-amount">Rp2,41 jt</b>. Penyebabnya: Lain-lain sudah lewat jauh dari jatahnya, kebutuhan pokok juga lewat sedikit. Kelebihan ini mengurangi jatah tabungan bulan ini.</p>
+    <p style="margin:8px 0 0"><span id="status-text">Lewat anggaran.</span> Kelebihan ini mengurangi jatah tabungan bulan ini.</p>
   </section>
 
   <section class="card">
@@ -90,7 +90,7 @@
   <section class="card">
     <h2>Tabungan</h2>
     <div id="goals-list"></div>
-    <p style="margin:10px 0 0">Setoran bulan ini: <b>Rp0</b>. Dana darurat dan investasi pensiun belum ada isinya.</p>
+    <p style="margin:10px 0 0">Setoran bulan ini: <b>Rp0</b>. Dana darurat <b>Rp7 jt</b> tersimpan di BSI; investasi pensiun belum ada isinya.</p>
   </section>
 
   <section class="card">
@@ -113,12 +113,12 @@
   </section>
 
   <section class="card">
-    <h2>Transaksi 25 Nov – 6 Des 2026</h2>
+    <h2>Transaksi 25 Nov – 9 Des 2026</h2>
     <p class="muted" style="margin-top:0"><span id="tx-count">63</span> catatan &middot; Pemasukan <span class="in" id="tx-in">Rp18,82 jt</span> &middot; Pengeluaran <span class="out" id="tx-out">Rp16,58 jt</span></p>
 
     <form class="add" id="add-form">
       <div class="grid">
-        <label>Tanggal<br><input type="date" id="f-tgl" min="2026-11-25" max="2026-12-24" value="2026-12-06" required></label>
+        <label>Tanggal<br><input type="date" id="f-tgl" min="2026-11-25" max="2026-12-24" value="2026-12-09" required></label>
         <label>Jumlah (Rp)<br><input type="number" id="f-jml" min="1" step="1" inputmode="numeric" autocomplete="off" placeholder="mis. 50000" required></label>
       </div>
       <label>Keterangan<br><input type="text" id="f-cat" maxlength="80" placeholder="mis. QRIS Warung makan" required></label>
@@ -135,11 +135,11 @@
       <button type="button" class="ghost" id="reset-btn">Hapus catatan tambahan di HP ini</button>
     </form>
 
-    <div id="tx-list" style="margin-top:12px"></div>
+    <label>Cari transaksi<br><input type="search" id="tx-search" placeholder="mis. Tokopedia, QRIS, Ermila" autocomplete="off"></label><div id="tx-list" style="margin-top:12px"></div>
   </section>
 
   <footer>
-    Versi sederhana dari artifact Claude “Anggaran Hidup Sederhana”. Angka di sini dihitung dari daftar transaksi di dalam file ini, jadi totalnya sama dengan artifact lama per 6 Des 2026. File ini berdiri sendiri: tidak perlu login Claude, tidak perlu internet, dan tidak mengubah artifact lama.
+    Versi sederhana dari artifact Claude “Anggaran Hidup Sederhana”. Angka di sini dihitung dari daftar transaksi di dalam file ini, jadi totalnya sama dengan artifact lama per 9 Des 2026. File ini berdiri sendiri: tidak perlu login Claude, tidak perlu internet, dan tidak mengubah artifact lama.
   </footer>
 </main>
 
@@ -151,7 +151,7 @@
   var TX = [
     ["2026-11-25","gaji",17779866,"Gaji"],
     ["2026-11-25","bonus",45000,"PT Espay — pemasukan lain"],
-    ["2026-11-25","lain",-77000,"Top Up DANA 081283550679"],
+    ["2026-11-25","lain",-77000,"Top Up DANA"],
     ["2026-11-25","lain",-89200,"QRIS Alfamart Raya Banjarmasin"],
     ["2026-11-25","lain",-56400,"QRIS Premium Laundry Express"],
     ["2026-11-25","lain",-78000,"QRIS PT Aksara Komunitas Kita"],
@@ -170,11 +170,11 @@
     ["2026-11-28","lain",-32448,"QRIS RS Suaka Insan Banjarmasin"],
     ["2026-11-28","lain",-115100,"QRIS Alfagift Tangerang"],
     ["2026-11-29","lain",-25196,"QRIS Trakteer.id"],
-    ["2026-11-29","lain",-50000,"Top Up GoPay 6281283550679"],
+    ["2026-11-29","lain",-50000,"Top Up GoPay"],
     ["2026-11-29","lain",-1000,"Biaya Top Up GoPay"],
     ["2026-11-30","lain",-11000,"Biaya Admin Rekening"],
     ["2026-11-30","lain",-10000,"Biaya Admin Kartu"],
-    ["2026-11-30","lain",-20000,"Top Up GoPay 6281283550679"],
+    ["2026-11-30","lain",-20000,"Top Up GoPay"],
     ["2026-11-30","lain",-1000,"Biaya Top Up GoPay"],
     ["2026-11-30","lain",-69000,"QRIS Warung Mama Fachry"],
     ["2026-11-30","lain",-17000,"Lainnya QK DBDB"],
@@ -196,7 +196,7 @@
     ["2026-12-02","lain",-100000,"Tarik Tunai ATM MM Ratih"],
     ["2026-12-02","lain",-2500,"Biaya Transfer BI-FAST"],
     ["2026-12-02","lain",-43933,"Transfer BTPN — Muhammad Rendy Faisal"],
-    ["2026-12-02","lain",-50000,"Top Up DANA 081283550679"],
+    ["2026-12-02","lain",-50000,"Top Up DANA"],
     ["2026-12-03","lain",-41400,"QRIS Martplus Belitung"],
     ["2026-12-03","lain",-113000,"QRIS Solaris Food"],
     ["2026-12-03","lain",-12500,"QRIS Peruri"],
@@ -207,11 +207,20 @@
     ["2026-12-04","lain",-111000,"QRIS My Telkomsel"],
     ["2026-12-04","lain",-12300,"QRIS Alfamart Belitung"],
     ["2026-12-04","lain",-200000,"Tarik Tunai ATM MM Ratih"],
-    ["2026-12-06","lain",-49000,"Top Up GoPay 6281283550679"],
+    ["2026-12-06","lain",-49000,"Top Up GoPay"],
     ["2026-12-06","lain",-1000,"Biaya Top Up GoPay"],
-    ["2026-12-06","lain",-100000,"Top Up GoPay 6281283550679"],
+    ["2026-12-06","lain",-100000,"Top Up GoPay"],
     ["2026-12-06","lain",-1000,"Biaya Top Up GoPay"],
-    ["2026-12-06","pokok",-334225,"Tokopedia Virtual Account"]
+    ["2026-12-06","pokok",-334225,"Tokopedia Virtual Account"],
+    ["2026-12-07","lain",-52700,"QRIS Alfamart Bright KUIN Banjarmasin"],
+    ["2026-12-07","lain",-30000,"Top Up ShopeePay"],
+    ["2026-12-08","lain",-69000,"Top Up GoPay"],
+    ["2026-12-08","lain",-1000,"Biaya Top Up GoPay"],
+    ["2026-12-08","lain",-128429,"QRIS Shopee Indonesia"],
+    ["2026-12-08","lain",-20000,"Top Up DANA"],
+    ["2026-12-09","lain",-112000,"QRIS Kopi Kenangan"],
+    ["2026-12-09","lain",-100000,"Top Up DANA"],
+    ["2026-12-09","lain",-250000,"Tarik Tunai ATM Depo Gemilang 2"]
   ];
   var ANGGARAN = { pokok: 8500000, lain: 1500000, cicilan: 4166584 };
   // Jatah tabungan = gaji - pokok - lain-lain - cicilan (3.613.282) + pemasukan lain 1.045.000 ke pensiun
@@ -221,7 +230,7 @@
   var HARI_KE = Math.min(30, Math.max(1, Math.floor((hariIni - MULAI) / 86400000) + 1));
   var SISA_HARI = Math.max(1, 30 - HARI_KE);
   var GOALS = [
-    { nama: "Dana darurat", saldo: 0, target: 60000000, ket: "Belum ada, kurang Rp60 jt" },
+    { nama: "Dana darurat", saldo: 7000000, target: 60000000, ket: "Tersimpan di BSI, kurang Rp53 jt" },
     { nama: "Investasi pensiun", saldo: 0, target: 2550000000, ket: "Belum ada, pensiun umur 55, 20 tahun lagi" },
     { nama: "Dana kuliah anak", saldo: 0, target: 305000000, ket: "Mulai Des 2027, Rp800 rb/bulan" }
   ];
@@ -253,7 +262,7 @@
   var tambahan = [];
   try { tambahan = JSON.parse(localStorage.getItem(KEY) || "[]") || []; } catch (e) { tambahan = []; }
   if (!Array.isArray(tambahan)) tambahan = [];
-  tambahan = tambahan.filter(function(x){return Array.isArray(x)&&/^\d{4}-\d{2}-\d{2}$/.test(x[0])&&["pokok","lain","cicilan","bonus"].indexOf(x[1])>=0&&isFinite(x[2])&&x[2]!==0&&typeof x[3]==="string";});
+  tambahan = tambahan.filter(function(x){return !TX.some(function(t){return t[0]===x[0]&&t[2]===x[2]&&t[1]===x[1];})}).filter(function(x){return Array.isArray(x)&&/^\d{4}-\d{2}-\d{2}$/.test(x[0])&&["pokok","lain","cicilan","bonus"].indexOf(x[1])>=0&&isFinite(x[2])&&x[2]!==0&&typeof x[3]==="string";});
   function semua() { return TX.concat(tambahan); }
 
   // ---------- hitung ----------
@@ -282,7 +291,7 @@
     var s = hitung();
     document.getElementById("out-total").textContent = rpj(s.keluar);
     document.getElementById("budget-total").textContent = rpj(s.totalAnggaran);
-    document.getElementById("over-amount").textContent = rpj(Math.max(0, s.keluar - s.totalAnggaran));
+    document.getElementById("status-text").textContent = s.keluar > s.totalAnggaran ? "Lewat " + rpj(s.keluar - s.totalAnggaran) + ". Penyebab terbesar Lain-lain lewat " + rpj(Math.max(0,s.lain-ANGGARAN.lain)) + " dari jatahnya." : "Pengeluaran masih di dalam anggaran.";
     var pill = document.getElementById("status-pill");
     pill.textContent = s.keluar > s.totalAnggaran ? "LEWAT ANGGARAN" : "MASIH AMAN";
     pill.className = "pill " + (s.keluar > s.totalAnggaran ? "bad" : "ok");
@@ -335,12 +344,12 @@
     var list = document.getElementById("tx-list");
     list.innerHTML = "";
     var byDate = {};
-    semua().slice().sort(function (a, b) { return a[0] < b[0] ? 1 : -1; }).forEach(function (x) {
+    semua().filter(function(x){var q=(document.getElementById("tx-search").value||"").toLowerCase();return !q||x[3].toLowerCase().indexOf(q)>=0;}).slice().sort(function (a, b) { return a[0] < b[0] ? 1 : -1; }).forEach(function (x) {
       (byDate[x[0]] = byDate[x[0]] || []).push(x);
     });
     Object.keys(byDate).sort().reverse().forEach(function (tgl, idx) {
       var det = el("details");
-      if (idx === 0) det.open = true;
+      if (idx < 3) det.open = true;
       var items = byDate[tgl];
       var total = items.reduce(function (a, x) { return a + x[2]; }, 0);
       var sum = el("summary");
@@ -349,7 +358,7 @@
       det.appendChild(sum);
       items.forEach(function (x) {
         var r = el("div", "tx");
-        r.appendChild(el("span", null, x[3]));
+        var lab=el("span",null,x[3]); lab.appendChild(el("small","muted"," · "+(POS_NAMA[x[1]]||"Pemasukan"))); r.appendChild(lab);
         r.appendChild(el("b", x[2] >= 0 ? "in" : "out", (x[2] >= 0 ? "+ " : "− ") + rp(Math.abs(x[2]))));
         var idx = tambahan.indexOf(x);
         if (idx >= 0) {
@@ -387,6 +396,7 @@
   var fTgl = document.getElementById("f-tgl");
   var iso = hariIni.getFullYear() + "-" + String(hariIni.getMonth()+1).padStart(2,"0") + "-" + String(hariIni.getDate()).padStart(2,"0");
   fTgl.value = iso < fTgl.min ? fTgl.min : iso > fTgl.max ? fTgl.max : iso;
+  document.getElementById("tx-search").addEventListener("input",render);
   render();
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(function(){});
 })();
