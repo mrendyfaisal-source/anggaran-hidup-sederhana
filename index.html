@@ -16,6 +16,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="description" content="Anggaran sederhana 3 pos: kebutuhan pokok, cicilan, dan lain-lain.">
+<meta name="robots" content="noindex, nofollow">
 <link rel="manifest" href="manifest.json">
 <style>
   :root{--bg:#f2f5f1;--card:#fff;--text:#16221b;--muted:#4f6156;--line:#d9e3dc;--line2:#e7eee8;--accent:#1c7650;--accent-text:#14532d;--ok-bg:#dcefe4;--warn-bg:#fbecd2;--warn-text:#6b3f02;--bad-bg:#f9dedb;--bad-text:#7f1d1d;--alert-bg:#fdf3f2;--alert-line:#e5a3a0;--input-line:#aebfb4;--ghost:#e7eee8;--button-bg:#1c7650}
@@ -91,7 +92,7 @@
   <section class="card">
     <h2>Per pos — cuma 3 pos</h2>
     <div id="pos-list"></div>
-    <p class="note" style="margin:10px 0 0">Pokok = kebutuhan pokok, termasuk transfer ke Ermila Mutia Rp7,05 jt (ada transfer masuk kembali Rp1 jt, jadi bersih Rp6,05 jt) dan Tokopedia Virtual Account Desember Rp1,56 jt. Cicilan = tagihan kartu BRI + BNI yang dibayar 25 Nov.</p>
+    <p class="note" style="margin:10px 0 0">Pokok = kebutuhan pokok, termasuk transfer keluarga Rp7,05 jt (ada transfer masuk kembali Rp1 jt, jadi bersih Rp6,05 jt) dan Tokopedia Virtual Account Desember Rp1,56 jt. Cicilan = tagihan kartu BRI + BNI yang dibayar 25 Nov.</p>
   </section>
 
   <section class="card">
@@ -114,10 +115,11 @@
     <h2>Rencana singkat</h2>
     <ul>
       <li><b>Fase 1 — Nov 2026–Apr 2027:</b> selesaikan cicilan, lalu isi dana darurat.</li>
-      <li><b>Fase 2 — Mei–Des 2027:</b> siapkan dana kuliah anak mulai Des 2027 Rp800 rb/bulan, dana darurat ke Rp50 jt, mulai investasi pensiun.</li>
+      <li><b>Fase 2 — Mei–Des 2027:</b> siapkan dana kuliah anak mulai Des 2027 Rp800 rb/bulan, dana darurat mendekati target Rp60 jt, mulai investasi pensiun.</li>
       <li><b>Fase 3 — 2028–2031:</b> investasi pensiun Rp6–8 jt/bulan, target Rp450 jt.</li>
-      <li><b>Fase 4 — 2032–2046:</b> terus investasi, pensiun umur 55 dengan Rp2,55 miliar.</li>
+      <li><b>Fase 4 — 2032–2046:</b> terus investasi menuju target pensiun umur 55 sebesar Rp2,55 miliar.</li>
     </ul>
+    <p class="note" style="margin:10px 0 0">Rencana ini perkiraan untuk arah menabung, bukan janji hasil. Angkanya perlu ditinjau lagi bila gaji, cicilan, atau kebutuhan berubah.</p>
   </section>
 
   <section class="card">
@@ -143,11 +145,11 @@
       <button type="button" class="ghost" id="reset-btn">Hapus catatan tambahan di HP ini</button>
     </form>
 
-    <label>Cari transaksi<br><input type="search" id="tx-search" placeholder="mis. Tokopedia, QRIS, Ermila" autocomplete="off"></label><div id="tx-list" style="margin-top:12px"></div>
+    <label>Cari transaksi<br><input type="search" id="tx-search" placeholder="mis. Tokopedia, QRIS, keluarga" autocomplete="off"></label><div id="tx-list" style="margin-top:12px"></div>
   </section>
 
   <footer>
-    Angka dihitung dari daftar transaksi di halaman ini, data utama per 9 Des 2026. Catatan tambahan hanya tersimpan di HP ini.
+    Angka dihitung dari daftar transaksi di halaman ini, data utama per 9 Des 2026. Catatan tambahan hanya tersimpan di HP ini. Untuk update berikutnya, kirim screenshot transaksi ke KIRA, nanti data utama diperbarui tanpa dobel.
   </footer>
 </main>
 
@@ -169,8 +171,8 @@
     ["2026-11-25","lain",-8000,"QRIS Bubur Ayam Kiky"],
     ["2026-11-25","cicilan",-3286736,"Tokopedia VA — tagihan kartu BRI"],
     ["2026-11-25","cicilan",-879848,"Pembayaran Kartu Kredit BNI"],
-    ["2026-11-25","pokok",-1050000,"Transfer BSI ke Ermila Mutia"],
-    ["2026-11-25","pokok",-6000000,"Transfer ke Ermila Mutia"],
+    ["2026-11-25","pokok",-1050000,"Transfer BSI ke keluarga"],
+    ["2026-11-25","pokok",-6000000,"Transfer ke keluarga"],
     ["2026-11-25","lain",-6500,"Biaya Transfer Antarbank"],
     ["2026-11-26","lain",-300000,"Tarik Tunai ATM MM Ratih"],
     ["2026-11-27","lain",-41300,"QRIS Alfagift Tangerang"],
@@ -189,7 +191,7 @@
     ["2026-11-30","lain",-10000,"QRIS Kantin Dapur Kita"],
     ["2026-11-30","lain",-7000,"QRIS JJ Canteen"],
     ["2026-11-30","lain",-15000,"QRIS Kantin Dapur Kita"],
-    ["2026-12-01","bonus",1000000,"Transfer masuk dari Ermila Mutia"],
+    ["2026-12-01","bonus",1000000,"Transfer masuk dari keluarga"],
     ["2026-12-01","pokok",-266766,"Tokopedia Virtual Account"],
     ["2026-12-01","pokok",-810509,"Tokopedia Virtual Account"],
     ["2026-12-01","pokok",-152500,"Tokopedia Virtual Account"],
@@ -203,7 +205,7 @@
     ["2026-12-02","lain",-104000,"QRIS Kopi Kenangan"],
     ["2026-12-02","lain",-100000,"Tarik Tunai ATM MM Ratih"],
     ["2026-12-02","lain",-2500,"Biaya Transfer BI-FAST"],
-    ["2026-12-02","lain",-43933,"Transfer BTPN — Muhammad Rendy Faisal"],
+    ["2026-12-02","lain",-43933,"Transfer BTPN"],
     ["2026-12-02","lain",-50000,"Top Up DANA"],
     ["2026-12-03","lain",-41400,"QRIS Martplus Belitung"],
     ["2026-12-03","lain",-113000,"QRIS Solaris Food"],
