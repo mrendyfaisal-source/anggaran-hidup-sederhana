@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Anggaran Hidup Sederhana</title>
-<meta name="apple-mobile-web-app-title" content="Anggaran Hidup Sederhana">
+<meta name="apple-mobile-web-app-title" content="Anggaran">
 <meta name="application-name" content="Anggaran Hidup Sederhana">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
@@ -29,6 +29,7 @@
   .sub { color: var(--muted); margin: 0 0 16px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 0 0 12px; }
   .big { font-size: 34px; font-weight: 700; line-height: 1.15; overflow-wrap:anywhere; }
+  .big.med{font-size:26px}
   .big small { font-size: 15px; font-weight: 500; color: var(--muted); }
   .muted { color: var(--muted); }
   .pill { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; }
@@ -50,10 +51,12 @@
   summary::-webkit-details-marker { display: none; }
   summary::after { content: "›"; color: var(--muted); }
   details[open] summary::after { content: "⌄"; }
-  .tx { display: flex; justify-content: space-between; align-items:center; gap: 12px; padding: 5px 0; font-size: 14px; }
+  .tx { display: flex; flex-wrap:wrap; justify-content: space-between; align-items:center; gap: 12px; padding: 5px 0; font-size: 14px; }
   .tx b { white-space: nowrap; font-weight: 600; }
   .tx .del { width:auto; min-height:44px;min-width:64px; padding:4px 10px; font-size:13px; }
-  form.add { display: grid; gap: 8px; }
+  form.add { display: grid; gap: 8px; margin-top:10px; }
+  details.add-wrap{border:1px solid var(--line2);border-radius:10px;padding:0 12px;margin:0 0 12px}
+  details.add-wrap summary{font-weight:700}
   form.add .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   @media (max-width:380px){form.add .grid{grid-template-columns:1fr}}
   input, select, button { font: inherit; font-size:16px; min-height:44px; padding: 10px; border: 1px solid var(--input-line); border-radius: 10px; background: var(--card); color: inherit; width: 100%; }
@@ -126,6 +129,8 @@
     <h2>Transaksi 25 Nov – 9 Des 2026</h2>
     <p class="muted" style="margin-top:0"><span id="tx-count">72</span> catatan &middot; Pemasukan <span class="in" id="tx-in">Rp18,82 jt</span> &middot; Pengeluaran <span class="out" id="tx-out">Rp17,34 jt</span></p>
 
+    <label>Cari transaksi<br><input type="search" id="tx-search" placeholder="mis. Tokopedia, QRIS, keluarga" autocomplete="off"></label>
+    <details class="add-wrap"><summary>Catat transaksi baru</summary>
     <form class="add" id="add-form">
       <div class="grid">
         <label>Tanggal<br><input type="date" id="f-tgl" min="2026-11-25" max="2026-12-24" value="2026-12-09" required></label>
@@ -142,10 +147,10 @@
         <label>&nbsp;<br><button type="submit">+ Catat</button></label>
       </div>
       <p class="note" style="margin:0">Catatan baru tersimpan di HP ini saja dan langsung ikut dihitung. Salah catat bisa dihapus per baris di daftar transaksi bawah.</p>
-      <button type="button" class="ghost" id="reset-btn">Hapus catatan tambahan di HP ini</button>
+      <button type="button" class="ghost" id="reset-btn" hidden>Hapus catatan tambahan di HP ini</button>
     </form>
-
-    <label>Cari transaksi<br><input type="search" id="tx-search" placeholder="mis. Tokopedia, QRIS, keluarga" autocomplete="off"></label><div id="tx-list" style="margin-top:12px"></div>
+    </details>
+    <div id="tx-list" style="margin-top:4px"></div>
   </section>
 
   <footer>
@@ -320,6 +325,7 @@
       ? "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b>, baru disetor <b>Rp0</b> — uang tersisa kurang <b>" + rpj(s.kurangTabungan) + "</b> untuk menutupnya. Tahan dulu pengeluaran Lain-lain supaya tabungan tidak makin tergerus."
       : "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b>, baru disetor <b>Rp0</b>. Uang tersisa cukup, pisahkan jatah ini sekarang supaya tidak terpakai.";
     document.getElementById("tx-count").textContent = semua().length;
+    var rb=document.getElementById("reset-btn"); rb.hidden=!tambahan.length; rb.textContent="Hapus "+tambahan.length+" catatan tambahan di HP ini";
     document.getElementById("tx-in").textContent = rpj(s.masuk);
     document.getElementById("tx-out").textContent = rpj(s.keluar);
 
@@ -334,7 +340,7 @@
         k === "cicilan" ? "Lunas bulan ini" : pct >= 100 ? "Lewat" : pct >= 80 ? "Hati-hati" : "Aman");
       head.appendChild(st);
       div.appendChild(head);
-      div.appendChild(el("div", "big", rpj(pakai) + " "));
+      div.appendChild(el("div", "big med", rpj(pakai) + " "));
       div.lastChild.appendChild(el("small", null, "dari " + rpj(jatah) + " (" + pct + "%)"));
       var bar = el("div", "bar"), isi = el("i"); bar.setAttribute("role","progressbar"); bar.setAttribute("aria-valuemin","0"); bar.setAttribute("aria-valuemax","100"); bar.setAttribute("aria-valuenow", Math.min(100,pct)); bar.setAttribute("aria-label", POS_NAMA[k] + " terpakai " + pct + " persen");
       isi.className = pct >= 100 && k !== "cicilan" ? "over" : "full";
@@ -350,7 +356,7 @@
       var pct = g.target ? Math.round(g.saldo / g.target * 1000) / 10 : 0;
       var div = el("div");
       div.appendChild(el("b", null, g.nama));
-      div.appendChild(el("div", "big", rpj(g.saldo) + " "));
+      div.appendChild(el("div", "big med", rpj(g.saldo) + " "));
       div.lastChild.appendChild(el("small", null, "dari " + rpj(g.target) + " (" + String(pct).replace(".", ",") + "%)"));
       var bar = el("div", "bar"), isi = el("i"); bar.setAttribute("role","progressbar"); bar.setAttribute("aria-valuemin","0"); bar.setAttribute("aria-valuemax","100"); bar.setAttribute("aria-valuenow", Math.min(100,pct)); bar.setAttribute("aria-label", g.nama + " terkumpul " + String(pct).replace(".", ",") + " persen");
       isi.style.width = Math.min(100, pct) + "%";
