@@ -68,6 +68,13 @@
   <h1>Anggaran Hidup Sederhana</h1>
   <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data utama per 9 Des 2026 &middot; <span id="hari-info">Hari ke-12 dari 30, sisa 18 hari</span></p>
 
+  <section class="card">
+    <h2>Sisa uang sampai gajian (24 Des)</h2>
+    <div class="big" id="cash-left">Rp2,25 jt</div>
+    <p style="margin:8px 0 0">Batas aman hari ini: <b id="per-day">Rp124.917 / hari</b> termasuk hari ini, untuk <span id="sisa-hari">15</span> hari sampai gajian, untuk semua kebutuhan. Hari ini tahan Lain-lain di bawah batas ini.</p>
+    <p style="margin:8px 0 0" id="save-text">Jatah tabungan bulan ini <b id="save-target">Rp4,66 jt</b>, baru disetor <b>Rp0</b>.</p>
+  </section>
+
   <section class="card alert" id="status-card" aria-live="polite">
     <span class="pill bad" id="status-pill">LEWAT ANGGARAN</span>
     <div class="big" style="margin-top:10px"><span id="out-total">Rp16,58 jt</span> <small>dari <span id="budget-total">Rp14,17 jt</span></small></div>
@@ -75,22 +82,16 @@
   </section>
 
   <section class="card">
-    <h2>Sisa uang sampai gajian (24 Des)</h2>
-    <div class="big" id="cash-left">Rp2,25 jt</div>
-    <p style="margin:8px 0 0">Batas aman hari ini: <b id="per-day">Rp124.917 / hari</b> untuk <span id="sisa-hari">18</span> hari ke depan, untuk semua kebutuhan.</p>
-    <p style="margin:8px 0 0" id="save-text">Jatah tabungan bulan ini <b id="save-target">Rp4,66 jt</b>, baru disetor <b>Rp0</b>.</p>
-  </section>
-
-  <section class="card">
     <h2>Model yang dipakai</h2>
     <p style="margin:0"><b>Tabungan dulu, baru belanja.</b> Setiap gajian, pisahkan jatah tabungan di awal, bayar kebutuhan pokok dan cicilan, sisanya baru untuk Lain-lain dengan batas aman harian.</p>
     <p style="margin:8px 0 0">Model 50/30/20 tidak dipaksakan karena kebutuhan pokok dan cicilanmu sudah besar. Yang penting urutannya benar dan Lain-lain tidak memakan jatah tabungan.</p>
+    <p style="margin:8px 0 0"><b>Gajian berikutnya:</b> hari gajian juga, pindahkan jatah tabungan ke BSI sebelum belanja Lain-lain. Uang yang sudah dipindah jangan diambil lagi untuk belanja.</p>
   </section>
 
   <section class="card">
     <h2>Per pos — cuma 3 pos</h2>
     <div id="pos-list"></div>
-    <p class="note" style="margin:10px 0 0">Pokok = kebutuhan pokok, termasuk transfer ke Ermila Mutia Rp7,05 jt dan Tokopedia Virtual Account Desember Rp1,56 jt. Cicilan = tagihan kartu BRI + BNI yang dibayar 25 Nov.</p>
+    <p class="note" style="margin:10px 0 0">Pokok = kebutuhan pokok, termasuk transfer ke Ermila Mutia Rp7,05 jt (ada transfer masuk kembali Rp1 jt, jadi bersih Rp6,05 jt) dan Tokopedia Virtual Account Desember Rp1,56 jt. Cicilan = tagihan kartu BRI + BNI yang dibayar 25 Nov.</p>
   </section>
 
   <section class="card">
@@ -235,10 +236,10 @@
   var MULAI = new Date(2026, 10, 25), SELESAI = new Date(2026, 11, 24);
   var hariIni = new Date(); hariIni.setHours(0,0,0,0);
   var HARI_KE = Math.min(30, Math.max(1, Math.floor((hariIni - MULAI) / 86400000) + 1));
-  var SISA_HARI = Math.max(1, 30 - HARI_KE);
+  var SISA_HARI = Math.max(1, 31 - HARI_KE); // termasuk hari ini
   var GOALS = [
     { nama: "Dana darurat", saldo: 7000000, target: 60000000, ket: "Tersimpan di BSI, kurang Rp53 jt" },
-    { nama: "Investasi pensiun", saldo: 0, target: 2550000000, ket: "Belum ada, pensiun umur 55, 20 tahun lagi" },
+    { nama: "Investasi pensiun", saldo: 0, target: 2550000000, ket: "Belum ada isinya. Langkah pertama bukan mengejar Rp2,55 miliar sekaligus, tetapi mulai menyetor rutin dari jatah tabungan sesudah dana darurat lebih kuat." },
     { nama: "Dana kuliah anak", saldo: 0, target: 305000000, ket: "Mulai Des 2027, Rp800 rb/bulan" }
   ];
   var POS_NAMA = { pokok: "Kebutuhan pokok", lain: "Lain-lain", cicilan: "Cicilan kartu" };
@@ -269,7 +270,7 @@
   var tambahan = [];
   try { tambahan = JSON.parse(localStorage.getItem(KEY) || "[]") || []; } catch (e) { tambahan = []; }
   if (!Array.isArray(tambahan)) tambahan = [];
-  tambahan = tambahan.filter(function(x){return !TX.some(function(t){return t[0]===x[0]&&t[2]===x[2]&&t[1]===x[1];})}).filter(function(x){return Array.isArray(x)&&/^\d{4}-\d{2}-\d{2}$/.test(x[0])&&["pokok","lain","cicilan","bonus"].indexOf(x[1])>=0&&isFinite(x[2])&&x[2]!==0&&typeof x[3]==="string";});
+  tambahan = tambahan.filter(function(x){return !TX.some(function(t){return t[0]===x[0]&&t[2]===x[2]&&t[1]===x[1]&&t[3].toLowerCase()===String(x[3]).toLowerCase();})}).filter(function(x){return Array.isArray(x)&&/^\d{4}-\d{2}-\d{2}$/.test(x[0])&&["pokok","lain","cicilan","bonus"].indexOf(x[1])>=0&&isFinite(x[2])&&x[2]!==0&&typeof x[3]==="string";});
   function semua() { return TX.concat(tambahan); }
 
   // ---------- hitung ----------
@@ -303,7 +304,7 @@
     pill.textContent = s.keluar > s.totalAnggaran ? "LEWAT ANGGARAN" : "MASIH AMAN";
     pill.className = "pill " + (s.keluar > s.totalAnggaran ? "bad" : "ok");
     document.getElementById("status-card").classList.toggle("alert", s.keluar > s.totalAnggaran);
-    document.getElementById("hari-info").textContent = "Hari ke-" + HARI_KE + " dari 30, sisa " + SISA_HARI + " hari";
+    document.getElementById("hari-info").textContent = "Hari ke-" + HARI_KE + " dari 30, sisa " + SISA_HARI + " hari termasuk hari ini";
     document.getElementById("sisa-hari").textContent = SISA_HARI;
     document.getElementById("cash-left").textContent = rpj(s.sisaUang);
     document.getElementById("per-day").textContent = rp(s.perHari) + " / hari";
@@ -392,7 +393,7 @@
     var pos = document.getElementById("f-pos").value;
     if (!tgl || !(jml > 0) || !cat) return;
     var baru = [tgl, pos, pos === "bonus" ? jml : -jml, cat];
-    if (semua().some(function(x){return x[0]===baru[0]&&x[1]===baru[1]&&x[2]===baru[2];})) { window.alert("Catatan yang sama sudah ada, tidak dicatat dobel."); return; }
+    if (semua().some(function(x){return x[0]===baru[0]&&x[1]===baru[1]&&x[2]===baru[2]&&x[3].toLowerCase()===baru[3].toLowerCase();})) { window.alert("Catatan yang sama sudah ada, tidak dicatat dobel."); return; }
     tambahan.push(baru);
     try { localStorage.setItem(KEY, JSON.stringify(tambahan)); } catch (e) {}
     document.getElementById("f-jml").value = "";
