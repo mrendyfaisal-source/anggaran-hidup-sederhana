@@ -18,8 +18,8 @@
 <meta name="description" content="Anggaran sederhana 3 pos: kebutuhan pokok, cicilan, dan lain-lain.">
 <link rel="manifest" href="manifest.json">
 <style>
-  :root{--bg:#f2f5f1;--card:#fff;--text:#16221b;--muted:#4f6156;--line:#d9e3dc;--line2:#e7eee8;--accent:#1c7650;--accent-text:#14532d;--ok-bg:#dcefe4;--warn-bg:#fbecd2;--warn-text:#6b3f02;--bad-bg:#f9dedb;--bad-text:#7f1d1d;--alert-bg:#fdf3f2;--alert-line:#e5a3a0;--input-line:#aebfb4;--ghost:#e7eee8}
-  @media (prefers-color-scheme:dark){:root{--bg:#0d1712;--card:#16231b;--text:#edf5ef;--muted:#b7c8bc;--line:#2b4034;--line2:#24372c;--accent:#2f9e6e;--accent-text:#8fe0b6;--ok-bg:#173d2a;--warn-bg:#4a3510;--warn-text:#ffd58a;--bad-bg:#4a1f1d;--bad-text:#ffb4ab;--alert-bg:#2a1a19;--alert-line:#7a3b37;--input-line:#456152;--ghost:#24372c}}
+  :root{--bg:#f2f5f1;--card:#fff;--text:#16221b;--muted:#4f6156;--line:#d9e3dc;--line2:#e7eee8;--accent:#1c7650;--accent-text:#14532d;--ok-bg:#dcefe4;--warn-bg:#fbecd2;--warn-text:#6b3f02;--bad-bg:#f9dedb;--bad-text:#7f1d1d;--alert-bg:#fdf3f2;--alert-line:#e5a3a0;--input-line:#aebfb4;--ghost:#e7eee8;--button-bg:#1c7650}
+  @media (prefers-color-scheme:dark){:root{--bg:#0d1712;--card:#16231b;--text:#edf5ef;--muted:#b7c8bc;--line:#2b4034;--line2:#24372c;--accent:#2f9e6e;--accent-text:#8fe0b6;--ok-bg:#173d2a;--warn-bg:#4a3510;--warn-text:#ffd58a;--bad-bg:#4a1f1d;--bad-text:#ffb4ab;--alert-bg:#2a1a19;--alert-line:#7a3b37;--input-line:#456152;--ghost:#24372c;--button-bg:#1e7a52}}
   * { box-sizing: border-box; }
   body { margin: 0; padding: calc(16px + env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) calc(48px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left)); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); -webkit-text-size-adjust:100%; }
   main { max-width: 640px; margin: 0 auto; }
@@ -51,12 +51,12 @@
   details[open] summary::after { content: "⌄"; }
   .tx { display: flex; justify-content: space-between; align-items:center; gap: 12px; padding: 5px 0; font-size: 14px; }
   .tx b { white-space: nowrap; font-weight: 600; }
-  .tx .del { width:auto; min-height:36px; padding:4px 10px; font-size:13px; }
+  .tx .del { width:auto; min-height:44px;min-width:64px; padding:4px 10px; font-size:13px; }
   form.add { display: grid; gap: 8px; }
   form.add .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   @media (max-width:380px){form.add .grid{grid-template-columns:1fr}}
   input, select, button { font: inherit; font-size:16px; min-height:44px; padding: 10px; border: 1px solid var(--input-line); border-radius: 10px; background: var(--card); color: inherit; width: 100%; }
-  button { background: var(--accent); color: #fff; border: 0; font-weight: 700; cursor: pointer; }
+  button { background: var(--button-bg); color: #fff; border: 0; font-weight: 700; cursor: pointer; }
   button.ghost { background: var(--ghost); color: var(--text); }
   :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
   .note { font-size: 13px; color: var(--muted); }
@@ -66,18 +66,18 @@
 <body>
 <main>
   <h1>Anggaran Hidup Sederhana</h1>
-  <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data utama per 9 Des 2026 &middot; <span id="hari-info">Hari ke-12 dari 30, sisa 18 hari</span></p>
+  <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data utama per 9 Des 2026 &middot; <span id="hari-info">Hari ke-16 dari 30, sisa 15 hari termasuk hari ini</span></p>
 
   <section class="card">
     <h2>Sisa uang sampai gajian (24 Des)</h2>
-    <div class="big" id="cash-left">Rp2,25 jt</div>
-    <p style="margin:8px 0 0">Batas aman hari ini: <b id="per-day">Rp124.917 / hari</b> termasuk hari ini, untuk <span id="sisa-hari">15</span> hari sampai gajian, untuk semua kebutuhan. Hari ini tahan Lain-lain di bawah batas ini.</p>
+    <div class="big" id="cash-left">Rp1,49 jt</div>
+    <p style="margin:8px 0 0" id="per-day-text">Batas aman hari ini: <b id="per-day">Rp99.025 / hari</b> termasuk hari ini, untuk <span id="sisa-hari">15</span> hari sampai gajian, untuk semua kebutuhan. Hari ini tahan Lain-lain di bawah batas ini.</p>
     <p style="margin:8px 0 0" id="save-text">Jatah tabungan bulan ini <b id="save-target">Rp4,66 jt</b>, baru disetor <b>Rp0</b>.</p>
   </section>
 
   <section class="card alert" id="status-card" aria-live="polite">
     <span class="pill bad" id="status-pill">LEWAT ANGGARAN</span>
-    <div class="big" style="margin-top:10px"><span id="out-total">Rp16,58 jt</span> <small>dari <span id="budget-total">Rp14,17 jt</span></small></div>
+    <div class="big" style="margin-top:10px"><span id="out-total">Rp17,34 jt</span> <small>dari <span id="budget-total">Rp14,17 jt</span></small></div>
     <p style="margin:8px 0 0"><span id="status-text">Lewat anggaran.</span> Kelebihan ini mengurangi jatah tabungan bulan ini.</p>
   </section>
 
@@ -122,7 +122,7 @@
 
   <section class="card">
     <h2>Transaksi 25 Nov – 9 Des 2026</h2>
-    <p class="muted" style="margin-top:0"><span id="tx-count">63</span> catatan &middot; Pemasukan <span class="in" id="tx-in">Rp18,82 jt</span> &middot; Pengeluaran <span class="out" id="tx-out">Rp16,58 jt</span></p>
+    <p class="muted" style="margin-top:0"><span id="tx-count">72</span> catatan &middot; Pemasukan <span class="in" id="tx-in">Rp18,82 jt</span> &middot; Pengeluaran <span class="out" id="tx-out">Rp17,34 jt</span></p>
 
     <form class="add" id="add-form">
       <div class="grid">
@@ -237,6 +237,7 @@
   var hariIni = new Date(); hariIni.setHours(0,0,0,0);
   var HARI_KE = Math.min(30, Math.max(1, Math.floor((hariIni - MULAI) / 86400000) + 1));
   var SISA_HARI = Math.max(1, 31 - HARI_KE); // termasuk hari ini
+  var SEBELUM = hariIni < MULAI, SESUDAH = hariIni > SELESAI;
   var GOALS = [
     { nama: "Dana darurat", saldo: 7000000, target: 60000000, ket: "Tersimpan di BSI, kurang Rp53 jt" },
     { nama: "Investasi pensiun", saldo: 0, target: 2550000000, ket: "Belum ada isinya. Langkah pertama bukan mengejar Rp2,55 miliar sekaligus, tetapi mulai menyetor rutin dari jatah tabungan sesudah dana darurat lebih kuat." },
@@ -270,7 +271,8 @@
   var tambahan = [];
   try { tambahan = JSON.parse(localStorage.getItem(KEY) || "[]") || []; } catch (e) { tambahan = []; }
   if (!Array.isArray(tambahan)) tambahan = [];
-  tambahan = tambahan.filter(function(x){return !TX.some(function(t){return t[0]===x[0]&&t[2]===x[2]&&t[1]===x[1]&&t[3].toLowerCase()===String(x[3]).toLowerCase();})}).filter(function(x){return Array.isArray(x)&&/^\d{4}-\d{2}-\d{2}$/.test(x[0])&&["pokok","lain","cicilan","bonus"].indexOf(x[1])>=0&&isFinite(x[2])&&x[2]!==0&&typeof x[3]==="string";});
+  tambahan = tambahan.filter(function(x){return Array.isArray(x)&&/^\d{4}-\d{2}-\d{2}$/.test(x[0])&&x[0]>="2026-11-25"&&x[0]<="2026-12-24"&&["pokok","lain","cicilan","bonus"].indexOf(x[1])>=0&&isFinite(x[2])&&Math.abs(x[2])<1e12&&(x[1]==="bonus"?x[2]>0:x[2]<0)&&typeof x[3]==="string"&&x[3].trim();});
+  tambahan = tambahan.filter(function(x,i){var k=x.join("|").toLowerCase();return tambahan.findIndex(function(y){return y.join("|").toLowerCase()===k;})===i&&!TX.some(function(t){return t[0]===x[0]&&t[2]===x[2]&&t[1]===x[1]&&t[3].toLowerCase()===x[3].toLowerCase();});});
   function semua() { return TX.concat(tambahan); }
 
   // ---------- hitung ----------
@@ -304,10 +306,13 @@
     pill.textContent = s.keluar > s.totalAnggaran ? "LEWAT ANGGARAN" : "MASIH AMAN";
     pill.className = "pill " + (s.keluar > s.totalAnggaran ? "bad" : "ok");
     document.getElementById("status-card").classList.toggle("alert", s.keluar > s.totalAnggaran);
-    document.getElementById("hari-info").textContent = "Hari ke-" + HARI_KE + " dari 30, sisa " + SISA_HARI + " hari termasuk hari ini";
+    document.getElementById("hari-info").textContent = SEBELUM ? "Periode belum mulai, mulai 25 Nov 2026" : SESUDAH ? "Periode selesai 24 Des 2026, menunggu data periode berikutnya" : "Hari ke-" + HARI_KE + " dari 30, sisa " + SISA_HARI + " hari termasuk hari ini";
     document.getElementById("sisa-hari").textContent = SISA_HARI;
     document.getElementById("cash-left").textContent = rpj(s.sisaUang);
     document.getElementById("per-day").textContent = rp(s.perHari) + " / hari";
+    if (SEBELUM) document.getElementById("per-day-text").innerHTML = "Periode belum mulai. Batas aman dihitung mulai <b>25 Nov 2026</b>.";
+    else if (SESUDAH) document.getElementById("per-day-text").innerHTML = "Periode ini sudah selesai. Angka di atas hasil akhir periode 25 Nov – 24 Des 2026.";
+    else if (s.sisaUang < 0) document.getElementById("per-day-text").innerHTML = "Uang sudah <b>minus " + rpj(Math.abs(s.sisaUang)) + "</b>. Batas aman hari ini <b>Rp0</b>, tahan pengeluaran Lain-lain sampai gajian.";
     document.getElementById("save-target").textContent = rpj(JATAH_TABUNGAN);
     document.getElementById("save-text").innerHTML = s.kurangTabungan > 0
       ? "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b>, baru disetor <b>Rp0</b> — uang tersisa kurang <b>" + rpj(s.kurangTabungan) + "</b> untuk menutupnya. Tahan dulu pengeluaran Lain-lain supaya tabungan tidak makin tergerus."
@@ -355,7 +360,7 @@
     var list = document.getElementById("tx-list");
     list.innerHTML = "";
     var byDate = {};
-    semua().filter(function(x){var q=(document.getElementById("tx-search").value||"").toLowerCase();return !q||(x[3]+" "+(POS_NAMA[x[1]]||"Pemasukan")+" "+tglID(x[0])+" "+Math.abs(x[2])).toLowerCase().indexOf(q)>=0;}).slice().sort(function (a, b) { return a[0] < b[0] ? 1 : -1; }).forEach(function (x) {
+    semua().filter(function(x){var q=(document.getElementById("tx-search").value||"").toLowerCase().trim();var qn=q.replace(/[^0-9]/g,"");return !q||(x[3]+" "+(POS_NAMA[x[1]]||"Pemasukan")+" "+tglID(x[0])+" "+x[0]).toLowerCase().indexOf(q)>=0||(qn&&String(Math.abs(x[2])).indexOf(qn)>=0);}).slice().sort(function (a, b) { return a[0] < b[0] ? 1 : -1; }).forEach(function (x) {
       (byDate[x[0]] = byDate[x[0]] || []).push(x);
     });
     if (!Object.keys(byDate).length) list.appendChild(el("p","muted","Tidak ada transaksi yang cocok."));
