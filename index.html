@@ -9,67 +9,75 @@
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
-<meta name="theme-color" content="#166534">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#166534">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1712">
+<meta name="color-scheme" content="light dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="Anggaran sederhana 3 pos: kebutuhan pokok, cicilan, dan lain-lain.">
+<link rel="manifest" href="manifest.json">
 <style>
+  :root{--bg:#f2f5f1;--card:#fff;--text:#16221b;--muted:#4f6156;--line:#d9e3dc;--line2:#e7eee8;--accent:#1c7650;--accent-text:#14532d;--ok-bg:#dcefe4;--warn-bg:#fbecd2;--warn-text:#6b3f02;--bad-bg:#f9dedb;--bad-text:#7f1d1d;--alert-bg:#fdf3f2;--alert-line:#e5a3a0;--input-line:#aebfb4;--ghost:#e7eee8}
+  @media (prefers-color-scheme:dark){:root{--bg:#0d1712;--card:#16231b;--text:#edf5ef;--muted:#b7c8bc;--line:#2b4034;--line2:#24372c;--accent:#2f9e6e;--accent-text:#8fe0b6;--ok-bg:#173d2a;--warn-bg:#4a3510;--warn-text:#ffd58a;--bad-bg:#4a1f1d;--bad-text:#ffb4ab;--alert-bg:#2a1a19;--alert-line:#7a3b37;--input-line:#456152;--ghost:#24372c}}
   * { box-sizing: border-box; }
-  body { margin: 0; padding: 16px 12px 48px; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f2f5f1; color: #16221b; }
+  body { margin: 0; padding: calc(16px + env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) calc(48px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left)); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); -webkit-text-size-adjust:100%; }
   main { max-width: 640px; margin: 0 auto; }
   h1 { font-size: 22px; margin: 4px 0 2px; }
   h2 { font-size: 17px; margin: 0 0 10px; }
-  .sub { color: #59695f; margin: 0 0 16px; }
-  .card { background: #fff; border: 1px solid #d9e3dc; border-radius: 14px; padding: 16px; margin: 0 0 12px; }
-  .big { font-size: 34px; font-weight: 700; line-height: 1.15; }
-  .big small { font-size: 15px; font-weight: 500; color: #59695f; }
-  .muted { color: #59695f; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 0 0 12px; }
+  .big { font-size: 34px; font-weight: 700; line-height: 1.15; overflow-wrap:anywhere; }
+  .big small { font-size: 15px; font-weight: 500; color: var(--muted); }
+  .muted { color: var(--muted); }
   .pill { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; }
-  .ok { background: #dcefe4; color: #14532d; }
-  .warn { background: #fbecd2; color: #7c4a03; }
-  .bad { background: #f9dedb; color: #7f1d1d; }
-  .card.alert { border-color: #e5a3a0; background: #fdf3f2; }
-  .bar { height: 10px; background: #e7eee8; border-radius: 999px; overflow: hidden; margin: 8px 0 4px; }
-  .bar > i { display: block; height: 100%; background: #1c7650; border-radius: 999px; }
-  .bar > i.over { background: #b3261e; }
-  .bar > i.full { background: #1c7650; }
-  .row { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid #e7eee8; }
+  .ok { background: var(--ok-bg); color: var(--accent-text); }
+  .warn { background: var(--warn-bg); color: var(--warn-text); }
+  .bad { background: var(--bad-bg); color: var(--bad-text); }
+  .card.alert { border-color: var(--alert-line); background: var(--alert-bg); }
+  .bar { height: 10px; background: var(--line2); border-radius: 999px; overflow: hidden; margin: 8px 0 4px; }
+  .bar > i { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+  .bar > i.over { background: #d6453d; }
+  .row { display: flex; justify-content: space-between; align-items:center; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line2); }
   .row:first-of-type { border-top: 0; }
   .row b { white-space: nowrap; }
-  .in { color: #14532d; }
-  .out { color: #7f1d1d; }
-  ul { margin: 0; padding-left: 20px; }
-  li { margin: 4px 0; }
-  details { border-top: 1px solid #e7eee8; padding: 8px 0; }
+  .in { color: var(--accent-text); } .out { color: var(--bad-text); }
+  ul { margin: 0; padding-left: 20px; } li { margin: 4px 0; }
+  details { border-top: 1px solid var(--line2); padding: 4px 0; }
   details:first-of-type { border-top: 0; }
-  summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; align-items:center; min-height:44px; justify-content: space-between; gap: 12px; }
   summary::-webkit-details-marker { display: none; }
-  summary::after { content: "›"; color: #59695f; }
-  details[open ] summary::after { content: "⌄"; }
-  .tx { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; font-size: 14px; }
-  .tx span:first-child { color: #33413a; }
+  summary::after { content: "›"; color: var(--muted); }
+  details[open] summary::after { content: "⌄"; }
+  .tx { display: flex; justify-content: space-between; align-items:center; gap: 12px; padding: 5px 0; font-size: 14px; }
   .tx b { white-space: nowrap; font-weight: 600; }
+  .tx .del { width:auto; min-height:36px; padding:4px 10px; font-size:13px; }
   form.add { display: grid; gap: 8px; }
   form.add .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  input, select, button { font: inherit; padding: 10px; border: 1px solid #cbd8cf; border-radius: 10px; background: #fff; color: inherit; width: 100%; }
-  button { background: #1c7650; color: #fff; border: 0; font-weight: 700; cursor: pointer; }
-  button.ghost { background: #e7eee8; color: #16221b; }
-  .note { font-size: 13px; color: #59695f; }
-  footer { font-size: 13px; color: #59695f; margin-top: 20px; }
+  @media (max-width:380px){form.add .grid{grid-template-columns:1fr}}
+  input, select, button { font: inherit; font-size:16px; min-height:44px; padding: 10px; border: 1px solid var(--input-line); border-radius: 10px; background: var(--card); color: inherit; width: 100%; }
+  button { background: var(--accent); color: #fff; border: 0; font-weight: 700; cursor: pointer; }
+  button.ghost { background: var(--ghost); color: var(--text); }
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .note { font-size: 13px; color: var(--muted); }
+  footer { font-size: 13px; color: var(--muted); margin-top: 20px; }
 </style>
 </head>
 <body>
 <main>
   <h1>Anggaran Hidup Sederhana</h1>
-  <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data per 6 Des 2026 &middot; Hari ke-12 dari 30, sisa 18 hari</p>
+  <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data utama per 6 Des 2026 &middot; <span id="hari-info">Hari ke-12 dari 30, sisa 18 hari</span></p>
 
-  <section class="card alert" id="status-card">
+  <section class="card alert" id="status-card" aria-live="polite">
     <span class="pill bad" id="status-pill">LEWAT ANGGARAN</span>
     <div class="big" style="margin-top:10px"><span id="out-total">Rp16,58 jt</span> <small>dari <span id="budget-total">Rp14,17 jt</span></small></div>
-    <p style="margin:8px 0 0">Lewat <b id="over-amount">Rp2,41 jt</b>. Penyebabnya: Lain-lain sudah lewat jauh dari jatahnya, kebutuhan pokok juga lewat sedikit.</p>
+    <p style="margin:8px 0 0">Lewat <b id="over-amount">Rp2,41 jt</b>. Penyebabnya: Lain-lain sudah lewat jauh dari jatahnya, kebutuhan pokok juga lewat sedikit. Kelebihan ini mengurangi jatah tabungan bulan ini.</p>
   </section>
 
   <section class="card">
-    <h2>Uang yang tersisa</h2>
+    <h2>Sisa uang sampai gajian (24 Des)</h2>
     <div class="big" id="cash-left">Rp2,25 jt</div>
-    <p style="margin:8px 0 0">Artinya <b id="per-day">Rp124.917 / hari</b> untuk 18 hari ke depan, untuk semua kebutuhan.</p>
+    <p style="margin:8px 0 0">Batas aman hari ini: <b id="per-day">Rp124.917 / hari</b> untuk <span id="sisa-hari">18</span> hari ke depan, untuk semua kebutuhan.</p>
     <p style="margin:8px 0 0">Jatah tabungan bulan ini <b>Rp4,66 jt</b>, tapi baru disetor <b>Rp0</b> — dan uang tersisa tidak cukup untuk menutupnya. Kurang <b id="save-short">Rp2,41 jt</b>. Jadi: tahan dulu pengeluaran Lain-lain, kalau tidak, tabungan bulan ini tidak bisa penuh.</p>
   </section>
 
@@ -110,8 +118,8 @@
 
     <form class="add" id="add-form">
       <div class="grid">
-        <label>Tanggal<br><input type="date" id="f-tgl" value="2026-12-06" required></label>
-        <label>Jumlah (Rp)<br><input type="number" id="f-jml" min="1" placeholder="mis. 50000" required></label>
+        <label>Tanggal<br><input type="date" id="f-tgl" min="2026-11-25" max="2026-12-24" value="2026-12-06" required></label>
+        <label>Jumlah (Rp)<br><input type="number" id="f-jml" min="1" step="1" inputmode="numeric" autocomplete="off" placeholder="mis. 50000" required></label>
       </div>
       <label>Keterangan<br><input type="text" id="f-cat" maxlength="80" placeholder="mis. QRIS Warung makan" required></label>
       <div class="grid">
@@ -123,7 +131,7 @@
         </select></label>
         <label>&nbsp;<br><button type="submit">+ Catat</button></label>
       </div>
-      <p class="note" style="margin:0">Catatan baru tersimpan di HP ini saja (bukan di file ini dan bukan di artifact Claude). Untuk menyimpan permanen, tambahkan barisnya ke daftar <code>TX</code> di dalam file ini.</p>
+      <p class="note" style="margin:0">Catatan baru tersimpan di HP ini saja dan langsung ikut dihitung. Salah catat bisa dihapus per baris di daftar transaksi bawah.</p>
       <button type="button" class="ghost" id="reset-btn">Hapus catatan tambahan di HP ini</button>
     </form>
 
@@ -208,7 +216,10 @@
   var ANGGARAN = { pokok: 8500000, lain: 1500000, cicilan: 4166584 };
   // Jatah tabungan = gaji - pokok - lain-lain - cicilan (3.613.282) + pemasukan lain 1.045.000 ke pensiun
   var JATAH_TABUNGAN = 4658282; // darurat 3.613.282 + pensiun 1.045.000
-  var SISA_HARI = 18;
+  var MULAI = new Date(2026, 10, 25), SELESAI = new Date(2026, 11, 24);
+  var hariIni = new Date(); hariIni.setHours(0,0,0,0);
+  var HARI_KE = Math.min(30, Math.max(1, Math.floor((hariIni - MULAI) / 86400000) + 1));
+  var SISA_HARI = Math.max(1, 30 - HARI_KE);
   var GOALS = [
     { nama: "Dana darurat", saldo: 0, target: 60000000, ket: "Belum ada, kurang Rp60 jt" },
     { nama: "Investasi pensiun", saldo: 0, target: 2550000000, ket: "Belum ada, pensiun umur 55, 20 tahun lagi" },
@@ -241,6 +252,8 @@
   // ---------- data tambahan (hanya di HP ini) ----------
   var tambahan = [];
   try { tambahan = JSON.parse(localStorage.getItem(KEY) || "[]") || []; } catch (e) { tambahan = []; }
+  if (!Array.isArray(tambahan)) tambahan = [];
+  tambahan = tambahan.filter(function(x){return Array.isArray(x)&&/^\d{4}-\d{2}-\d{2}$/.test(x[0])&&["pokok","lain","cicilan","bonus"].indexOf(x[1])>=0&&isFinite(x[2])&&x[2]!==0&&typeof x[3]==="string";});
   function semua() { return TX.concat(tambahan); }
 
   // ---------- hitung ----------
@@ -270,7 +283,12 @@
     document.getElementById("out-total").textContent = rpj(s.keluar);
     document.getElementById("budget-total").textContent = rpj(s.totalAnggaran);
     document.getElementById("over-amount").textContent = rpj(Math.max(0, s.keluar - s.totalAnggaran));
-    document.getElementById("status-pill").textContent = s.keluar > s.totalAnggaran ? "LEWAT ANGGARAN" : "MASIH AMAN";
+    var pill = document.getElementById("status-pill");
+    pill.textContent = s.keluar > s.totalAnggaran ? "LEWAT ANGGARAN" : "MASIH AMAN";
+    pill.className = "pill " + (s.keluar > s.totalAnggaran ? "bad" : "ok");
+    document.getElementById("status-card").classList.toggle("alert", s.keluar > s.totalAnggaran);
+    document.getElementById("hari-info").textContent = "Hari ke-" + HARI_KE + " dari 30, sisa " + SISA_HARI + " hari";
+    document.getElementById("sisa-hari").textContent = SISA_HARI;
     document.getElementById("cash-left").textContent = rpj(s.sisaUang);
     document.getElementById("per-day").textContent = rp(s.perHari) + " / hari";
     document.getElementById("save-short").textContent = rpj(s.kurangTabungan);
@@ -291,7 +309,7 @@
       div.appendChild(head);
       div.appendChild(el("div", "big", rpj(pakai) + " "));
       div.lastChild.appendChild(el("small", null, "dari " + rpj(jatah) + " (" + pct + "%)"));
-      var bar = el("div", "bar"), isi = el("i");
+      var bar = el("div", "bar"), isi = el("i"); bar.setAttribute("role","progressbar"); bar.setAttribute("aria-valuemin","0"); bar.setAttribute("aria-valuemax","100"); bar.setAttribute("aria-valuenow", Math.min(100,pct));
       isi.className = pct >= 100 && k !== "cicilan" ? "over" : "full";
       isi.style.width = Math.min(100, pct) + "%";
       bar.appendChild(isi); div.appendChild(bar);
@@ -307,7 +325,7 @@
       div.appendChild(el("b", null, g.nama));
       div.appendChild(el("div", "big", rpj(g.saldo) + " "));
       div.lastChild.appendChild(el("small", null, "dari " + rpj(g.target) + " (" + pct + "%)"));
-      var bar = el("div", "bar"), isi = el("i");
+      var bar = el("div", "bar"), isi = el("i"); bar.setAttribute("role","progressbar"); bar.setAttribute("aria-valuemin","0"); bar.setAttribute("aria-valuemax","100"); bar.setAttribute("aria-valuenow", Math.min(100,pct));
       isi.style.width = Math.min(100, pct) + "%";
       bar.appendChild(isi); div.appendChild(bar);
       div.appendChild(el("p", "muted", g.ket));
@@ -333,6 +351,13 @@
         var r = el("div", "tx");
         r.appendChild(el("span", null, x[3]));
         r.appendChild(el("b", x[2] >= 0 ? "in" : "out", (x[2] >= 0 ? "+ " : "− ") + rp(Math.abs(x[2]))));
+        var idx = tambahan.indexOf(x);
+        if (idx >= 0) {
+          var del = el("button", "ghost del", "Hapus");
+          del.type = "button"; del.setAttribute("aria-label", "Hapus catatan " + x[3]);
+          del.addEventListener("click", function(){ tambahan.splice(idx,1); try{localStorage.setItem(KEY,JSON.stringify(tambahan));}catch(e){} render(); });
+          r.appendChild(del);
+        }
         det.appendChild(r);
       });
       list.appendChild(det);
@@ -353,12 +378,17 @@
     render();
   });
   document.getElementById("reset-btn").addEventListener("click", function () {
+    if (tambahan.length && !window.confirm("Hapus semua catatan tambahan di HP ini?")) return;
     tambahan = [];
     try { localStorage.removeItem(KEY); } catch (e) {}
     render();
   });
 
+  var fTgl = document.getElementById("f-tgl");
+  var iso = hariIni.getFullYear() + "-" + String(hariIni.getMonth()+1).padStart(2,"0") + "-" + String(hariIni.getDate()).padStart(2,"0");
+  fTgl.value = iso < fTgl.min ? fTgl.min : iso > fTgl.max ? fTgl.max : iso;
   render();
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(function(){});
 })();
 </script>
 </body>
