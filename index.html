@@ -75,7 +75,7 @@
 <body>
 <main>
   <h1>Anggaran Hidup Sederhana</h1>
-  <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data utama per 10 Des 2026 &middot; <span id="hari-info">Hari ke-17 dari 30, sisa 14 hari termasuk hari ini</span></p>
+  <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data utama per 11 Des 2026 &middot; <span id="hari-info">Hari ke-17 dari 30, sisa 14 hari termasuk hari ini</span></p>
 
   <section class="card alert" id="status-card" aria-live="polite">
     <p class="decision" id="decision-text">Keputusan hari ini: STOP Lain-lain dulu.</p>
@@ -88,16 +88,16 @@
   </section>
 
   <section class="card" id="transfer-plan" aria-live="polite">
-    <span class="pill warn">LANGKAH BERIKUTNYA — BELUM DITRANSFER</span>
-    <h2 style="margin-top:10px">Amankan jatah tabungan hari ini</h2>
-    <p class="decision">Transfer Rp4.658.282 dari BNI ke BSI.</p>
-    <p style="margin:8px 0 0">Ini jatah tabungan periode ini yang belum disetor: dana darurat <b>Rp3.613.282</b> + porsi pensiun <b>Rp1.045.000</b>. Pindahkan sekarang supaya tidak terpakai belanja Lain-lain.</p>
-    <div class="row"><span>Sesudah transfer — BSI</span><b>Rp11.658.282,40</b></div>
-    <div class="row"><span>Sesudah transfer — BNI untuk hidup sampai 24 Des</span><b>Rp13.661.473</b></div>
-    <p style="margin:8px 0 0">Di dalam BSI nanti, <b>Rp1.045.000 adalah porsi pensiun</b>, bukan semuanya dana darurat. Lakukan bila tidak ada kewajiban besar lain sebelum 24 Des selain kebutuhan pokok harian.</p>
-    <p style="margin:8px 0 0"><b>Transfer ini belum tercatat sebagai sudah terjadi.</b> Sesudah transfer di aplikasi BNI, kirim screenshot buktinya ke KIRA; KIRA yang mencatat setoran di aplikasi anggaran tanpa dobel.</p>
+    <span class="pill ok">SUDAH DITRANSFER — 11 DES 2026</span>
+    <h2 style="margin-top:10px">Jatah tabungan sudah diamankan</h2>
+    <p class="decision">Transfer Rp4.658.282 dari BNI ke BSI berhasil.</p>
+    <p style="margin:8px 0 0">Jatah tabungan periode ini sudah disetor: dana darurat <b>Rp3.613.282</b> + porsi pensiun <b>Rp1.045.000</b>, biaya transfer <b>Rp2.500</b>. Total keluar dari BNI <b>Rp4.660.782</b>.</p>
+    <div class="row"><span>Saldo BSI sesudah transfer</span><b>Rp11.658.282,40</b></div>
+    <div class="row"><span>Saldo BNI sesudah transfer dan biaya</span><b>Rp13.658.973</b></div>
+    <p style="margin:8px 0 0">Di dalam BSI, <b>Rp1.045.000 adalah porsi pensiun</b> dan sisanya dana darurat. BSI jangan dipakai belanja.</p>
+    <p style="margin:8px 0 0"><b>Sudah tercatat resmi tanpa dobel.</b> Keputusan sampai 24 Des: STOP Lain-lain, kebutuhan pokok seperlunya, dan jangan ambil lagi uang tabungan di BSI.</p>
     <div class="quick">
-      <button type="button" id="copy-transfer-amount">Salin nominal Rp4.658.282</button>
+      <button type="button" id="copy-transfer-amount">Salin nominal transfer</button>
       <button type="button" class="ghost" id="copy-transfer-note">Salin catatan transfer</button>
     </div>
     <p class="note" id="copy-transfer-status" style="margin:8px 0 0" role="status"></p>
@@ -113,16 +113,16 @@
 
   <section class="card">
     <h2>Saldo rekening nyata</h2>
-    <div class="big med" id="real-balance">Rp18,32 jt</div>
-    <p style="margin:8px 0 0">Saldo efektif BNI Taplus utama per <b>11 Des 2026 pukul 10.31 WITA</b>, bertambah karena bonus kantor. Nomor rekening tidak ditampilkan.</p>
+    <div class="big med" id="real-balance">Rp13,66 jt</div>
+    <p style="margin:8px 0 0">Saldo BNI sesudah transfer tabungan dan biaya pada <b>11 Des 2026</b>: Rp18.319.755 − Rp4.660.782 = <b>Rp13.658.973</b>. Nomor rekening tidak ditampilkan.</p>
     <p style="margin:8px 0 0"><b>Saldo rekening tidak sama dengan sisa anggaran.</b> Saldo ini bisa berisi saldo sebelum periode gaji dan bonus yang jumlah rincinya belum terbukti, jadi belum KIRA masukkan sebagai pemasukan periode. Batas aman dan jatah tabungan belum berubah sampai jumlah serta tanggal bonus dipastikan.</p>
     <p style="margin:8px 0 0">Selisih saldo nyata terhadap sisa kas periode: <b id="balance-diff">Rp17,06 jt</b>. Selisih ini <b>bukan otomatis jumlah bonus</b>.</p>
-    <div class="row"><span>BSI Easy Wadiah — dana darurat</span><b>Rp7.000.000,40</b></div>
-    <div class="row"><span>Total BNI + BSI</span><b>Rp25.319.755,40</b></div>
+    <div class="row"><span>BSI — dana darurat + porsi pensiun</span><b>Rp11.658.282,40</b></div>
+    <div class="row"><span>Total BNI + BSI</span><b>Rp25.317.255,40</b></div>
     <p style="margin:8px 0 0"><b>BSI jangan dipakai belanja.</b> Itu dana darurat yang tetap dijaga. Bonus di BNI sebaiknya pertama dipakai menutup kekurangan jatah tabungan periode ini, bukan menaikkan batas Lain-lain.</p>
     <details class="add-wrap" style="margin:12px 0 0"><summary>Perbarui saldo nyata di HP ini</summary>
       <form class="add" id="balance-form">
-        <label>Saldo efektif terbaru (Rp)<br><input type="number" id="f-balance" min="0" step="1" inputmode="numeric" value="18319755" required></label>
+        <label>Saldo efektif terbaru (Rp)<br><input type="number" id="f-balance" min="0" step="1" inputmode="numeric" value="13658973" required></label>
         <button type="submit">Simpan saldo nyata</button>
         <p class="note" style="margin:0">Hanya mengubah tampilan saldo nyata di HP ini, tidak mengubah pemasukan, pengeluaran, atau batas aman.</p>
       </form>
@@ -133,7 +133,7 @@
     <h2>Hidup sederhana dari uang yang ada</h2>
     <p class="decision">BNI untuk hidup, BSI untuk darurat.</p>
     <ul>
-      <li><b>BSI Rp7.000.000,40 jangan disentuh</b> untuk belanja, jajan, atau menutup Lain-lain.</li>
+      <li><b>BSI Rp11.658.282,40 jangan disentuh</b> untuk belanja, jajan, atau menutup Lain-lain.</li>
       <li><b>BNI adalah uang hidup dan bonus.</b> Saldo besar bukan berarti batas belanja ikut besar.</li>
       <li><b>Bonus dialokasikan dulu:</b> pertama tutup kekurangan jatah tabungan periode ini, lalu tambah dana darurat/pensiun. Lain-lain tidak dinaikkan hanya karena ada bonus.</li>
       <li><b>Sampai 24 Des:</b> STOP Lain-lain, kebutuhan pokok seperlunya, dan jaga sisa kas periode. Batas darurat kas tampil di kartu atas.</li>
@@ -165,7 +165,7 @@
   <section class="card">
     <h2>Tabungan</h2>
     <div id="goals-list"></div>
-    <p style="margin:10px 0 0">Setoran bulan ini: <b id="setor-total">Rp0</b>. Dana darurat <b>Rp7.000.000,40</b> tersimpan di BSI Easy Wadiah per 11 Des 2026 pukul 10.32 WITA; investasi pensiun awal <b>Rp0</b>. Setoran baru yang dicatat di aplikasi langsung menambah saldo tujuan.</p>
+    <p style="margin:10px 0 0">Setoran bulan ini: <b id="setor-total">Rp4,66 jt</b>. Dana darurat di BSI menjadi <b>Rp10.613.282,40</b> dan porsi pensiun <b>Rp1.045.000</b> sesudah transfer 11 Des 2026. Setoran baru yang dicatat di aplikasi langsung menambah saldo tujuan.</p>
     <p style="margin:8px 0 0"><b>Cara menabungnya simpel:</b> pisahkan jatah tabungan di awal bulan sebelum belanja Lain-lain. Sesudah cicilan selesai Apr 2027, uang cicilan yang bebas dialihkan ke dana darurat, lalu investasi pensiun. Patokan umum dana darurat 3–6 kali pengeluaran bulanan, diisi bertahap dan disimpan terpisah supaya mudah dipakai saat darurat.</p>
   </section>
 
@@ -189,7 +189,7 @@
   </section>
 
   <section class="card">
-    <h2 id="tx-heading">Transaksi 25 Nov – 10 Des 2026</h2>
+    <h2 id="tx-heading">Transaksi 25 Nov – 11 Des 2026</h2>
     <p class="muted" style="margin-top:0"><span id="tx-count">75</span> catatan &middot; Pemasukan <span class="in" id="tx-in">Rp18,82 jt</span> &middot; Belanja <span class="out" id="tx-out">Rp17,57 jt</span> &middot; Setor tabungan <span id="tx-save">Rp0</span></p>
 
     <label>Cari transaksi<br><input type="search" id="tx-search" placeholder="mis. Tokopedia, QRIS, keluarga" autocomplete="off"></label>
@@ -231,7 +231,7 @@
   </section>
 
   <footer>
-    Angka dihitung dari daftar transaksi di halaman ini, data utama per 10 Des 2026. Saldo nyata BNI per 11 Des 2026 pukul 10.31 WITA ditampilkan terpisah dan bonus belum dimasukkan ke pemasukan periode karena jumlah rincinya belum terbukti. Catatan tambahan hanya tersimpan di HP ini. Untuk update berikutnya, kirim screenshot transaksi ke KIRA, nanti data utama diperbarui tanpa dobel.
+    Angka dihitung dari daftar transaksi di halaman ini, data utama per 11 Des 2026. Saldo nyata BNI sesudah transfer tabungan ditampilkan terpisah dan bonus belum dimasukkan ke pemasukan periode karena jumlah rincinya belum terbukti. Catatan tambahan hanya tersimpan di HP ini. Untuk update berikutnya, kirim screenshot transaksi ke KIRA, nanti data utama diperbarui tanpa dobel.
   </footer>
 </main>
 
@@ -315,7 +315,10 @@
     ["2026-12-09","lain",-250000,"Tarik Tunai ATM Depo Gemilang 2"],
     ["2026-12-10","lain",-125700,"QRIS Shopee Indonesia"],
     ["2026-12-10","lain",-100000,"Transfer BTPN"],
-    ["2026-12-10","lain",-2500,"Biaya Transfer BI-FAST"]
+    ["2026-12-10","lain",-2500,"Biaya Transfer BI-FAST"],
+    ["2026-12-11","tabungan",-3613282,"Setor dana darurat BSI"],
+    ["2026-12-11","pensiun",-1045000,"Setor porsi pensiun ke BSI"],
+    ["2026-12-11","lain",-2500,"Biaya transfer tabungan BNI ke BSI"]
   ];
   var ANGGARAN = { pokok: 8500000, lain: 1500000, cicilan: 4166584 };
   // Jatah tabungan = gaji - pokok - lain-lain - cicilan (3.613.282) + pemasukan lain 1.045.000 ke pensiun
@@ -331,7 +334,7 @@
     { nama: "Dana kuliah anak", saldo: 0, target: 305000000, ket: "Mulai Des 2027, Rp800 rb/bulan" }
   ];
   var POS_NAMA = { pokok: "Kebutuhan pokok", lain: "Lain-lain", cicilan: "Cicilan kartu", tabungan: "Setor dana darurat BSI", pensiun: "Setor investasi pensiun" };
-  var SALDO_NYATA_AWAL = 18319755, KEY_SALDO = "anggaran-saldo-nyata-v1", editIndex = -1;
+  var SALDO_NYATA_AWAL = 13658973, KEY_SALDO = "anggaran-saldo-nyata-v1", editIndex = -1;
   var KEY = "anggaran-sederhana-tambahan-v1";
 
   // ---------- format ----------
@@ -426,7 +429,9 @@
     else if (SESUDAH) document.getElementById("per-day-text").innerHTML = "Periode ini sudah selesai. Angka di atas hasil akhir periode 25 Nov – 24 Des 2026.";
     else if (s.sisaUang < 0) document.getElementById("per-day-text").innerHTML = "Uang sudah <b>minus " + rpj(Math.abs(s.sisaUang)) + "</b>. Batas aman hari ini <b>Rp0</b>, tahan pengeluaran Lain-lain sampai gajian.";
     document.getElementById("save-target").textContent = rpj(JATAH_TABUNGAN);
-    document.getElementById("save-text").innerHTML = s.kurangTabungan > 0
+    document.getElementById("save-text").innerHTML = s.setor >= JATAH_TABUNGAN
+      ? "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b> sudah disetor penuh ke BSI. Batas Lain-lain sampai 24 Des: <b>Rp0</b>; kebutuhan pokok seperlunya dari BNI, jangan ambil tabungan BSI."
+      : s.kurangTabungan > 0
       ? "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b>, baru disetor <b>" + rpj(s.setor) + "</b> — uang tersisa kurang <b>" + rpj(s.kurangTabungan) + "</b> untuk menutupnya. Tahan dulu pengeluaran Lain-lain supaya tabungan tidak makin tergerus."
       : "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b>, baru disetor <b>" + rpj(s.setor) + "</b>. Uang tersisa cukup, pisahkan jatah ini sekarang supaya tidak terpakai.";
     document.getElementById("tx-count").textContent = semua().length;
@@ -536,7 +541,7 @@
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(teks).then(function(){status.textContent=pesan;}).catch(gagal);}
     else gagal();
   }
-  document.getElementById("copy-transfer-amount").addEventListener("click",function(){salinTeks("4658282","Nominal Rp4.658.282 tersalin. Tempel di aplikasi BNI.");});
+  document.getElementById("copy-transfer-amount").addEventListener("click",function(){salinTeks("4658282","Nominal Rp4.658.282 tersalin. ");});
   document.getElementById("copy-transfer-note").addEventListener("click",function(){salinTeks("Jatah tabungan periode 25 Nov-24 Des 2026: dana darurat Rp3.613.282 + pensiun Rp1.045.000","Catatan transfer tersalin.");});
   document.getElementById("balance-form").addEventListener("submit",function(ev){
     ev.preventDefault();
