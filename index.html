@@ -65,31 +65,61 @@
   :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
   .note { font-size: 13px; color: var(--muted); }
   footer { font-size: 13px; color: var(--muted); margin-top: 20px; }
+  .quick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{width:auto;min-height:44px;padding:8px 12px}
+  .tx .acts{display:flex;gap:6px}.tx .acts button{width:auto;min-height:44px;padding:4px 10px;font-size:13px}
+  .decision{font-size:18px;font-weight:800;margin:0 0 6px}
+  @media(max-width:380px){.quick{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <main>
   <h1>Anggaran Hidup Sederhana</h1>
-  <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data utama per 9 Des 2026 &middot; <span id="hari-info">Hari ke-16 dari 30, sisa 15 hari termasuk hari ini</span></p>
+  <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data utama per 10 Des 2026 &middot; <span id="hari-info">Hari ke-17 dari 30, sisa 14 hari termasuk hari ini</span></p>
+
+  <section class="card alert" id="status-card" aria-live="polite">
+    <p class="decision" id="decision-text">Keputusan hari ini: STOP Lain-lain dulu.</p>
+    <span class="pill bad" id="status-pill">LEWAT ANGGARAN BELANJA</span>
+    <p style="margin:10px 0 0">Sisa anggaran belanja: <b id="budget-left">−Rp3,40 jt</b>. Artinya jatah belanja periode ini sudah habis dan kelebihan belanja mulai memakan jatah tabungan.</p>
+    <div class="quick">
+      <button type="button" id="quick-add">+ Catat transaksi</button>
+      <button type="button" class="ghost" id="quick-tx">Lihat transaksi</button>
+    </div>
+  </section>
 
   <section class="card">
-    <h2>Sisa uang sampai gajian (24 Des)</h2>
-    <div class="big" id="cash-left">Rp1,49 jt</div>
-    <p style="margin:8px 0 0" id="per-day-text">Batas aman hari ini: <b id="per-day">Rp99.025 / hari</b> termasuk hari ini, untuk <span id="sisa-hari">15</span> hari sampai gajian, untuk semua kebutuhan. Hari ini tahan Lain-lain di bawah batas ini.</p>
+    <h2>Sisa kas periode sampai gajian (24 Des)</h2>
+    <div class="big" id="cash-left">Rp1,26 jt</div>
+    <p style="margin:8px 0 0" id="per-day-text">Batas darurat kas: <b id="per-day">Rp89.798 / hari</b> untuk <span id="sisa-hari">14</span> hari termasuk hari ini. Ini <b>bukan jatah jajan</b>: uang ini sisa jatah tabungan, jadi pakai hanya untuk kebutuhan pokok yang benar-benar perlu.</p>
+    <p style="margin:8px 0 0" id="today-text">Sudah keluar hari ini: <b id="today-out">Rp0</b>.</p>
     <p style="margin:8px 0 0" id="save-text">Jatah tabungan bulan ini <b id="save-target">Rp4,66 jt</b>, baru disetor <b>Rp0</b>.</p>
   </section>
 
-  <section class="card alert" id="status-card" aria-live="polite">
-    <span class="pill bad" id="status-pill">LEWAT ANGGARAN</span>
-    <div class="big" style="margin-top:10px"><span id="out-total">Rp17,34 jt</span> <small>dari <span id="budget-total">Rp14,17 jt</span></small></div>
-    <p style="margin:8px 0 0"><span id="status-text">Lewat anggaran.</span> Kelebihan ini mengurangi jatah tabungan bulan ini.</p>
+  <section class="card">
+    <h2>Saldo rekening nyata</h2>
+    <div class="big med" id="real-balance">Rp18,32 jt</div>
+    <p style="margin:8px 0 0">Saldo efektif BNI Taplus utama per <b>11 Des 2026 pukul 10.31 WITA</b>, bertambah karena bonus kantor. Nomor rekening tidak ditampilkan.</p>
+    <p style="margin:8px 0 0"><b>Saldo rekening tidak sama dengan sisa anggaran.</b> Saldo ini bisa berisi saldo sebelum periode gaji dan bonus yang jumlah rincinya belum terbukti, jadi belum KIRA masukkan sebagai pemasukan periode. Batas aman dan jatah tabungan belum berubah sampai jumlah serta tanggal bonus dipastikan.</p>
+    <p style="margin:8px 0 0">Selisih saldo nyata terhadap sisa kas periode: <b id="balance-diff">Rp17,06 jt</b>. Selisih ini <b>bukan otomatis jumlah bonus</b>.</p>
+    <details class="add-wrap" style="margin:12px 0 0"><summary>Perbarui saldo nyata di HP ini</summary>
+      <form class="add" id="balance-form">
+        <label>Saldo efektif terbaru (Rp)<br><input type="number" id="f-balance" min="0" step="1" inputmode="numeric" value="18319755" required></label>
+        <button type="submit">Simpan saldo nyata</button>
+        <p class="note" style="margin:0">Hanya mengubah tampilan saldo nyata di HP ini, tidak mengubah pemasukan, pengeluaran, atau batas aman.</p>
+      </form>
+    </details>
   </section>
 
   <section class="card">
-    <h2>Model yang dipakai</h2>
+    <h2>Total belanja periode</h2>
+    <div class="big"><span id="out-total">Rp17,57 jt</span> <small>dari <span id="budget-total">Rp14,17 jt</span></small></div>
+    <p style="margin:8px 0 0"><span id="status-text">Lewat anggaran.</span> Setoran tabungan tidak dihitung sebagai belanja.</p>
+  </section>
+
+  <section class="card"><details><summary>Model yang dipakai: tabungan dulu, baru belanja</summary>
     <p style="margin:0"><b>Tabungan dulu, baru belanja.</b> Setiap gajian, pisahkan jatah tabungan di awal, bayar kebutuhan pokok dan cicilan, sisanya baru untuk Lain-lain dengan batas aman harian.</p>
     <p style="margin:8px 0 0">Model 50/30/20 tidak dipaksakan karena kebutuhan pokok dan cicilanmu sudah besar. Yang penting urutannya benar dan Lain-lain tidak memakan jatah tabungan.</p>
-    <p style="margin:8px 0 0"><b>Gajian berikutnya:</b> hari gajian juga, pindahkan jatah tabungan ke BSI sebelum belanja Lain-lain. Uang yang sudah dipindah jangan diambil lagi untuk belanja.</p>
+    <p style="margin:8px 0 0"><b>Gajian berikutnya:</b> hari gajian juga, pindahkan jatah tabungan ke BSI sebelum belanja Lain-lain. Uang yang sudah dipindah jangan diambil lagi untuk belanja.</p></details>
   </section>
 
   <section class="card">
@@ -101,40 +131,39 @@
   <section class="card">
     <h2>Tabungan</h2>
     <div id="goals-list"></div>
-    <p style="margin:10px 0 0">Setoran bulan ini: <b>Rp0</b>. Dana darurat <b>Rp7 jt</b> tersimpan di BSI; investasi pensiun belum ada isinya.</p>
+    <p style="margin:10px 0 0">Setoran bulan ini: <b id="setor-total">Rp0</b>. Dana darurat awal <b>Rp7 jt</b> tersimpan di BSI; investasi pensiun awal <b>Rp0</b>. Setoran baru yang dicatat di aplikasi langsung menambah saldo tujuan.</p>
     <p style="margin:8px 0 0"><b>Cara menabungnya simpel:</b> pisahkan jatah tabungan di awal bulan sebelum belanja Lain-lain. Sesudah cicilan selesai Apr 2027, uang cicilan yang bebas dialihkan ke dana darurat, lalu investasi pensiun. Patokan umum dana darurat 3–6 kali pengeluaran bulanan, diisi bertahap dan disimpan terpisah supaya mudah dipakai saat darurat.</p>
   </section>
 
   <section class="card">
     <h2>Cicilan jangka panjang — sisa Rp4,18 jt</h2>
-    <p style="margin:0">Ini sisa cicilan sesudah pembayaran bulan ini. Total cicilan Rp13,36 jt, sudah lunas Rp9,18 jt. Selesai <b>Apr 2027</b>.</p>
+    <p style="margin:0">Ini sisa cicilan jangka panjang sesudah pembayaran bulan ini, bukan tagihan yang harus dibayar lagi pada periode gaji ini. Total cicilan Rp13,36 jt, sudah lunas Rp9,18 jt. Selesai <b>Apr 2027</b>.</p>
     <ul style="margin-top:8px">
       <li>Rp2,80 jt — lunas Des 2026</li>
       <li>Rp1,38 jt — lunas Apr 2027</li>
     </ul>
   </section>
 
-  <section class="card">
-    <h2>Rencana singkat</h2>
+  <section class="card"><details><summary>Rencana singkat jangka panjang</summary>
     <ul>
       <li><b>Fase 1 — Nov 2026–Apr 2027:</b> selesaikan cicilan, lalu isi dana darurat.</li>
       <li><b>Fase 2 — Mei–Des 2027:</b> siapkan dana kuliah anak mulai Des 2027 Rp800 rb/bulan, dana darurat mendekati target Rp60 jt, mulai investasi pensiun.</li>
       <li><b>Fase 3 — 2028–2031:</b> investasi pensiun Rp6–8 jt/bulan, target Rp450 jt.</li>
       <li><b>Fase 4 — 2032–2046:</b> terus investasi menuju target pensiun umur 55 sebesar Rp2,55 miliar.</li>
     </ul>
-    <p class="note" style="margin:10px 0 0">Rencana ini perkiraan untuk arah menabung, bukan janji hasil. Angkanya perlu ditinjau lagi bila gaji, cicilan, atau kebutuhan berubah.</p>
+    <p class="note" style="margin:10px 0 0">Rencana ini perkiraan untuk arah menabung, bukan janji hasil. Angkanya perlu ditinjau lagi bila gaji, cicilan, atau kebutuhan berubah.</p></details>
   </section>
 
   <section class="card">
-    <h2>Transaksi 25 Nov – 9 Des 2026</h2>
-    <p class="muted" style="margin-top:0"><span id="tx-count">72</span> catatan &middot; Pemasukan <span class="in" id="tx-in">Rp18,82 jt</span> &middot; Pengeluaran <span class="out" id="tx-out">Rp17,34 jt</span></p>
+    <h2 id="tx-heading">Transaksi 25 Nov – 10 Des 2026</h2>
+    <p class="muted" style="margin-top:0"><span id="tx-count">75</span> catatan &middot; Pemasukan <span class="in" id="tx-in">Rp18,82 jt</span> &middot; Belanja <span class="out" id="tx-out">Rp17,57 jt</span> &middot; Setor tabungan <span id="tx-save">Rp0</span></p>
 
     <label>Cari transaksi<br><input type="search" id="tx-search" placeholder="mis. Tokopedia, QRIS, keluarga" autocomplete="off"></label>
-    <details class="add-wrap"><summary>Catat transaksi baru</summary>
+    <details class="add-wrap" id="add-wrap"><summary id="add-summary">Catat transaksi baru</summary>
     <form class="add" id="add-form">
       <div class="grid">
-        <label>Tanggal<br><input type="date" id="f-tgl" min="2026-11-25" max="2026-12-24" value="2026-12-09" required></label>
-        <label>Jumlah (Rp)<br><input type="number" id="f-jml" min="1" step="1" inputmode="numeric" autocomplete="off" placeholder="mis. 50000" required></label>
+        <label>Tanggal<br><input type="date" id="f-tgl" min="2026-11-25" max="2026-12-24" value="2026-12-11" required></label>
+        <label>Jumlah (Rp)<br><input type="number" id="f-jml" min="1" step="1" inputmode="numeric" autocomplete="off" placeholder="mis. 50000" required><span class="note" id="amount-preview"></span></label>
       </div>
       <label>Keterangan<br><input type="text" id="f-cat" maxlength="80" placeholder="mis. QRIS Warung makan" required></label>
       <div class="grid">
@@ -142,11 +171,25 @@
           <option value="lain">Lain-lain</option>
           <option value="pokok">Kebutuhan pokok</option>
           <option value="cicilan">Cicilan</option>
+          <option value="tabungan">Setor dana darurat BSI</option>
+          <option value="pensiun">Setor investasi pensiun</option>
           <option value="bonus">Pemasukan</option>
         </select></label>
-        <label>&nbsp;<br><button type="submit">+ Catat</button></label>
+        <label>&nbsp;<br><button type="submit" id="submit-btn">+ Catat</button></label>
       </div>
-      <p class="note" style="margin:0">Catatan baru tersimpan di HP ini saja dan langsung ikut dihitung. Salah catat bisa dihapus per baris di daftar transaksi bawah.</p>
+      <p class="note" style="margin:0">Catatan baru tersimpan di HP ini saja dan langsung ikut dihitung. Setoran tabungan mengurangi sisa kas, tetapi tidak dihitung belanja. Catatan tambahan bisa diubah atau dihapus per baris.</p>
+      <div class="chips" aria-label="Jumlah cepat">
+        <button type="button" class="ghost quick-amount" data-amount="10000">10 rb</button>
+        <button type="button" class="ghost quick-amount" data-amount="20000">20 rb</button>
+        <button type="button" class="ghost quick-amount" data-amount="50000">50 rb</button>
+        <button type="button" class="ghost quick-amount" data-amount="100000">100 rb</button>
+      </div>
+      <p class="note" id="local-note" style="margin:0"></p>
+      <div class="quick">
+        <button type="button" class="ghost" id="backup-btn">Cadangkan catatan</button>
+        <label class="note">Pulihkan cadangan<input type="file" id="restore-file" accept="application/json,.json"></label>
+      </div>
+      <button type="button" class="ghost" id="copy-summary">Salin ringkasan untuk KIRA</button>
       <button type="button" class="ghost" id="reset-btn" hidden>Hapus catatan tambahan di HP ini</button>
     </form>
     </details>
@@ -154,7 +197,7 @@
   </section>
 
   <footer>
-    Angka dihitung dari daftar transaksi di halaman ini, data utama per 9 Des 2026. Catatan tambahan hanya tersimpan di HP ini. Untuk update berikutnya, kirim screenshot transaksi ke KIRA, nanti data utama diperbarui tanpa dobel.
+    Angka dihitung dari daftar transaksi di halaman ini, data utama per 10 Des 2026. Saldo nyata BNI per 11 Des 2026 pukul 10.31 WITA ditampilkan terpisah dan bonus belum dimasukkan ke pemasukan periode karena jumlah rincinya belum terbukti. Catatan tambahan hanya tersimpan di HP ini. Untuk update berikutnya, kirim screenshot transaksi ke KIRA, nanti data utama diperbarui tanpa dobel.
   </footer>
 </main>
 
@@ -253,7 +296,8 @@
     { nama: "Investasi pensiun", saldo: 0, target: 2550000000, ket: "Belum ada isinya. Langkah pertama bukan mengejar Rp2,55 miliar sekaligus, tetapi mulai menyetor rutin dari jatah tabungan sesudah dana darurat lebih kuat." },
     { nama: "Dana kuliah anak", saldo: 0, target: 305000000, ket: "Mulai Des 2027, Rp800 rb/bulan" }
   ];
-  var POS_NAMA = { pokok: "Kebutuhan pokok", lain: "Lain-lain", cicilan: "Cicilan kartu" };
+  var POS_NAMA = { pokok: "Kebutuhan pokok", lain: "Lain-lain", cicilan: "Cicilan kartu", tabungan: "Setor dana darurat BSI", pensiun: "Setor investasi pensiun" };
+  var SALDO_NYATA_AWAL = 18319755, KEY_SALDO = "anggaran-saldo-nyata-v1", editIndex = -1;
   var KEY = "anggaran-sederhana-tambahan-v1";
 
   // ---------- format ----------
@@ -281,23 +325,38 @@
   var tambahan = [];
   try { tambahan = JSON.parse(localStorage.getItem(KEY) || "[]") || []; } catch (e) { tambahan = []; }
   if (!Array.isArray(tambahan)) tambahan = [];
-  tambahan = tambahan.filter(function(x){return Array.isArray(x)&&/^\d{4}-\d{2}-\d{2}$/.test(x[0])&&x[0]>="2026-11-25"&&x[0]<="2026-12-24"&&["pokok","lain","cicilan","bonus"].indexOf(x[1])>=0&&isFinite(x[2])&&Math.abs(x[2])<1e12&&(x[1]==="bonus"?x[2]>0:x[2]<0)&&typeof x[3]==="string"&&x[3].trim();});
+  tambahan = tambahan.filter(function(x){return Array.isArray(x)&&/^\d{4}-\d{2}-\d{2}$/.test(x[0])&&x[0]>="2026-11-25"&&x[0]<="2026-12-24"&&["pokok","lain","cicilan","bonus","tabungan","pensiun"].indexOf(x[1])>=0&&isFinite(x[2])&&Math.abs(x[2])<1e12&&(x[1]==="bonus"?x[2]>0:x[2]<0)&&typeof x[3]==="string"&&x[3].trim();});
   tambahan = tambahan.filter(function(x,i){var k=x.join("|").toLowerCase();return tambahan.findIndex(function(y){return y.join("|").toLowerCase()===k;})===i&&!TX.some(function(t){return t[0]===x[0]&&t[2]===x[2]&&t[1]===x[1]&&t[3].toLowerCase()===x[3].toLowerCase();});});
   function semua() { return TX.concat(tambahan); }
 
   // ---------- hitung ----------
   function hitung() {
-    var s = { masuk: 0, keluar: 0, pokok: 0, lain: 0, cicilan: 0 };
+    var s = { masuk: 0, keluar: 0, pokok: 0, lain: 0, cicilan: 0, setor: 0, setorDarurat: 0, setorPensiun: 0, hariIniKeluar: 0 };
+    var isoHariIni = hariIni.getFullYear() + "-" + String(hariIni.getMonth()+1).padStart(2,"0") + "-" + String(hariIni.getDate()).padStart(2,"0");
     semua().forEach(function (x) {
       var j = x[2];
       if (j > 0) s.masuk += j;
-      else { s.keluar += -j; if (s[x[1]] != null) s[x[1]] += -j; }
+      else if (x[1] === "tabungan" || x[1] === "pensiun") {
+        s.setor += -j;
+        if (x[1] === "tabungan") s.setorDarurat += -j; else s.setorPensiun += -j;
+        if (x[0] === isoHariIni) s.hariIniKeluar += -j;
+      } else {
+        s.keluar += -j;
+        if (s[x[1]] != null) s[x[1]] += -j;
+        if (x[0] === isoHariIni) s.hariIniKeluar += -j;
+      }
     });
     s.totalAnggaran = ANGGARAN.pokok + ANGGARAN.lain + ANGGARAN.cicilan;
-    s.sisaUang = s.masuk - s.keluar;
+    s.sisaAnggaranBelanja = s.totalAnggaran - s.keluar;
+    s.sisaUang = s.masuk - s.keluar - s.setor;
     s.perHari = Math.max(0, Math.floor(s.sisaUang / SISA_HARI));
-    s.kurangTabungan = Math.max(0, JATAH_TABUNGAN - s.sisaUang);
+    s.kurangTabungan = Math.max(0, JATAH_TABUNGAN - s.setor - Math.max(0, s.sisaUang));
     return s;
+  }
+  function saldoNyata() {
+    var v = NaN;
+    try { v = +localStorage.getItem(KEY_SALDO); } catch(e) {}
+    return isFinite(v) && v >= 0 ? v : SALDO_NYATA_AWAL;
   }
 
   // ---------- tampilkan ----------
@@ -311,9 +370,18 @@
     var s = hitung();
     document.getElementById("out-total").textContent = rpj(s.keluar);
     document.getElementById("budget-total").textContent = rpj(s.totalAnggaran);
+    document.getElementById("budget-left").textContent = (s.sisaAnggaranBelanja < 0 ? "−" : "") + rpj(Math.abs(s.sisaAnggaranBelanja));
+    document.getElementById("decision-text").textContent = s.sisaAnggaranBelanja < 0 ? "Keputusan hari ini: STOP Lain-lain dulu." : "Keputusan hari ini: belanja seperlunya, jaga jatah tabungan.";
+    document.getElementById("today-out").textContent = rp(s.hariIniKeluar);
+    document.getElementById("real-balance").textContent = rpj(saldoNyata());
+    document.getElementById("f-balance").value = saldoNyata();
+    document.getElementById("balance-diff").textContent = rpj(saldoNyata() - s.sisaUang);
+    document.getElementById("setor-total").textContent = rpj(s.setor);
+    document.getElementById("tx-save").textContent = rpj(s.setor);
+    document.getElementById("local-note").textContent = tambahan.length ? tambahan.length + " catatan tambahan tersimpan di HP ini. Cadangkan sebelum ganti HP atau hapus data Safari." : "Belum ada catatan tambahan di HP ini.";
     document.getElementById("status-text").textContent = s.keluar > s.totalAnggaran ? "Lewat " + rpj(s.keluar - s.totalAnggaran) + ". Penyebab terbesar Lain-lain lewat " + rpj(Math.max(0,s.lain-ANGGARAN.lain)) + " dari jatahnya." : "Pengeluaran masih di dalam anggaran.";
     var pill = document.getElementById("status-pill");
-    pill.textContent = s.keluar > s.totalAnggaran ? "LEWAT ANGGARAN" : "MASIH AMAN";
+    pill.textContent = s.keluar > s.totalAnggaran ? "LEWAT ANGGARAN BELANJA" : "MASIH AMAN";
     pill.className = "pill " + (s.keluar > s.totalAnggaran ? "bad" : "ok");
     document.getElementById("status-card").classList.toggle("alert", s.keluar > s.totalAnggaran);
     document.getElementById("hari-info").textContent = SEBELUM ? "Periode belum mulai, mulai 25 Nov 2026" : SESUDAH ? "Periode selesai 24 Des 2026, menunggu data periode berikutnya" : "Hari ke-" + HARI_KE + " dari 30, sisa " + SISA_HARI + " hari termasuk hari ini";
@@ -325,8 +393,8 @@
     else if (s.sisaUang < 0) document.getElementById("per-day-text").innerHTML = "Uang sudah <b>minus " + rpj(Math.abs(s.sisaUang)) + "</b>. Batas aman hari ini <b>Rp0</b>, tahan pengeluaran Lain-lain sampai gajian.";
     document.getElementById("save-target").textContent = rpj(JATAH_TABUNGAN);
     document.getElementById("save-text").innerHTML = s.kurangTabungan > 0
-      ? "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b>, baru disetor <b>Rp0</b> — uang tersisa kurang <b>" + rpj(s.kurangTabungan) + "</b> untuk menutupnya. Tahan dulu pengeluaran Lain-lain supaya tabungan tidak makin tergerus."
-      : "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b>, baru disetor <b>Rp0</b>. Uang tersisa cukup, pisahkan jatah ini sekarang supaya tidak terpakai.";
+      ? "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b>, baru disetor <b>" + rpj(s.setor) + "</b> — uang tersisa kurang <b>" + rpj(s.kurangTabungan) + "</b> untuk menutupnya. Tahan dulu pengeluaran Lain-lain supaya tabungan tidak makin tergerus."
+      : "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b>, baru disetor <b>" + rpj(s.setor) + "</b>. Uang tersisa cukup, pisahkan jatah ini sekarang supaya tidak terpakai.";
     document.getElementById("tx-count").textContent = semua().length;
     var rb=document.getElementById("reset-btn"); rb.hidden=!tambahan.length; rb.textContent="Hapus "+tambahan.length+" catatan tambahan di HP ini";
     document.getElementById("tx-in").textContent = rpj(s.masuk);
@@ -355,7 +423,9 @@
 
     var gh = document.getElementById("goals-list");
     gh.innerHTML = "";
-    GOALS.forEach(function (g) {
+    GOALS.forEach(function (g, gi) {
+      if (gi === 0) { g = Object.assign({}, g, {saldo: g.saldo + s.setorDarurat, ket: "Tersimpan di BSI, kurang " + rpj(Math.max(0,g.target-g.saldo-s.setorDarurat))}); }
+      if (gi === 1 && s.setorPensiun) { g = Object.assign({}, g, {saldo: s.setorPensiun, ket: "Sudah mulai disetor bulan ini."}); }
       var pct = g.target ? Math.round(g.saldo / g.target * 1000) / 10 : 0;
       var div = el("div");
       div.appendChild(el("b", null, g.nama));
@@ -374,6 +444,8 @@
     semua().filter(function(x){var q=(document.getElementById("tx-search").value||"").toLowerCase().trim();var qn=q.replace(/[^0-9]/g,"");return !q||(x[3]+" "+(POS_NAMA[x[1]]||"Pemasukan")+" "+tglID(x[0])+" "+x[0]).toLowerCase().indexOf(q)>=0||(qn&&String(Math.abs(x[2])).indexOf(qn)>=0);}).slice().sort(function (a, b) { return a[0] < b[0] ? 1 : -1; }).forEach(function (x) {
       (byDate[x[0]] = byDate[x[0]] || []).push(x);
     });
+    var cocok = Object.keys(byDate).reduce(function(a,k){return a+byDate[k].length;},0);
+    if ((document.getElementById("tx-search").value||"").trim()) list.appendChild(el("p","muted",cocok + " transaksi cocok."));
     if (!Object.keys(byDate).length) list.appendChild(el("p","muted","Tidak ada transaksi yang cocok."));
     Object.keys(byDate).sort().reverse().forEach(function (tgl, idx) {
       var det = el("details");
@@ -390,10 +462,25 @@
         r.appendChild(el("b", x[2] >= 0 ? "in" : "out", (x[2] >= 0 ? "+ " : "− ") + rp(Math.abs(x[2]))));
         var idx = tambahan.indexOf(x);
         if (idx >= 0) {
+          var acts = el("span","acts");
+          var ubah = el("button", "ghost del", "Ubah");
+          ubah.type = "button"; ubah.setAttribute("aria-label", "Ubah catatan " + x[3]);
+          ubah.addEventListener("click", function(){
+            editIndex = idx;
+            document.getElementById("f-tgl").value = x[0];
+            document.getElementById("f-jml").value = Math.abs(x[2]);
+            document.getElementById("f-cat").value = x[3];
+            document.getElementById("f-pos").value = x[1];
+            document.getElementById("submit-btn").textContent = "Simpan perubahan";
+            document.getElementById("add-summary").textContent = "Ubah catatan tambahan";
+            document.getElementById("add-wrap").open = true;
+            document.getElementById("add-wrap").scrollIntoView({behavior:"smooth",block:"start"});
+            updateAmountPreview();
+          });
           var del = el("button", "ghost del", "Hapus");
           del.type = "button"; del.setAttribute("aria-label", "Hapus catatan " + x[3]);
-          del.addEventListener("click", function(){ tambahan.splice(idx,1); try{localStorage.setItem(KEY,JSON.stringify(tambahan));}catch(e){} render(); });
-          r.appendChild(del);
+          del.addEventListener("click", function(){ if(!window.confirm("Hapus catatan ini?"))return; tambahan.splice(idx,1); try{localStorage.setItem(KEY,JSON.stringify(tambahan));}catch(e){} render(); });
+          acts.appendChild(ubah); acts.appendChild(del); r.appendChild(acts);
         }
         det.appendChild(r);
       });
@@ -401,6 +488,21 @@
     });
   }
 
+  function updateAmountPreview(){
+    var v=Math.round(+document.getElementById("f-jml").value||0);
+    document.getElementById("amount-preview").textContent=v>0?" = "+rp(v):"";
+  }
+  document.getElementById("f-jml").addEventListener("input",updateAmountPreview);
+  document.querySelectorAll(".quick-amount").forEach(function(b){b.addEventListener("click",function(){document.getElementById("f-jml").value=b.dataset.amount;updateAmountPreview();});});
+  document.getElementById("quick-add").addEventListener("click",function(){var w=document.getElementById("add-wrap");w.open=true;w.scrollIntoView({behavior:"smooth",block:"start"});});
+  document.getElementById("quick-tx").addEventListener("click",function(){document.getElementById("tx-heading").scrollIntoView({behavior:"smooth",block:"start"});});
+  document.getElementById("balance-form").addEventListener("submit",function(ev){
+    ev.preventDefault();
+    var v=Math.round(+document.getElementById("f-balance").value);
+    if(!(v>=0))return;
+    try{localStorage.setItem(KEY_SALDO,String(v));}catch(e){}
+    render(); window.alert("Saldo nyata tersimpan di HP ini. Batas aman tidak berubah.");
+  });
   document.getElementById("add-form").addEventListener("submit", function (ev) {
     ev.preventDefault();
     var tgl = document.getElementById("f-tgl").value;
@@ -409,12 +511,41 @@
     var pos = document.getElementById("f-pos").value;
     if (!tgl || !(jml > 0) || !cat) return;
     var baru = [tgl, pos, pos === "bonus" ? jml : -jml, cat];
-    if (semua().some(function(x){return x[0]===baru[0]&&x[1]===baru[1]&&x[2]===baru[2]&&x[3].toLowerCase()===baru[3].toLowerCase();})) { window.alert("Catatan yang sama sudah ada, tidak dicatat dobel."); return; }
-    tambahan.push(baru);
+    var lain = semua().filter(function(x,i){return !(editIndex>=0 && tambahan[editIndex]===x);});
+    if (lain.some(function(x){return x[0]===baru[0]&&x[1]===baru[1]&&x[2]===baru[2]&&x[3].toLowerCase()===baru[3].toLowerCase();})) { window.alert("Catatan yang sama sudah ada, tidak dicatat dobel."); return; }
+    if (lain.some(function(x){return x[0]===baru[0]&&x[2]===baru[2];}) && !window.confirm("Ada transaksi lain pada tanggal dan jumlah yang sama. Yakin ini bukan dobel?")) return;
+    if (editIndex >= 0 && tambahan[editIndex]) tambahan[editIndex] = baru; else tambahan.push(baru);
+    editIndex = -1;
     try { localStorage.setItem(KEY, JSON.stringify(tambahan)); } catch (e) {}
     document.getElementById("f-jml").value = "";
     document.getElementById("f-cat").value = "";
+    document.getElementById("submit-btn").textContent = "+ Catat";
+    document.getElementById("add-summary").textContent = "Catat transaksi baru";
+    updateAmountPreview();
     render();
+  });
+  document.getElementById("backup-btn").addEventListener("click",function(){
+    var data=JSON.stringify({versi:1,periode:"2026-11-25/2026-12-24",catatan:tambahan,saldoNyata:saldoNyata()},null,2);
+    var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"application/json"}));a.download="cadangan-anggaran-rendy.json";a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+  });
+  document.getElementById("restore-file").addEventListener("change",function(ev){
+    var f=ev.target.files&&ev.target.files[0];if(!f)return;
+    f.text().then(function(t){
+      var d=JSON.parse(t),rows=Array.isArray(d)?d:d.catatan;
+      if(!Array.isArray(rows))throw new Error("format");
+      var bersih=rows.filter(function(x){return Array.isArray(x)&&/^\d{4}-\d{2}-\d{2}$/.test(x[0])&&x[0]>="2026-11-25"&&x[0]<="2026-12-24"&&["pokok","lain","cicilan","bonus","tabungan","pensiun"].indexOf(x[1])>=0&&isFinite(x[2])&&(x[1]==="bonus"?x[2]>0:x[2]<0)&&typeof x[3]==="string"&&x[3].trim();});
+      var gabung=tambahan.concat(bersih);
+      tambahan=gabung.filter(function(x,i){var k=x.join("|").toLowerCase();return gabung.findIndex(function(y){return y.join("|").toLowerCase()===k;})===i&&!TX.some(function(y){return y.join("|").toLowerCase()===k;});});
+      try{localStorage.setItem(KEY,JSON.stringify(tambahan));if(isFinite(d.saldoNyata))localStorage.setItem(KEY_SALDO,String(Math.round(d.saldoNyata)));}catch(e){}
+      render();window.alert("Cadangan dipulihkan tanpa dobel.");
+    }).catch(function(){window.alert("File cadangan tidak terbaca.");});
+    ev.target.value="";
+  });
+  document.getElementById("copy-summary").addEventListener("click",function(){
+    var s=hitung();
+    var teks="Anggaran 25 Nov-24 Des 2026\nPemasukan "+rp(s.masuk)+"\nBelanja "+rp(s.keluar)+"\nSetor tabungan "+rp(s.setor)+"\nSisa kas periode "+rp(s.sisaUang)+"\nSisa anggaran belanja "+rp(s.sisaAnggaranBelanja)+"\nSaldo nyata BNI "+rp(saldoNyata())+"\nCatatan tambahan di HP: "+tambahan.length;
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(teks).then(function(){window.alert("Ringkasan tersalin.");});
+    else window.prompt("Salin ringkasan ini:",teks);
   });
   document.getElementById("reset-btn").addEventListener("click", function () {
     if (tambahan.length && !window.confirm("Hapus semua catatan tambahan di HP ini?")) return;
