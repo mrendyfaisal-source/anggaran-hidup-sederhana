@@ -95,7 +95,7 @@
     <div class="row"><span>Saldo BSI sesudah transfer</span><b>Rp11.658.282,40</b></div>
     <div class="row"><span>Saldo BNI sesudah transfer dan biaya</span><b>Rp13.658.973</b></div>
     <p style="margin:8px 0 0">Di dalam BSI, <b>Rp1.045.000 adalah porsi pensiun</b> dan sisanya dana darurat. BSI jangan dipakai belanja.</p>
-    <p style="margin:8px 0 0"><b>Sudah tercatat resmi tanpa dobel.</b> Keputusan sampai 24 Des: STOP Lain-lain, kebutuhan pokok seperlunya, dan jangan ambil lagi uang tabungan di BSI.</p>
+    <p style="margin:8px 0 0"><b>Sudah tercatat resmi tanpa dobel.</b> Keputusan sampai 24 Des: kebutuhan pokok maksimal <b>Rp100.000/hari</b>, Lain-lain <b>Rp0</b>, dan jangan ambil lagi uang tabungan di BSI.</p>
     <div class="quick">
       <button type="button" id="copy-transfer-amount">Salin nominal transfer</button>
       <button type="button" class="ghost" id="copy-transfer-note">Salin catatan transfer</button>
@@ -106,7 +106,7 @@
   <section class="card">
     <h2>Sisa kas periode sampai gajian (24 Des)</h2>
     <div class="big" id="cash-left">Rp1,26 jt</div>
-    <p style="margin:8px 0 0" id="per-day-text">Batas darurat kas: <b id="per-day">Rp89.798 / hari</b> untuk <span id="sisa-hari">14</span> hari termasuk hari ini. Ini <b>bukan jatah jajan</b>: uang ini sisa jatah tabungan, jadi pakai hanya untuk kebutuhan pokok yang benar-benar perlu.</p>
+    <p style="margin:8px 0 0" id="per-day-text">Batas jaga belanja pilihanmu: <b id="per-day">Rp100.000 / hari</b> untuk kebutuhan pokok selama <span id="sisa-hari">14</span> hari termasuk hari ini, total <b>Rp1.400.000</b> sampai 24 Des. Lain-lain tetap <b>Rp0</b>. Dibanding batas ketat Rp89.620/hari, selisihnya <b>Rp145.320</b> selama 14 hari dan diambil dari kelonggaran saldo BNI, <b>bukan dari BSI/tabungan</b>.</p>
     <p style="margin:8px 0 0" id="today-text">Sudah keluar hari ini: <b id="today-out">Rp0</b>.</p>
     <p style="margin:8px 0 0" id="save-text">Jatah tabungan bulan ini <b id="save-target">Rp4,66 jt</b>, baru disetor <b>Rp0</b>.</p>
   </section>
@@ -136,7 +136,7 @@
       <li><b>BSI Rp11.658.282,40 jangan disentuh</b> untuk belanja, jajan, atau menutup Lain-lain.</li>
       <li><b>BNI adalah uang hidup dan bonus.</b> Saldo besar bukan berarti batas belanja ikut besar.</li>
       <li><b>Bonus dialokasikan dulu:</b> pertama tutup kekurangan jatah tabungan periode ini, lalu tambah dana darurat/pensiun. Lain-lain tidak dinaikkan hanya karena ada bonus.</li>
-      <li><b>Sampai 24 Des:</b> STOP Lain-lain, kebutuhan pokok seperlunya, dan jaga sisa kas periode. Batas darurat kas tampil di kartu atas.</li>
+      <li><b>Sampai 24 Des:</b> kebutuhan pokok maksimal <b>Rp100.000/hari</b> (total Rp1.400.000 selama 14 hari), Lain-lain <b>Rp0</b>. Selisih Rp145.320 dari batas ketat Rp89.620/hari diambil dari kelonggaran saldo BNI, bukan BSI/tabungan.</li>
       <li><b>Setiap hari:</b> catat pengeluaran hari itu juga, cek keputusan hari ini, dan berhenti belanja Lain-lain bila sudah lewat.</li>
       <li><b>Setiap gajian:</b> pindahkan jatah tabungan ke BSI/pensiun pada hari gajian, bayar pokok dan cicilan, baru gunakan sisa untuk Lain-lain.</li>
       <li><b>Setiap minggu:</b> cek saldo BNI, pastikan BSI tetap utuh, dan cadangkan catatan aplikasi.</li>
@@ -323,6 +323,7 @@
   var ANGGARAN = { pokok: 8500000, lain: 1500000, cicilan: 4166584 };
   // Jatah tabungan = gaji - pokok - lain-lain - cicilan (3.613.282) + pemasukan lain 1.045.000 ke pensiun
   var JATAH_TABUNGAN = 4658282; // darurat 3.613.282 + pensiun 1.045.000
+  var BATAS_POKOK_HARIAN = 100000, BATAS_KETAT_HARIAN = 89620, HARI_BATAS = 14;
   var MULAI = new Date(2026, 10, 25), SELESAI = new Date(2026, 11, 24);
   var hariIni = new Date(); hariIni.setHours(0,0,0,0);
   var HARI_KE = Math.min(30, Math.max(1, Math.floor((hariIni - MULAI) / 86400000) + 1));
@@ -408,7 +409,7 @@
     document.getElementById("out-total").textContent = rpj(s.keluar);
     document.getElementById("budget-total").textContent = rpj(s.totalAnggaran);
     document.getElementById("budget-left").textContent = (s.sisaAnggaranBelanja < 0 ? "−" : "") + rpj(Math.abs(s.sisaAnggaranBelanja));
-    document.getElementById("decision-text").textContent = s.sisaAnggaranBelanja < 0 ? "Keputusan hari ini: STOP Lain-lain dulu." : "Keputusan hari ini: belanja seperlunya, jaga jatah tabungan.";
+    document.getElementById("decision-text").textContent = s.sisaAnggaranBelanja < 0 ? "Keputusan hari ini: pokok maksimal Rp100.000, Lain-lain Rp0." : "Keputusan hari ini: belanja seperlunya, jaga jatah tabungan.";
     document.getElementById("today-out").textContent = rp(s.hariIniKeluar);
     document.getElementById("real-balance").textContent = rpj(saldoNyata());
     document.getElementById("f-balance").value = saldoNyata();
@@ -424,13 +425,12 @@
     document.getElementById("hari-info").textContent = SEBELUM ? "Periode belum mulai, mulai 25 Nov 2026" : SESUDAH ? "Periode selesai 24 Des 2026, menunggu data periode berikutnya" : "Hari ke-" + HARI_KE + " dari 30, sisa " + SISA_HARI + " hari termasuk hari ini";
     document.getElementById("sisa-hari").textContent = SISA_HARI;
     document.getElementById("cash-left").textContent = rpj(s.sisaUang);
-    document.getElementById("per-day").textContent = rp(s.perHari) + " / hari";
     if (SEBELUM) document.getElementById("per-day-text").innerHTML = "Periode belum mulai. Batas aman dihitung mulai <b>25 Nov 2026</b>.";
     else if (SESUDAH) document.getElementById("per-day-text").innerHTML = "Periode ini sudah selesai. Angka di atas hasil akhir periode 25 Nov – 24 Des 2026.";
-    else if (s.sisaUang < 0) document.getElementById("per-day-text").innerHTML = "Uang sudah <b>minus " + rpj(Math.abs(s.sisaUang)) + "</b>. Batas aman hari ini <b>Rp0</b>, tahan pengeluaran Lain-lain sampai gajian.";
+    else document.getElementById("per-day-text").innerHTML = "Batas jaga belanja pilihanmu: <b>" + rp(BATAS_POKOK_HARIAN) + " / hari</b> untuk kebutuhan pokok selama <b>" + HARI_BATAS + " hari</b> termasuk 11 Des, total <b>" + rp(BATAS_POKOK_HARIAN * HARI_BATAS) + "</b> sampai 24 Des. Lain-lain tetap <b>Rp0</b>. Dibanding batas ketat " + rp(BATAS_KETAT_HARIAN) + "/hari, selisihnya <b>" + rp((BATAS_POKOK_HARIAN - BATAS_KETAT_HARIAN) * HARI_BATAS) + "</b> selama " + HARI_BATAS + " hari dan diambil dari kelonggaran saldo BNI, <b>bukan dari BSI/tabungan</b>.";
     document.getElementById("save-target").textContent = rpj(JATAH_TABUNGAN);
     document.getElementById("save-text").innerHTML = s.setor >= JATAH_TABUNGAN
-      ? "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b> sudah disetor penuh ke BSI. Batas Lain-lain sampai 24 Des: <b>Rp0</b>; kebutuhan pokok seperlunya dari BNI, jangan ambil tabungan BSI."
+      ? "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b> sudah disetor penuh ke BSI. Sampai 24 Des: kebutuhan pokok maksimal <b>Rp100.000/hari</b>, Lain-lain <b>Rp0</b>, dan jangan ambil tabungan BSI."
       : s.kurangTabungan > 0
       ? "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b>, baru disetor <b>" + rpj(s.setor) + "</b> — uang tersisa kurang <b>" + rpj(s.kurangTabungan) + "</b> untuk menutupnya. Tahan dulu pengeluaran Lain-lain supaya tabungan tidak makin tergerus."
       : "Jatah tabungan bulan ini <b>" + rpj(JATAH_TABUNGAN) + "</b>, baru disetor <b>" + rpj(s.setor) + "</b>. Uang tersisa cukup, pisahkan jatah ini sekarang supaya tidak terpakai.";
