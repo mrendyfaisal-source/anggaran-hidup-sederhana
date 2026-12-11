@@ -101,6 +101,9 @@
     <p style="margin:8px 0 0">Saldo efektif BNI Taplus utama per <b>11 Des 2026 pukul 10.31 WITA</b>, bertambah karena bonus kantor. Nomor rekening tidak ditampilkan.</p>
     <p style="margin:8px 0 0"><b>Saldo rekening tidak sama dengan sisa anggaran.</b> Saldo ini bisa berisi saldo sebelum periode gaji dan bonus yang jumlah rincinya belum terbukti, jadi belum KIRA masukkan sebagai pemasukan periode. Batas aman dan jatah tabungan belum berubah sampai jumlah serta tanggal bonus dipastikan.</p>
     <p style="margin:8px 0 0">Selisih saldo nyata terhadap sisa kas periode: <b id="balance-diff">Rp17,06 jt</b>. Selisih ini <b>bukan otomatis jumlah bonus</b>.</p>
+    <div class="row"><span>BSI Easy Wadiah — dana darurat</span><b>Rp7.000.000,40</b></div>
+    <div class="row"><span>Total BNI + BSI</span><b>Rp25.319.755,40</b></div>
+    <p style="margin:8px 0 0"><b>BSI jangan dipakai belanja.</b> Itu dana darurat yang tetap dijaga. Bonus di BNI sebaiknya pertama dipakai menutup kekurangan jatah tabungan periode ini, bukan menaikkan batas Lain-lain.</p>
     <details class="add-wrap" style="margin:12px 0 0"><summary>Perbarui saldo nyata di HP ini</summary>
       <form class="add" id="balance-form">
         <label>Saldo efektif terbaru (Rp)<br><input type="number" id="f-balance" min="0" step="1" inputmode="numeric" value="18319755" required></label>
@@ -131,7 +134,7 @@
   <section class="card">
     <h2>Tabungan</h2>
     <div id="goals-list"></div>
-    <p style="margin:10px 0 0">Setoran bulan ini: <b id="setor-total">Rp0</b>. Dana darurat awal <b>Rp7 jt</b> tersimpan di BSI; investasi pensiun awal <b>Rp0</b>. Setoran baru yang dicatat di aplikasi langsung menambah saldo tujuan.</p>
+    <p style="margin:10px 0 0">Setoran bulan ini: <b id="setor-total">Rp0</b>. Dana darurat <b>Rp7.000.000,40</b> tersimpan di BSI Easy Wadiah per 11 Des 2026 pukul 10.32 WITA; investasi pensiun awal <b>Rp0</b>. Setoran baru yang dicatat di aplikasi langsung menambah saldo tujuan.</p>
     <p style="margin:8px 0 0"><b>Cara menabungnya simpel:</b> pisahkan jatah tabungan di awal bulan sebelum belanja Lain-lain. Sesudah cicilan selesai Apr 2027, uang cicilan yang bebas dialihkan ke dana darurat, lalu investasi pensiun. Patokan umum dana darurat 3–6 kali pengeluaran bulanan, diisi bertahap dan disimpan terpisah supaya mudah dipakai saat darurat.</p>
   </section>
 
@@ -292,7 +295,7 @@
   var SISA_HARI = Math.max(1, 31 - HARI_KE); // termasuk hari ini
   var SEBELUM = hariIni < MULAI, SESUDAH = hariIni > SELESAI;
   var GOALS = [
-    { nama: "Dana darurat", saldo: 7000000, target: 60000000, ket: "Tersimpan di BSI, kurang Rp53 jt" },
+    { nama: "Dana darurat", saldo: 7000000.4, target: 60000000, ket: "Tersimpan di BSI, kurang Rp53 jt" },
     { nama: "Investasi pensiun", saldo: 0, target: 2550000000, ket: "Belum ada isinya. Langkah pertama bukan mengejar Rp2,55 miliar sekaligus, tetapi mulai menyetor rutin dari jatah tabungan sesudah dana darurat lebih kuat." },
     { nama: "Dana kuliah anak", saldo: 0, target: 305000000, ket: "Mulai Des 2027, Rp800 rb/bulan" }
   ];
