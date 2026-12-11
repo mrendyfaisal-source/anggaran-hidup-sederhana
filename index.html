@@ -87,6 +87,22 @@
     </div>
   </section>
 
+  <section class="card" id="transfer-plan" aria-live="polite">
+    <span class="pill warn">LANGKAH BERIKUTNYA — BELUM DITRANSFER</span>
+    <h2 style="margin-top:10px">Amankan jatah tabungan hari ini</h2>
+    <p class="decision">Transfer Rp4.658.282 dari BNI ke BSI.</p>
+    <p style="margin:8px 0 0">Ini jatah tabungan periode ini yang belum disetor: dana darurat <b>Rp3.613.282</b> + porsi pensiun <b>Rp1.045.000</b>. Pindahkan sekarang supaya tidak terpakai belanja Lain-lain.</p>
+    <div class="row"><span>Sesudah transfer — BSI</span><b>Rp11.658.282,40</b></div>
+    <div class="row"><span>Sesudah transfer — BNI untuk hidup sampai 24 Des</span><b>Rp13.661.473</b></div>
+    <p style="margin:8px 0 0">Di dalam BSI nanti, <b>Rp1.045.000 adalah porsi pensiun</b>, bukan semuanya dana darurat. Lakukan bila tidak ada kewajiban besar lain sebelum 24 Des selain kebutuhan pokok harian.</p>
+    <p style="margin:8px 0 0"><b>Transfer ini belum tercatat sebagai sudah terjadi.</b> Sesudah transfer di aplikasi BNI, kirim screenshot buktinya ke KIRA; KIRA yang mencatat setoran di aplikasi anggaran tanpa dobel.</p>
+    <div class="quick">
+      <button type="button" id="copy-transfer-amount">Salin nominal Rp4.658.282</button>
+      <button type="button" class="ghost" id="copy-transfer-note">Salin catatan transfer</button>
+    </div>
+    <p class="note" id="copy-transfer-status" style="margin:8px 0 0" role="status"></p>
+  </section>
+
   <section class="card">
     <h2>Sisa kas periode sampai gajian (24 Des)</h2>
     <div class="big" id="cash-left">Rp1,26 jt</div>
@@ -514,6 +530,14 @@
   document.querySelectorAll(".quick-amount").forEach(function(b){b.addEventListener("click",function(){document.getElementById("f-jml").value=b.dataset.amount;updateAmountPreview();});});
   document.getElementById("quick-add").addEventListener("click",function(){var w=document.getElementById("add-wrap");w.open=true;w.scrollIntoView({behavior:"smooth",block:"start"});});
   document.getElementById("quick-tx").addEventListener("click",function(){document.getElementById("tx-heading").scrollIntoView({behavior:"smooth",block:"start"});});
+  function salinTeks(teks,pesan){
+    var status=document.getElementById("copy-transfer-status");
+    function gagal(){status.textContent="Tidak bisa menyalin otomatis. Nominalnya: Rp4.658.282.";}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(teks).then(function(){status.textContent=pesan;}).catch(gagal);}
+    else gagal();
+  }
+  document.getElementById("copy-transfer-amount").addEventListener("click",function(){salinTeks("4658282","Nominal Rp4.658.282 tersalin. Tempel di aplikasi BNI.");});
+  document.getElementById("copy-transfer-note").addEventListener("click",function(){salinTeks("Jatah tabungan periode 25 Nov-24 Des 2026: dana darurat Rp3.613.282 + pensiun Rp1.045.000","Catatan transfer tersalin.");});
   document.getElementById("balance-form").addEventListener("submit",function(ev){
     ev.preventDefault();
     var v=Math.round(+document.getElementById("f-balance").value);
