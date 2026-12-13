@@ -70,13 +70,52 @@
   .tx .acts{display:flex;gap:6px}.tx .acts button{width:auto;min-height:44px;padding:4px 10px;font-size:13px}
   .decision{font-size:18px;font-weight:800;margin:0 0 6px}
   @media(max-width:380px){.quick{grid-template-columns:1fr}}
+
+  /* Tampilan simpel 13 Des 2026 */
+  body{background:linear-gradient(180deg,#dff3e8 0,#f4f8f5 340px,var(--bg) 700px)}
+  @media(prefers-color-scheme:dark){body{background:linear-gradient(180deg,#123528 0,#0d1712 420px)}}
+  main{max-width:560px}
+  h1{font-size:28px;letter-spacing:-.02em;margin-top:10px}
+  .sub{font-size:14px;margin-bottom:14px}
+  .hero{background:linear-gradient(135deg,#0f6b4f,#15906b 58%,#2a9d8f);color:#fff;border-radius:24px;padding:20px;margin:0 0 12px;box-shadow:0 14px 34px rgba(15,107,79,.28)}
+  .hero .label{opacity:.88;font-weight:700;font-size:14px;margin:0}
+  .hero .money{font-size:40px;font-weight:850;line-height:1.08;margin:4px 0 6px;letter-spacing:-.03em;overflow-wrap:anywhere}
+  .hero p{margin:0;opacity:.94}
+  .answers{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
+  .answer{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;min-height:138px;box-shadow:0 6px 20px rgba(20,60,40,.07)}
+  .answer .label{color:var(--muted);font-weight:750;font-size:13px;margin:0 0 6px}
+  .answer .value{font-size:25px;font-weight:850;line-height:1.12;letter-spacing:-.02em;overflow-wrap:anywhere}
+  .answer p{margin:7px 0 0;color:var(--muted);font-size:14px}
+  .answer.stop{border-color:#e5a3a0;background:var(--alert-bg)}
+  .answer.lock{border-color:#e8cf9a;background:var(--warn-bg)}
+  .safe{background:linear-gradient(135deg,var(--ok-bg),var(--card));border:1px solid var(--line);border-radius:20px;padding:16px;margin:0 0 12px}
+  .safe .value{font-size:28px;font-weight:850}
+  .card{border-radius:20px;padding:18px;box-shadow:0 6px 20px rgba(20,60,40,.06)}
+  .more{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 16px;margin:0 0 12px}
+  .more>summary{font-size:17px;font-weight:800;min-height:56px}
+  .more .card{box-shadow:none;border-left:0;border-right:0;border-radius:0;padding-left:0;padding-right:0}
+  button{border-radius:14px;min-height:50px}
+  @media(max-width:380px){.answers{grid-template-columns:1fr}.answer{min-height:0}.hero .money{font-size:34px}}
 </style>
 </head>
 <body>
 <main>
   <h1>Anggaran Hidup Sederhana</h1>
-  <p class="sub">Periode gaji 25 Nov – 24 Des 2026 &middot; Data utama per 13 Des 2026 &middot; <span id="hari-info">Hari ke-19 dari 30, sisa 12 hari termasuk hari ini</span></p>
+  <p class="sub">Sampai gajian 24 Des 2026 &middot; Diperbarui 13 Des 2026 &middot; <span id="hari-info">Hari ke-19 dari 30, sisa 12 hari termasuk hari ini</span></p>
 
+  <section class="hero" aria-label="Ringkasan uang hidup">
+    <p class="label">Uang hidup di BNI</p>
+    <div class="money">Rp12.301.718</div>
+    <p>Ini uang untuk hidup sampai gajian berikutnya, 24 Des 2026.</p>
+  </section>
+  <div class="answers">
+    <section class="answer"><p class="label">Batas hari ini</p><div class="value">Rp100.000</div><p>Kebutuhan pokok saja, tiap hari sampai 24 Des.</p></section>
+    <section class="answer stop"><p class="label">Lain-lain</p><div class="value">STOP · Rp0</div><p>Jangan belanja lain-lain lagi sampai 24 Des.</p></section>
+    <section class="answer lock"><p class="label">Dikunci untuk kartu</p><div class="value">Rp4.500.000</div><p>Jangan dipakai belanja. Sisa kuncian sesudah tagihan BNI: Rp3.620.152.</p></section>
+    <section class="answer"><p class="label">Tagihan berikutnya</p><div class="value">Rp879.848</div><p>BNI, bayar penuh sebelum 2 Jan 2027.</p></section>
+  </div>
+  <section class="safe"><p class="label" style="color:var(--muted);font-weight:750;margin:0">Tabungan aman di BSI — jangan disentuh</p><div class="value">Rp11.658.282,40</div><p style="margin:6px 0 0">Dana darurat + pensiun. Tabungan dulu, baru belanja.</p></section>
+  <p class="note" style="margin:0 4px 12px">Catatan terbaru: hobi setahun <b>Rp242.500</b> sudah tercatat dari BNI.</p>
   <section class="card alert" id="status-card" aria-live="polite">
     <p class="decision" id="decision-text">Keputusan hari ini: STOP Lain-lain dulu.</p>
     <span class="pill bad" id="status-pill">LEWAT ANGGARAN BELANJA</span>
@@ -87,6 +126,7 @@
     </div>
   </section>
 
+  <details class="more"><summary>Lihat rincian lengkap</summary>
   <section class="card" id="transfer-plan" aria-live="polite">
     <span class="pill ok">SUDAH DITRANSFER — 11 DES 2026</span>
     <h2 style="margin-top:10px">Jatah tabungan sudah diamankan</h2>
@@ -228,6 +268,7 @@
     <p class="note" style="margin:10px 0 0">Rencana ini perkiraan untuk arah menabung, bukan janji hasil. Angkanya perlu ditinjau lagi bila gaji, cicilan, atau kebutuhan berubah.</p></details>
   </section>
 
+  </details>
   <section class="card">
     <h2 id="tx-heading">Transaksi 25 Nov – 13 Des 2026</h2>
     <p class="muted" style="margin-top:0"><span id="tx-count">84</span> catatan &middot; Pemasukan <span class="in" id="tx-in">Rp18,82 jt</span> &middot; Belanja <span class="out" id="tx-out">Rp18,93 jt</span> &middot; Setor tabungan <span id="tx-save">Rp4,66 jt</span></p>
