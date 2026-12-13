@@ -75,7 +75,7 @@
   body{background:linear-gradient(180deg,#dff3e8 0,#f4f8f5 340px,var(--bg) 700px)}
   @media(prefers-color-scheme:dark){body{background:linear-gradient(180deg,#123528 0,#0d1712 420px)}}
   main{max-width:560px}
-  h1{font-size:28px;letter-spacing:-.02em;margin-top:10px}
+  h1{font-size:26px;letter-spacing:-.02em;margin-top:10px}
   .sub{font-size:14px;margin-bottom:14px}
   .hero{background:linear-gradient(135deg,#0f6b4f,#15906b 58%,#2a9d8f);color:#fff;border-radius:24px;padding:20px;margin:0 0 12px;box-shadow:0 14px 34px rgba(15,107,79,.28)}
   .hero .label{opacity:.88;font-weight:700;font-size:14px;margin:0}
@@ -101,20 +101,20 @@
 <body>
 <main>
   <h1>Anggaran Hidup Sederhana</h1>
-  <p class="sub">Sampai gajian 24 Des 2026 &middot; Diperbarui 13 Des 2026 &middot; <span id="hari-info">Hari ke-19 dari 30, sisa 12 hari termasuk hari ini</span></p>
+  <p class="sub">Sampai gajian 24 Des 2026</p><span id="hari-info" hidden></span>
 
   <section class="hero" aria-label="Ringkasan uang hidup">
     <p class="label">Uang hidup di BNI</p>
     <div class="money">Rp12.301.718</div>
-    <p>Ini uang untuk hidup sampai gajian berikutnya, 24 Des 2026.</p>
+    <p>Untuk hidup sampai 24 Des.</p>
   </section>
   <div class="answers">
-    <section class="answer"><p class="label">Batas hari ini</p><div class="value">Rp100.000</div><p>Kebutuhan pokok saja, tiap hari sampai 24 Des.</p></section>
-    <section class="answer stop"><p class="label">Lain-lain</p><div class="value">STOP · Rp0</div><p>Jangan belanja lain-lain lagi sampai 24 Des.</p></section>
-    <section class="answer lock"><p class="label">Dikunci untuk kartu</p><div class="value">Rp4.500.000</div><p>Jangan dipakai belanja. Sisa kuncian sesudah tagihan BNI: Rp3.620.152.</p></section>
-    <section class="answer"><p class="label">Tagihan berikutnya</p><div class="value">Rp879.848</div><p>BNI, bayar penuh sebelum 2 Jan 2027.</p></section>
+    <section class="answer"><p class="label">Batas hari ini</p><div class="value">Rp100.000</div><p>Kebutuhan pokok saja.</p></section>
+    <section class="answer stop"><p class="label">Lain-lain</p><div class="value">STOP</div><p>Rp0 sampai 24 Des.</p></section>
   </div>
-  <section class="safe"><p class="label" style="color:var(--muted);font-weight:750;margin:0">Tabungan aman di BSI — jangan disentuh</p><div class="value">Rp11.658.282,40</div><p style="margin:6px 0 0">Dana darurat + pensiun. Tabungan dulu, baru belanja.</p></section>
+  <section class="safe"><p class="label" style="color:var(--muted);font-weight:750;margin:0">BSI — jangan disentuh</p><div class="value">Rp11.658.282,40</div><p style="margin:6px 0 0">Tabungan aman.</p></section>
+  <section class="safe" style="background:var(--warn-bg)"><p class="label" style="color:var(--muted);font-weight:750;margin:0">Tagihan BNI</p><div class="value">Rp879.848</div><p style="margin:6px 0 0">Bayar penuh sebelum 2 Jan 2027, dari kuncian Rp4.500.000.</p></section>
+  <details class="more"><summary>Lihat rincian</summary>
   <p class="note" style="margin:0 4px 12px">Catatan terbaru: hobi setahun <b>Rp242.500</b> sudah tercatat dari BNI.</p>
   <section class="card alert" id="status-card" aria-live="polite">
     <p class="decision" id="decision-text">Keputusan hari ini: STOP Lain-lain dulu.</p>
@@ -126,7 +126,6 @@
     </div>
   </section>
 
-  <details class="more"><summary>Lihat rincian lengkap</summary>
   <section class="card" id="transfer-plan" aria-live="polite">
     <span class="pill ok">SUDAH DITRANSFER — 11 DES 2026</span>
     <h2 style="margin-top:10px">Jatah tabungan sudah diamankan</h2>
@@ -268,7 +267,6 @@
     <p class="note" style="margin:10px 0 0">Rencana ini perkiraan untuk arah menabung, bukan janji hasil. Angkanya perlu ditinjau lagi bila gaji, cicilan, atau kebutuhan berubah.</p></details>
   </section>
 
-  </details>
   <section class="card">
     <h2 id="tx-heading">Transaksi 25 Nov – 13 Des 2026</h2>
     <p class="muted" style="margin-top:0"><span id="tx-count">84</span> catatan &middot; Pemasukan <span class="in" id="tx-in">Rp18,82 jt</span> &middot; Belanja <span class="out" id="tx-out">Rp18,93 jt</span> &middot; Setor tabungan <span id="tx-save">Rp4,66 jt</span></p>
@@ -314,6 +312,7 @@
   <footer>
     Angka dihitung dari daftar transaksi di halaman ini, data utama per 13 Des 2026. Saldo nyata BNI sesudah transfer tabungan, pembelian pompa, timbangan, dan hobi setahun ditampilkan terpisah dan bonus belum dimasukkan ke pemasukan periode karena jumlah rincinya belum terbukti. Catatan tambahan hanya tersimpan di HP ini. Untuk update berikutnya, kirim screenshot transaksi ke KIRA, nanti data utama diperbarui tanpa dobel.
   </footer>
+  </details>
 </main>
 
 <script>
