@@ -1,5 +1,5 @@
 {
-  "catatan": "Working 09.18: SANGATTA BSH GBP TOS 18,717 • CORINTUS 36,348 • GALATIA V 8,990",
+  "catatan": "Manning Group D 16.00–24.00: 83 personel • breakdown RTG-05, RTG-11, HDT-13 • HT dobel tertulis 14, 15, 18, 24, 25",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -9,16 +9,16 @@
       "sumber": "Sumber: TOS run 09.14,\nsnapshot Working 09.18 WITA"
     },
     {
-      "isi": "Group C 08.00–16.00\n83 personel\nDrive tepat 1 file",
+      "isi": "Group D 16.00–24.00\n83 personel\nDrive tepat 1 file",
       "nama": "Manning",
       "status": "hijau",
-      "sumber": "Sumber: Drive,\nmasuk 06.48 WITA"
+      "sumber": "Sumber: WhatsApp/Drive\nmasuk 14.07 WITA"
     },
     {
-      "isi": "Edisi pagi masuk Drive\ntepat 1 file",
+      "isi": "Pagi terbaru di Drive\nSiang/sore belum ada",
       "nama": "BA MAP",
-      "status": "hijau",
-      "sumber": "Sumber: WhatsApp 08.37,\nupdate 08.34 WITA"
+      "status": "kuning",
+      "sumber": "Cek kedua grup + Drive\ns.d. 15.08 WITA\nPagi update 08.34"
     },
     {
       "isi": "Revisi BA MAP pagi selesai\nExcel + PDF tepat 1 + 1",
@@ -52,17 +52,18 @@
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
-  "ringkasan": "AMAN — tidak ada kendala kerjaan",
-  "ringkasan_status": "hijau",
-  "subjudul": "Selasa, 22 Desember 2026 • 13.17 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-22T13:17:00+08:00",
+  "ringkasan": "MENUNGGU BA MAP siang/sore",
+  "ringkasan_status": "kuning",
+  "subjudul": "Selasa, 22 Desember 2026 • 15.08 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-22T15:08:00+08:00",
   "sumber_data": {
     "tos_snapshot": "2026-12-22T09:18:00+08:00",
-    "manning_masuk": "2026-12-22T06:48:15+08:00",
+    "manning_masuk": "2026-12-22T14:07:50+08:00",
     "ba_map_update": "2026-12-22T08:34:00+08:00",
     "website_live": "2026-12-22T09:26:00+08:00",
     "rbm_monitoring": "2026-12-22T09:52:00+08:00",
-    "asisten_cek": "2026-12-22T09:58:00+08:00"
+    "asisten_cek": "2026-12-22T09:58:00+08:00",
+    "ba_map_cek": "2026-12-22T15:08:00+08:00"
   },
   "rbm": {
     "total": 61,
