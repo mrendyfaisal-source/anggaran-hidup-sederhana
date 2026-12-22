@@ -3,10 +3,10 @@
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "64 kapal • 32.908 box\n39.119 TEU\nYOR 55,66%\ndwelling 3,49 hari",
+      "isi": "64 kapal • 32.908 box\n39.119 TEU\nYOR 54,88%\ndwelling 3,47 hari",
       "nama": "TOS",
       "status": "hijau",
-      "sumber": "Sumber: TOS run 21.14 WITA\nWorking 21.28–21.29 WITA"
+      "sumber": "Sumber: TOS run 05.14 WITA\nWorking snapshot 05.19–05.20"
     },
     {
       "isi": "Group B 23 Des 08.00–16.00\n83 personel\nDrive tepat 1 file",
@@ -21,10 +21,10 @@
       "sumber": "Sumber: cek Drive 07.06 WITA\nMalam tidak ada, kata Rendy"
     },
     {
-      "isi": "Revisi BA MAP pagi selesai\nExcel + PDF tepat 1 + 1",
+      "isi": "Belum dibuat hari ini\nSiap 09.00, rapat 10.00",
       "nama": "Daily Meeting",
-      "status": "hijau",
-      "sumber": "Sumber: Drive,\nrapat 10.00 WITA"
+      "status": "kuning",
+      "sumber": "Cek dobel 07.18 WITA\nBelum ada file hari ini"
     },
     {
       "isi": "59 CONFIRMED\n1 FINALIZED • 0 DRAFT\n4 kosong",
@@ -33,10 +33,10 @@
       "sumber": "RBM upload Rendy 18.24 WITA\nEkspor 59 = CONFIRMED\n5 belum CONFIRMED menunggu billing"
     },
     {
-      "isi": "Website direksi live v202\nData TOS 64 kapal tampil",
+      "isi": "Website direksi live v204\nData TOS 64 kapal tampil",
       "nama": "Website",
       "status": "hijau",
-      "sumber": "Verifikasi live sesudah\nperbaikan drill-down 22.35 WITA"
+      "sumber": "Verifikasi live run TOS\n05.14 WITA, cache v204"
     },
     {
       "isi": "C, G, O aktif lengkap\nTidak kosong/terpotong",
@@ -54,13 +54,13 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "Manning masuk • BA pagi belum ada",
   "ringkasan_status": "kuning",
-  "subjudul": "Rabu, 23 Desember 2026 • 07.08 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-23T07:08:00+08:00",
+  "subjudul": "Rabu, 23 Desember 2026 • 07.18 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-23T07:18:00+08:00",
   "sumber_data": {
-    "tos_snapshot": "2026-12-22T21:29:00+08:00",
+    "tos_snapshot": "2026-12-23T05:20:00+08:00",
     "manning_masuk": "2026-12-23T06:37:20+08:00",
     "ba_map_update": "2026-12-22T16:15:00+08:00",
-    "website_live": "2026-12-22T22:35:00+08:00",
+    "website_live": "2026-12-23T05:27:00+08:00",
     "rbm_monitoring": "2026-12-22T18:24:00+08:00",
     "asisten_cek": "2026-12-23T07:09:00+08:00",
     "ba_map_cek": "2026-12-23T07:06:00+08:00"
