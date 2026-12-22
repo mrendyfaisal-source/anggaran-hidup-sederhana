@@ -1,0 +1,31 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Status Kerjaan</title>
+<meta name="theme-color" content="#0b1220">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Status Kerjaan">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0b1220;color:#f8fafc;padding:18px}
+main{max-width:900px;margin:auto}h1{font-size:clamp(28px,7vw,46px);margin:4px 0} .sub{color:#94a3b8;margin-bottom:16px}
+.summary{border:2px solid #22c55e;background:#14532d;border-radius:20px;padding:18px;font-size:22px;font-weight:800;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:#111827;border:1px solid #334155;border-left:10px solid #64748b;border-radius:18px;padding:16px;min-height:190px}
+.hijau{border-left-color:#22c55e}.kuning{border-left-color:#eab308}.merah{border-left-color:#ef4444}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:center}h2{font-size:22px;margin:0}
+.badge{font-size:12px;font-weight:800;padding:5px 9px;border-radius:999px;background:#1e293b}
+.isi{white-space:pre-line;font-size:18px;line-height:1.45;margin:14px 0}.sumber{white-space:pre-line;color:#94a3b8;font-size:14px;line-height:1.4}
+footer{color:#94a3b8;margin:18px 0;line-height:1.5}button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 16px}
+</style></head><body><main><h1 id="judul"></h1><div class="sub" id="subjudul"></div>
+<div class="summary" id="ringkasan"></div><section class="grid" id="grid"></section>
+<footer id="catatan"></footer><button onclick="location.reload()">Muat ulang</button></main>
+<script>
+const cadangan={"catatan": "Working 09.18: SANGATTA BSH GBP TOS 18,717 • CORINTUS 36,348 • GALATIA V 8,990", "judul": "Papan Status Kerjaan", "kartu": [{"isi": "61 kapal • 32.133 box\n38.248 TEU\nYOR 54,82%\ndwelling 3,47 hari", "nama": "TOS", "status": "hijau", "sumber": "Sumber: TOS run 09.14,\nsnapshot Working 09.18 WITA"}, {"isi": "Group C 08.00–16.00\n83 personel\nDrive tepat 1 file", "nama": "Manning", "status": "hijau", "sumber": "Sumber: Drive,\nmasuk 06.48 WITA"}, {"isi": "Edisi pagi masuk Drive\ntepat 1 file", "nama": "BA MAP", "status": "hijau", "sumber": "Sumber: WhatsApp 08.37,\nupdate 08.34 WITA"}, {"isi": "Revisi BA MAP pagi selesai\nExcel + PDF tepat 1 + 1", "nama": "Daily Meeting", "status": "hijau", "sumber": "Sumber: Drive,\nrapat 10.00 WITA"}, {"isi": "49 CONFIRMED\n11 FINALIZED • 0 DRAFT\n1 kosong", "nama": "RBM / Nota", "status": "kuning", "sumber": "Monitoring 09.52 + cek otomatis\nKosong menunggu billing\nEkspor 49 = CONFIRMED"}, {"isi": "Website direksi live v188\nData TOS terbaru tampil", "nama": "Website", "status": "hijau", "sumber": "Verifikasi live sesudah\nTOS 09.14 WITA"}, {"isi": "C, G, O aktif lengkap\nTidak kosong/terpotong", "nama": "Asisten", "status": "hijau", "sumber": "Cek langsung\n09.58 WITA"}, {"isi": "Hanya perubahan material\ndikabari segera", "nama": "Peringatan", "status": "hijau", "sumber": "Aturan skill\nRutin Kerja KIRA"}], "output": "Papan-Status-Kerjaan-2026-12-22-1005.png", "ringkasan": "AMAN — tidak ada kendala kerjaan", "ringkasan_status": "hijau", "subjudul": "Selasa, 22 Desember 2026 • 10.05 WITA • TPK Banjarmasin", "diperbarui_pada": "2026-12-22T10:17:00+08:00", "sumber_data": {"tos_snapshot": "2026-12-22T09:18:00+08:00", "manning_masuk": "2026-12-22T06:48:15+08:00", "ba_map_update": "2026-12-22T08:34:00+08:00", "website_live": "2026-12-22T09:26:00+08:00", "rbm_monitoring": "2026-12-22T09:52:00+08:00", "asisten_cek": "2026-12-22T09:58:00+08:00"}, "rbm": {"total": 61, "confirmed": 49, "finalized": 11, "draft": 0, "kosong": 1}};
+function tampil(d){judul.textContent=d.judul;subjudul.textContent=d.subjudul;ringkasan.textContent=d.ringkasan;
+catatan.textContent=(d.catatan||'')+' Hijau=beres/aman • Kuning=menunggu aman • Merah=kendala.';
+grid.innerHTML=d.kartu.map(k=>`<article class="card ${k.status}"><div class="top"><h2>${k.nama}</h2><span class="badge">${k.status.toUpperCase()}</span></div><div class="isi">${k.isi}</div><div class="sumber">${k.sumber}</div></article>`).join('');}
+tampil(cadangan);
+fetch('status-terakhir.json?ts='+Date.now()).then(r=>r.ok?r.json():Promise.reject()).then(tampil).catch(()=>{});
+</script></body></html>

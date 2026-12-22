@@ -1,0 +1,74 @@
+{
+  "catatan": "Working 09.18: SANGATTA BSH GBP TOS 18,717 • CORINTUS 36,348 • GALATIA V 8,990",
+  "judul": "Papan Status Kerjaan",
+  "kartu": [
+    {
+      "isi": "61 kapal • 32.133 box\n38.248 TEU\nYOR 54,82%\ndwelling 3,47 hari",
+      "nama": "TOS",
+      "status": "hijau",
+      "sumber": "Sumber: TOS run 09.14,\nsnapshot Working 09.18 WITA"
+    },
+    {
+      "isi": "Group C 08.00–16.00\n83 personel\nDrive tepat 1 file",
+      "nama": "Manning",
+      "status": "hijau",
+      "sumber": "Sumber: Drive,\nmasuk 06.48 WITA"
+    },
+    {
+      "isi": "Edisi pagi masuk Drive\ntepat 1 file",
+      "nama": "BA MAP",
+      "status": "hijau",
+      "sumber": "Sumber: WhatsApp 08.37,\nupdate 08.34 WITA"
+    },
+    {
+      "isi": "Revisi BA MAP pagi selesai\nExcel + PDF tepat 1 + 1",
+      "nama": "Daily Meeting",
+      "status": "hijau",
+      "sumber": "Sumber: Drive,\nrapat 10.00 WITA"
+    },
+    {
+      "isi": "49 CONFIRMED\n11 FINALIZED • 0 DRAFT\n1 kosong",
+      "nama": "RBM / Nota",
+      "status": "kuning",
+      "sumber": "Monitoring 09.52 + cek otomatis\nKosong menunggu billing\nEkspor 49 = CONFIRMED"
+    },
+    {
+      "isi": "Website direksi live v188\nData TOS terbaru tampil",
+      "nama": "Website",
+      "status": "hijau",
+      "sumber": "Verifikasi live sesudah\nTOS 09.14 WITA"
+    },
+    {
+      "isi": "C, G, O aktif lengkap\nTidak kosong/terpotong",
+      "nama": "Asisten",
+      "status": "hijau",
+      "sumber": "Cek langsung\n09.58 WITA"
+    },
+    {
+      "isi": "Hanya perubahan material\ndikabari segera",
+      "nama": "Peringatan",
+      "status": "hijau",
+      "sumber": "Aturan skill\nRutin Kerja KIRA"
+    }
+  ],
+  "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
+  "ringkasan": "AMAN — tidak ada kendala kerjaan",
+  "ringkasan_status": "hijau",
+  "subjudul": "Selasa, 22 Desember 2026 • 10.05 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-22T10:17:00+08:00",
+  "sumber_data": {
+    "tos_snapshot": "2026-12-22T09:18:00+08:00",
+    "manning_masuk": "2026-12-22T06:48:15+08:00",
+    "ba_map_update": "2026-12-22T08:34:00+08:00",
+    "website_live": "2026-12-22T09:26:00+08:00",
+    "rbm_monitoring": "2026-12-22T09:52:00+08:00",
+    "asisten_cek": "2026-12-22T09:58:00+08:00"
+  },
+  "rbm": {
+    "total": 61,
+    "confirmed": 49,
+    "finalized": 11,
+    "draft": 0,
+    "kosong": 1
+  }
+}
