@@ -3,10 +3,10 @@
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "61 kapal • 32.133 box\n38.248 TEU\nYOR 54,82%\ndwelling 3,47 hari",
+      "isi": "62 kapal • 32.337 box\n38.457 TEU\nYOR 54,37%\ndwelling 3,47 hari",
       "nama": "TOS",
       "status": "hijau",
-      "sumber": "Sumber: TOS run 09.14,\nsnapshot Working 09.18 WITA"
+      "sumber": "Sumber: TOS run 13.14,\nsnapshot Working 13.18 WITA\nCORINTUS 36,446 • GALATIA V 22,466 BSH GBP TOS"
     },
     {
       "isi": "Group D 16.00–24.00\n83 personel\nDrive tepat 1 file",
@@ -27,16 +27,16 @@
       "sumber": "Sumber: Drive,\nrapat 10.00 WITA"
     },
     {
-      "isi": "49 CONFIRMED\n11 FINALIZED • 0 DRAFT\n1 kosong",
+      "isi": "49 CONFIRMED\n11 FINALIZED • 0 DRAFT\n2 kosong",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Monitoring 09.52 + cek otomatis\nKosong menunggu billing\nEkspor 49 = CONFIRMED"
+      "sumber": "Monitoring 09.52 + Produksi 62 kapal\nKosong menunggu billing\nEkspor 49 = CONFIRMED"
     },
     {
-      "isi": "Website direksi live v188\nData TOS terbaru tampil",
+      "isi": "Website direksi live v191\nData TOS 62 kapal tampil",
       "nama": "Website",
       "status": "hijau",
-      "sumber": "Verifikasi live sesudah\nTOS 09.14 WITA"
+      "sumber": "Verifikasi live sesudah\nTOS 13.14 WITA"
     },
     {
       "isi": "C, G, O aktif lengkap\nTidak kosong/terpotong",
@@ -54,22 +54,22 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "MENUNGGU BA MAP siang/sore",
   "ringkasan_status": "kuning",
-  "subjudul": "Selasa, 22 Desember 2026 • 15.08 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-22T15:08:00+08:00",
+  "subjudul": "Selasa, 22 Desember 2026 • 15.17 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-22T15:17:00+08:00",
   "sumber_data": {
-    "tos_snapshot": "2026-12-22T09:18:00+08:00",
+    "tos_snapshot": "2026-12-22T13:18:00+08:00",
     "manning_masuk": "2026-12-22T14:07:50+08:00",
     "ba_map_update": "2026-12-22T08:34:00+08:00",
-    "website_live": "2026-12-22T09:26:00+08:00",
+    "website_live": "2026-12-22T13:14:00+08:00",
     "rbm_monitoring": "2026-12-22T09:52:00+08:00",
     "asisten_cek": "2026-12-22T09:58:00+08:00",
     "ba_map_cek": "2026-12-22T15:08:00+08:00"
   },
   "rbm": {
-    "total": 61,
+    "total": 62,
     "confirmed": 49,
     "finalized": 11,
     "draft": 0,
-    "kosong": 1
+    "kosong": 2
   }
 }
