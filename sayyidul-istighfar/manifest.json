@@ -1,0 +1,18 @@
+{
+ "name": "Sayyidul Istighfar",
+ "short_name": "Istighfar",
+ "lang": "id",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#063d2c",
+ "theme_color": "#063d2c",
+ "icons": [
+  {
+   "src": "https://drive.google.com/uc?export=download&id=17IBEJ2fZG1a0M1Obx46wogcoyD0I-PKA",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
