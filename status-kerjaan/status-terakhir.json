@@ -33,10 +33,10 @@
       "sumber": "Cek RBM otomatis 13.17 WITA\nEkspor Desember 59 = CONFIRMED\n5 kosong menunggu billing"
     },
     {
-      "isi": "Hero 65 kapal • 40.101 TEU\nWorking snapshot 23 Des 13.18\nPublish kedua repo, live propagasi",
+      "isi": "Hero 65 kapal • 40.101 TEU\nWorking snapshot 23 Des 13.18\nKedua website live terverifikasi",
       "nama": "Website",
-      "status": "kuning",
-      "sumber": "Commit org 58206f7, salinan 84a1244\nLive dicek 13.31 masih snapshot 09.19\nPropagasi GitHub Pages"
+      "status": "hijau",
+      "sumber": "Live org+salinan dicek 13.39–14.56 WITA\nPanel BSH GBP TOS 29,735/33,348\nYOR 54,09% dwelling 3,48"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
@@ -54,13 +54,13 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "65 kapal • tidak ada departed baru • Oriental LD belum mulai",
   "ringkasan_status": "kuning",
-  "subjudul": "Rabu, 23 Desember 2026 • 13.32 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-23T13:32:00+08:00",
+  "subjudul": "Rabu, 23 Desember 2026 • 14.56 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-23T14:56:00+08:00",
   "sumber_data": {
     "tos_snapshot": "2026-12-23T13:18:00+08:00",
     "manning_masuk": "2026-12-23T06:37:20+08:00",
     "ba_map_update": "2026-12-23T11:21:00+08:00",
-    "website_live": "2026-12-23T13:31:00+08:00",
+    "website_live": "2026-12-23T14:56:00+08:00",
     "rbm_monitoring": "2026-12-22T18:24:00+08:00",
     "asisten_cek": "2026-12-23T11:11:00+08:00",
     "ba_map_cek": "2026-12-23T11:28:00+08:00",
