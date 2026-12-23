@@ -70,13 +70,62 @@ button.ghost{background:var(--ghost);color:var(--text)}
 .tx button{width:auto;min-height:44px;padding:4px 12px;font-size:13px}
 .note{font-size:13px;color:var(--muted)}
 footer{font-size:13px;color:var(--muted);margin-top:18px}
+.simple{display:grid;gap:10px}.simple .card{margin:0}.simple .value{font-size:34px}.actions{display:grid;gap:10px;margin:12px 0}.actions button{min-height:56px;font-size:17px}[hidden]{display:none!important}
 @media(max-width:380px){.grid{grid-template-columns:1fr}.grid .card{min-height:0}.hero .money{font-size:34px}form .cols{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <main>
 <h1>Anggaran Hidup Sederhana</h1>
-<p class="sub">Konsep baru 23 Des 2026 · Gaji masuk BNI transit, lalu dibagi ke Jenius, BSI, pos AI + admin</p>
+<p class="sub">Simpel saja: lihat 4 angka ini setiap hari.</p>
+<section class="simple" aria-label="Anggaran simpel">
+<section class="hero" style="margin:0">
+<p class="label">Boleh belanja hari ini</p>
+<div class="money" id="boleh-hari">Rp250.000</div>
+<p id="boleh-catatan">Dari BSI Harian saja.</p>
+</section>
+<section class="card warn">
+<span class="pill warn">BELUM DIPINDAH</span>
+<p class="label">Jenius Pelunasan — target genap</p>
+<div class="value">Rp22.400.000</div>
+<p class="small">Target, bukan saldo sekarang. Jangan disentuh.</p>
+</section>
+<section class="card">
+<p class="label">BSI Harian — sisa jatah minggu ini</p>
+<div class="value" id="sisa-minggu">Rp1.750.000</div>
+<p class="small">Jatah Rp250.000/hari.</p>
+</section>
+<section class="card">
+<p class="label">Terkunci — jangan disentuh</p>
+<div class="value">Rp10.300.000</div>
+<p class="small">Tabungan Rp3.600.000 + modal bakso Rp6.700.000.</p>
+</section>
+</section>
+<div class="actions">
+<button type="button" id="btn-catat" aria-expanded="false">Catat Pengeluaran</button>
+<button type="button" id="btn-detail" class="ghost" aria-expanded="false">Lihat Detail</button>
+</div>
+<section class="card" id="panel-catat" hidden>
+<h2>Catat Pengeluaran</h2>
+<form id="add-form">
+<div class="cols">
+<label>Jumlah (Rp)<br><input type="number" id="f-jml" min="1" step="1" inputmode="numeric" placeholder="mis. 50000" required></label>
+<label>Pos<br><select id="f-pos">
+<option value="pokok">Kebutuhan pokok</option>
+<option value="lain">Lain-lain</option>
+<option value="ai">AI</option>
+</select></label>
+</div>
+<label>Keterangan<br><input type="text" id="f-cat" maxlength="80" placeholder="mis. QRIS makan" required></label>
+<button type="submit">+ Catat</button>
+<p class="note" style="margin:0">Catatan tersimpan di HP ini saja. Pengeluaran pokok + lain-lain mengurangi jatah Rp250.000/hari; AI dicatat terpisah.</p>
+</form>
+<div class="row"><span>Keluar hari ini (pokok + lain-lain)</span><b id="keluar-hari">Rp0</b></div>
+<div class="row"><span>Lain-lain 7 hari terakhir</span><b id="lain-minggu">Rp0</b></div>
+<div class="row"><span>AI bulan ini</span><b id="ai-bulan">Rp0</b></div>
+<div id="tx-list"></div>
+</section>
+<div id="detail" hidden>
 <nav class="card" aria-label="Kerangka website" style="padding:14px 18px"><b>Kerangka:</b> 1 Beranda · 2 Pos Uang · 3 Kontrol Harian · 4 Hutang · 5 Tabungan · 6 Biaya Tetap</nav>
 
 <section class="hero" aria-label="1 Beranda">
@@ -107,7 +156,7 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <p class="label">3 · Kontrol Harian — BSI Harian — batas uji coba</p>
 <div class="value">Rp250.000<span style="font-size:15px;color:var(--muted)"> / hari</span></div>
 <p class="small">Diisi mingguan <b>Rp1.750.000</b>. Lain-lain maksimal Rp500.000/minggu, sudah termasuk jatah ini.</p>
-<p class="small" id="sisa-hari">Sisa hari ini: Rp250.000</p>
+<p class="small" id="sisa-hari-detail">Sisa hari ini: Rp250.000</p>
 </section>
 <section class="card warn">
 <p class="label">Kartu kredit &amp; cicilan baru</p>
@@ -173,26 +222,7 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 </ul>
 </section>
 
-<details>
-<summary>Catat pengeluaran hari ini</summary>
-<form id="add-form">
-<div class="cols">
-<label>Jumlah (Rp)<br><input type="number" id="f-jml" min="1" step="1" inputmode="numeric" placeholder="mis. 50000" required></label>
-<label>Pos<br><select id="f-pos">
-<option value="pokok">Kebutuhan pokok</option>
-<option value="lain">Lain-lain</option>
-<option value="ai">AI</option>
-</select></label>
-</div>
-<label>Keterangan<br><input type="text" id="f-cat" maxlength="80" placeholder="mis. QRIS makan" required></label>
-<button type="submit">+ Catat</button>
-<p class="note" style="margin:0">Catatan tersimpan di HP ini saja. Pengeluaran pokok + lain-lain mengurangi jatah Rp250.000/hari; AI dicatat terpisah.</p>
-</form>
-<div class="row"><span>Keluar hari ini (pokok + lain-lain)</span><b id="keluar-hari">Rp0</b></div>
-<div class="row"><span>Lain-lain 7 hari terakhir</span><b id="lain-minggu">Rp0</b></div>
-<div class="row"><span>AI bulan ini</span><b id="ai-bulan">Rp0</b></div>
-<div id="tx-list"></div>
-</details>
+
 
 <details>
 <summary>Lihat rincian saldo &amp; hutang</summary>
@@ -217,6 +247,7 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 </ul>
 </details>
 
+</div>
 <footer>Data utama 23 Des 2026. Website ini alat kontrol, bukan bukti transfer sudah terjadi. Perbarui saldo lewat KIRA sesudah pemisahan uang dilakukan.</footer>
 </main>
 <script>
@@ -235,13 +266,18 @@ function simpan(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
 function render(){
  var hari=iso(new Date()), minggu=new Date(); minggu.setDate(minggu.getDate()-6);
  var awalMinggu=iso(minggu), awalBulan=hari.slice(0,7);
- var keluar=0,lain=0,ai=0;
+ var keluar=0,lain=0,ai=0,keluarMinggu=0;
  data.forEach(function(x){
   if(x.tgl===hari&&x.pos!=='ai')keluar+=x.jml;
   if(x.tgl>=awalMinggu&&x.pos==='lain')lain+=x.jml;
+  if(x.tgl>=awalMinggu&&x.pos!=='ai')keluarMinggu+=x.jml;
   if(x.tgl.slice(0,7)===awalBulan&&x.pos==='ai')ai+=x.jml;
  });
- document.getElementById('sisa-hari').textContent='Sisa hari ini: '+rp(BATAS-keluar)+(keluar>BATAS?' — lewat, kurangi jatah besok':'');
+ var sisaHari=BATAS-keluar,sisaMinggu=1750000-keluarMinggu,boleh=Math.min(sisaHari,sisaMinggu);
+ document.getElementById('boleh-hari').textContent=boleh<0?'Lebih '+rp(-boleh):rp(boleh);
+ document.getElementById('boleh-catatan').textContent=boleh<0?'Sudah lewat batas. Besok kurangi jatah, jangan ambil tabungan/Jenius.':'Dari BSI Harian saja.';
+ document.getElementById('sisa-minggu').textContent=sisaMinggu<0?'Lebih '+rp(-sisaMinggu):rp(sisaMinggu);
+ var sd=document.getElementById('sisa-hari-detail');if(sd)sd.textContent='Sisa hari ini: '+rp(sisaHari)+(keluar>BATAS?' — lewat, kurangi jatah besok':'');
  document.getElementById('keluar-hari').textContent=rp(keluar);
  document.getElementById('lain-minggu').textContent=rp(lain)+' / Rp500.000';
  document.getElementById('ai-bulan').textContent=rp(ai);
@@ -265,6 +301,9 @@ document.getElementById('add-form').addEventListener('submit',function(e){
  data.push({tgl:iso(new Date()),pos:document.getElementById('f-pos').value,jml:jml,cat:cat});
  simpan();e.target.reset();render();
 });
+function toggle(id,btn){var el=document.getElementById(id);el.hidden=!el.hidden;btn.setAttribute('aria-expanded',String(!el.hidden));if(!el.hidden)el.scrollIntoView({behavior:'smooth',block:'start'})}
+document.getElementById('btn-catat').addEventListener('click',function(){toggle('panel-catat',this)});
+document.getElementById('btn-detail').addEventListener('click',function(){toggle('detail',this);this.textContent=document.getElementById('detail').hidden?'Lihat Detail':'Tutup Detail'});
 render();
 if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){})}
 })();
