@@ -42,7 +42,7 @@
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "Tim berempat aktif lengkap\nTidak kosong/terpotong\nCek 10.42 WITA"
+      "sumber": "Tim berempat aktif lengkap\nTidak kosong/terpotong\nSaldo kredit API Claude C: US$20.00\nper screenshot Rendy 11.08 WITA\nAuto-reload off"
     },
     {
       "isi": "Hanya perubahan material\ndikabari segera",
@@ -54,15 +54,15 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "65 kapal • Daily Meeting Grup B terkoreksi • BA pagi belum ada",
   "ringkasan_status": "kuning",
-  "subjudul": "Rabu, 23 Desember 2026 • 10.42 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-23T10:42:00+08:00",
+  "subjudul": "Rabu, 23 Desember 2026 • 11.11 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-23T11:11:00+08:00",
   "sumber_data": {
     "tos_snapshot": "2026-12-23T09:19:00+08:00",
     "manning_masuk": "2026-12-23T06:37:20+08:00",
     "ba_map_update": "2026-12-22T16:15:00+08:00",
     "website_live": "2026-12-23T10:41:00+08:00",
     "rbm_monitoring": "2026-12-22T18:24:00+08:00",
-    "asisten_cek": "2026-12-23T10:42:00+08:00",
+    "asisten_cek": "2026-12-23T11:11:00+08:00",
     "ba_map_cek": "2026-12-23T09:17:42+08:00",
     "daily_meeting_cek": "2026-12-23T10:21:00+08:00",
     "rbm_cek": "2026-12-23T07:58:00+08:00"
