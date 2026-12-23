@@ -9,10 +9,10 @@
       "sumber": "Sumber: TOS run 21.14 WITA\nWorking 3 kapal snapshot 21.18\nOriental LD sisa 76 BSH 30,595\nNehemia 16,332 • Lumoso 17,588"
     },
     {
-      "isi": "UPDATE Group C Shift 2 Pertama\n23 Des 16.00–24.00 • 83 personel\nDrive tepat 1 • QCC02 dobel\nHT 26 penugasan, 7 dobel",
+      "isi": "Group D Shift 3 Pertama\n24 Des 00.00–08.00 • 75 personel\nDrive tepat 1 • HT 24 penugasan\n19 nomor HT, 5 dobel",
       "nama": "Manning",
       "status": "kuning",
-      "sumber": "Update Opr RTG, HT, SOA, WOA\nMasuk Drive 17.58 WITA, tepat 1\nOriental • Lumoso • Nehemia\nKonfirmasi planner QCC02/HT/SOA"
+      "sumber": "Manning kiriman Rendy 22.07 WITA\nMasuk Drive tepat 1 file\nOriental • Lumoso • Nehemia\nKonfirmasi planner HT/SOA/RTG10"
     },
     {
       "isi": "Sore revisi 23 Des update 17.05\nDrive tepat 1 file\nBOR 23/12 88% · 24/12 81%",
@@ -54,11 +54,11 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "TOS 21.18 • 3 Working • YOR 51,89%",
   "ringkasan_status": "kuning",
-  "subjudul": "Rabu, 23 Desember 2026 • 21.31 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-23T21:31:00+08:00",
+  "subjudul": "Rabu, 23 Desember 2026 • 22.08 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-23T22:08:00+08:00",
   "sumber_data": {
     "tos_snapshot": "2026-12-23T21:18:00+08:00",
-    "manning_masuk": "2026-12-23T17:57:59+08:00",
+    "manning_masuk": "2026-12-23T22:07:32+08:00",
     "ba_map_update": "2026-12-23T17:05:00+08:00",
     "website_live": "2026-12-23T21:27:00+08:00",
     "rbm_monitoring": "2026-12-23T18:46:00+08:00",
@@ -66,7 +66,7 @@
     "ba_map_cek": "2026-12-23T17:14:00+08:00",
     "daily_meeting_cek": "2026-12-23T21:17:27+08:00",
     "rbm_cek": "2026-12-23T21:17:27+08:00",
-    "manning_cek": "2026-12-23T17:59:35+08:00",
+    "manning_cek": "2026-12-23T22:08:00+08:00",
     "alat_cek": "2026-12-23T16:15:00+08:00"
   },
   "rbm": {
