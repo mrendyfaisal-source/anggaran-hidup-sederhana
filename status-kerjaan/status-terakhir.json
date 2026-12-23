@@ -1,5 +1,5 @@
 {
-  "catatan": "Manning Group B Shift 1 Kedua 24 Des 08.00–16.00 masuk Drive tepat 1. Intan Daya 17, Lumoso Bahagia, Icon Nehemia 1. HT 27 penugasan, 23 nomor HT, HT17/20/21/24 dobel. QCC02 dobel Intan/Lumoso.",
+  "catatan": "Manning Group B Shift 1 Kedua 24 Des 08.00–16.00 masuk Drive tepat 1. BA MAP pagi 24 belum ada di Drive 07.05; pakai sore revisi 23 update 17.05. HT17/20/21/24 dobel, QCC02 dobel Intan/Lumoso, RTG10 operator beda B2.",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -12,13 +12,13 @@
       "isi": "Group B Shift 1 Kedua\n24 Des 08.00–16.00\n83 personel • bantuan 2\nDrive tepat 1 • HT 27 penugasan, 4 dobel",
       "nama": "Manning",
       "status": "kuning",
-      "sumber": "Manning kiriman Rendy 06.14 WITA\nDrive tepat 1, MD5 sama\nIntan Daya 17 • Lumoso • Nehemia\nKonfirmasi planner QCC02/HT/RTG10"
+      "sumber": "Manning kiriman Rendy 06.14 WITA\nCek Drive 07.05 tepat 1\nIntan Daya 17 • Lumoso • Nehemia\nKonfirmasi planner QCC02/HT/RTG10"
     },
     {
-      "isi": "Sore revisi 23 Des update 17.05\nDrive tepat 1 file\nBOR 23/12 88% · 24/12 81%",
+      "isi": "Pagi 24 Des belum ada di Drive\nTerbaru sore revisi 23 update 17.05\nBOR 23/12 88% · 24/12 81%",
       "nama": "BA MAP",
       "status": "kuning",
-      "sumber": "Sumber: BA MAP sore revisi kiriman Rendy\nMasuk Drive 17.14, tepat 1 file\nPematangsiantar depart 16.37\nBerikutnya Nehemia 18.00"
+      "sumber": "Cek Drive 07.05 WITA\nSore revisi tepat 1 file\nMenunggu edisi pagi 24 Des"
     },
     {
       "isi": "Selesai • peserta Grup B\nIT TEAM • HSSE ALL TEAM\nExcel + PDF di Drive",
@@ -54,19 +54,19 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "TOS 05.50 • 2 Working • YOR 52,99%",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 24 Desember 2026 • 06.14 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-24T06:14:00+08:00",
+  "subjudul": "Kamis, 24 Desember 2026 • 07.05 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-24T07:05:00+08:00",
   "sumber_data": {
     "tos_snapshot": "2026-12-24T05:50:00+08:00",
     "manning_masuk": "2026-12-24T06:14:26+08:00",
     "ba_map_update": "2026-12-23T17:05:00+08:00",
     "website_live": "2026-12-24T06:01:00+08:00",
     "rbm_monitoring": "2026-12-23T18:46:00+08:00",
-    "asisten_cek": "2026-12-24T05:47:00+08:00",
-    "ba_map_cek": "2026-12-23T17:14:00+08:00",
+    "asisten_cek": "2026-12-24T07:07:00+08:00",
+    "ba_map_cek": "2026-12-24T07:05:00+08:00",
     "daily_meeting_cek": "2026-12-23T21:17:27+08:00",
     "rbm_cek": "2026-12-24T05:55:08+08:00",
-    "manning_cek": "2026-12-24T06:14:47+08:00",
+    "manning_cek": "2026-12-24T07:05:00+08:00",
     "alat_cek": "2026-12-23T16:15:00+08:00"
   },
   "rbm": {
