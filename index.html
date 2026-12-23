@@ -76,9 +76,10 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <body>
 <main>
 <h1>Anggaran Hidup Sederhana</h1>
-<p class="sub">Konsep baru 23 Des 2026 · Jenius pelunasan · BSI harian + tabungan</p>
+<p class="sub">Konsep baru 23 Des 2026 · Gaji masuk BNI transit, lalu dibagi ke Jenius, BSI, pos AI + admin</p>
+<nav class="card" aria-label="Kerangka website" style="padding:14px 18px"><b>Kerangka:</b> 1 Beranda · 2 Pos Uang · 3 Kontrol Harian · 4 Hutang · 5 Tabungan · 6 Biaya Tetap</nav>
 
-<section class="hero" aria-label="Uang bebas">
+<section class="hero" aria-label="1 Beranda">
 <p class="label">Uang bebas sesudah simulasi hutang + modal</p>
 <div class="money">Rp11.986.616</div>
 <p>Ini <b>proyeksi</b>. Uang baru benar-benar terpisah sesudah Rendy memindahkan pos pelunasan ke Jenius.</p>
@@ -86,12 +87,24 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <div><span>Total dana tercatat yang bisa dipakai</span><b>Rp41.066.444</b></div>
 <div><span>Uang bersih sesudah simulasi hutang lunas</span><b>Rp18.686.616</b></div>
 <div><span>Modal Bakso Bengawan terkunci</span><b>−Rp6.700.000</b></div>
+<div><span>Buffer pembulatan target Jenius</span><b>−Rp20.172</b></div>
+<div><span><b>Uang bebas sesudah angka genap</b></span><b>Rp11.966.444</b></div>
 </div>
+</section>
+
+<section class="card">
+<h2>2 · Pos Uang</h2>
+<p class="small" style="margin:0 0 8px"><b>Alur gaji:</b> BNI transit → Jenius Pelunasan → BSI Tabungan + modal bakso → BSI Harian → Pos AI + admin bank.</p>
+<div class="row"><span>BNI — transit gaji, saldo sekarang</span><b>Rp31.307.078</b></div>
+<div class="row"><span>Jenius — pelunasan, target genap</span><b>Rp22.400.000</b></div>
+<div class="row"><span>BSI Harian — jatah mingguan</span><b>Rp1.750.000</b></div>
+<div class="row"><span>BSI Tabungan — modal bakso terkunci</span><b>Rp6.700.000</b></div>
+<p class="small">Saldo BSI yang bisa dipakai sekarang Rp9.690.882, belum dipisah antara harian dan tabungan.</p>
 </section>
 
 <div class="grid">
 <section class="card">
-<p class="label">BSI Harian — batas uji coba</p>
+<p class="label">3 · Kontrol Harian — BSI Harian</p> — batas uji coba</p>
 <div class="value">Rp250.000<span style="font-size:15px;color:var(--muted)"> / hari</span></div>
 <p class="small">Diisi mingguan <b>Rp1.750.000</b>. Lain-lain maksimal Rp500.000/minggu, sudah termasuk jatah ini.</p>
 <p class="small" id="sisa-hari">Sisa hari ini: Rp250.000</p>
@@ -105,16 +118,19 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 
 <section class="card">
 <span class="pill warn">BELUM DIPINDAH</span>
-<h2>Jenius — Pos Pelunasan</h2>
-<div class="row"><span>Target dana sisa cicilan terjadwal</span><b>Rp22.379.828</b></div>
+<h2>4 · Hutang — Jenius Pos Pelunasan</h2>
+<div class="row"><span>Target genap pos pelunasan</span><b>Rp22.400.000</b></div>
+<div class="row"><span>Sisa cicilan hitungan persis</span><b>Rp22.379.828</b></div>
+<div class="row"><span>Buffer pembulatan</span><b>Rp20.172</b></div>
 <div class="row"><span>Sudah ada di Jenius</span><b>Rp68.484</b></div>
-<div class="row"><span><b>Perlu ditambah</b></span><b>Rp22.311.344</b></div>
+<div class="row"><span><b>Transfer persis ke target genap</b></span><b>Rp22.331.516</b></div>
+<div class="row"><span>Atau transfer genap</span><b>Rp22.350.000</b></div>
 <div class="bar" aria-hidden="true"><i style="width:0.3%"></i></div>
-<p class="small">Simulasi cicilan terjadwal termasuk perkiraan biaya, <b>bukan pelunasan dipercepat resmi bank</b>. Tagihan Desember sudah dibayar, tidak dikurangi dua kali.</p>
+<p class="small">Simulasi cicilan terjadwal termasuk perkiraan biaya, <b>bukan pelunasan dipercepat resmi bank</b>. Tagihan Desember sudah dibayar, tidak dikurangi dua kali. Cicilan gabungan berikutnya diperkirakan ±Rp3.718.651/bulan pada 4 bulan pertama, lalu turun; perkiraan bebas cicilan sekitar Okt 2027 bila tidak ada cicilan baru. Bila transfer genap Rp22.350.000, saldo Jenius menjadi Rp22.418.484. Selisih pembulatan adalah buffer, bukan uang hilang.</p>
 </section>
 
 <section class="card">
-<h2>BSI Tabungan</h2>
+<h2>5 · Tabungan — BSI Tabungan</h2>
 <div class="row"><span>Modal Bakso Bengawan — terkunci</span><b>Rp6.700.000</b></div>
 <div class="row"><span>Tabungan</span><b>dipindah duluan</b></div>
 <p class="small">Setiap gajian: isi Jenius, pindah tabungan ke BSI Tabungan, isi BSI Harian, baru belanja. Modal usaha jangan dipakai harian.</p>
@@ -122,12 +138,12 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 
 <div class="grid">
 <section class="card bad">
-<p class="label">Pos AI — terpisah</p>
-<div class="value">Batas belum final</div>
-<p class="small">Auto-debit AI jangan mengambil pos pelunasan Jenius. Pisahkan sumber bayar/kartunya dan tentukan batas bulanan bersama KIRA.</p>
+<p class="label">6 · Biaya Tetap — Pos AI terpisah</p>
+<div class="value">Rp750.000<span style="font-size:15px;color:var(--muted)"> / bulan</span></div>
+<p class="small">Auto-debit AI jangan mengambil pos pelunasan Jenius. Ini <b>usulan genap, belum final</b>. Pisahkan sumber bayar/kartunya agar tidak mengambil pos pelunasan.</p>
 </section>
 <section class="card">
-<p class="label">Biaya admin bank</p>
+<p class="label">6 · Biaya Tetap — Admin bank</p>
 <div class="value">Rp60.000<span style="font-size:15px;color:var(--muted)"> / bulan</span></div>
 <p class="small">Asumsi Rendy: Rp20.000 per bank per bulan × 3 bank (BNI, BSI, Jenius). Ini asumsi, bukan biaya resmi bank.</p>
 </section>
@@ -135,11 +151,15 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 
 <section class="card">
 <h2>Simulasi 30 hari</h2>
-<div class="row"><span>Uang bebas awal</span><b>Rp11.986.616</b></div>
+<div class="row"><span>Uang bebas awal persis</span><b>Rp11.986.616</b></div>
+<div class="row"><span>Buffer pembulatan Jenius</span><b>−Rp20.172</b></div>
 <div class="row"><span>Hidup Rp250.000 × 30 hari</span><b>−Rp7.500.000</b></div>
 <div class="row"><span>Asumsi admin 3 bank</span><b>−Rp60.000</b></div>
-<div class="row"><span><b>Sisa untuk tabungan</b></span><b>Rp4.426.616</b></div>
-<p class="small">Biaya admin mengurangi sisa tabungan, jatah harian tetap Rp250.000. Pos AI belum dikurangkan karena batasnya belum final.</p>
+<div class="row"><span>Pos AI usulan genap</span><b>−Rp750.000</b></div>
+<div class="row"><span>Sisa sesudah semua pos</span><b>Rp3.656.444</b></div>
+<div class="row"><span><b>Target tabungan genap bulan ini</b></span><b>Rp3.600.000</b></div>
+<div class="row"><span>Buffer sesudah target tabungan</span><b>Rp56.444</b></div>
+<p class="small">Biaya admin mengurangi sisa tabungan, jatah harian tetap Rp250.000. Pos AI memakai usulan genap Rp750.000/bulan, belum final.</p>
 </section>
 
 <section class="card">
@@ -189,7 +209,7 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <p class="small">Termasuk perkiraan biaya bulanan. Angka pelunasan dipercepat resmi harus diminta ke bank bila Rendy ingin melunasi lebih awal.</p>
 <h2 style="margin-top:16px">Langkah pemisahan uang</h2>
 <ul>
-<li>Pindahkan <b>Rp22.311.344</b> ke Jenius Pos Pelunasan.</li>
+<li>Pindahkan <b>Rp22.331.516</b> ke Jenius agar tepat Rp22.400.000, atau transfer genap <b>Rp22.350.000</b>.</li>
 <li>Pisahkan sumber auto-debit AI dari pos pelunasan.</li>
 <li>Kunci modal bakso <b>Rp6.700.000</b> di BSI Tabungan.</li>
 <li>Isi BSI Harian <b>Rp1.750.000</b> untuk minggu pertama.</li>
