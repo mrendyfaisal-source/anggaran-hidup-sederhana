@@ -9,14 +9,20 @@
  "theme_color": "#0f766e",
  "icons": [
   {
-   "src": "https://lh3.googleusercontent.com/d/1JiEw5qcB6aETkOejXL4sCNhJw9wr9Ddw=s192",
+   "src": "icon-192-20261223.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "https://lh3.googleusercontent.com/d/1JiEw5qcB6aETkOejXL4sCNhJw9wr9Ddw=s512",
+   "src": "icon-512-20261223.png",
    "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "apple-touch-icon-20261223.png",
+   "sizes": "180x180",
    "type": "image/png",
    "purpose": "any"
   },
