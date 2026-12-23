@@ -33,16 +33,16 @@
       "sumber": "Cek dobel 07.58 WITA\nEkspor 59 = CONFIRMED\nBelum ada file baru hari ini"
     },
     {
-      "isi": "Website direksi v205\nWorking/YOR/dwelling live\nHero 65 kapal propagasi",
+      "isi": "Hero 65 kapal • 40.101 TEU\nWorking snapshot 23 Des 09.19\nKedua website live",
       "nama": "Website",
-      "status": "kuning",
-      "sumber": "Verifikasi run TOS 09.14 WITA\nHero repo sudah 65 kapal\nCrawler live masih salinan lama"
+      "status": "hijau",
+      "sumber": "Hero terverifikasi live browser\nDireksi.html diperbarui &\npublish kedua repo 10.38 WITA"
     },
     {
-      "isi": "C, G, O aktif lengkap\nTidak kosong/terpotong",
+      "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "Pemeriksaan papan berempat\n10.26 WITA"
+      "sumber": "Tim berempat aktif lengkap\nTidak kosong/terpotong\nCek 10.42 WITA"
     },
     {
       "isi": "Hanya perubahan material\ndikabari segera",
@@ -54,15 +54,15 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "65 kapal • Daily Meeting Grup B terkoreksi • BA pagi belum ada",
   "ringkasan_status": "kuning",
-  "subjudul": "Rabu, 23 Desember 2026 • 10.26 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-23T10:26:39+08:00",
+  "subjudul": "Rabu, 23 Desember 2026 • 10.42 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-23T10:42:00+08:00",
   "sumber_data": {
     "tos_snapshot": "2026-12-23T09:19:00+08:00",
     "manning_masuk": "2026-12-23T06:37:20+08:00",
     "ba_map_update": "2026-12-22T16:15:00+08:00",
-    "website_live": "2026-12-23T10:16:00+08:00",
+    "website_live": "2026-12-23T10:41:00+08:00",
     "rbm_monitoring": "2026-12-22T18:24:00+08:00",
-    "asisten_cek": "2026-12-23T10:26:39+08:00",
+    "asisten_cek": "2026-12-23T10:42:00+08:00",
     "ba_map_cek": "2026-12-23T09:17:42+08:00",
     "daily_meeting_cek": "2026-12-23T10:21:00+08:00",
     "rbm_cek": "2026-12-23T07:58:00+08:00"
