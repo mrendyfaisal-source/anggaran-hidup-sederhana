@@ -9,10 +9,10 @@
       "sumber": "Sumber: TOS run 17.14 WITA\nWorking snapshot 17.16\nOriental BSH GBP TOS 32,110\nPematangsiantar ATD 16.37"
     },
     {
-      "isi": "Group C Shift 2 Pertama\n23 Des 16.00–24.00\n83 personel • Drive tepat 1\nHT25 & HT71 dobel",
+      "isi": "UPDATE Group C Shift 2 Pertama\n23 Des 16.00–24.00 • 83 personel\nDrive tepat 1 • QCC02 dobel\nHT 26 penugasan, 7 dobel",
       "nama": "Manning",
-      "status": "hijau",
-      "sumber": "Drive cek 15.36 • masuk 15.14\n19 penugasan HT, 17 HT berbeda\nBreakdown RTG-05/11, HDT-13"
+      "status": "kuning",
+      "sumber": "Update Opr RTG, HT, SOA, WOA\nMasuk Drive 17.58 WITA, tepat 1\nOriental • Lumoso • Nehemia\nKonfirmasi planner QCC02/HT/SOA"
     },
     {
       "isi": "Sore revisi 23 Des update 17.05\nDrive tepat 1 file\nBOR 23/12 88% · 24/12 81%",
@@ -54,11 +54,11 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "Pematangsiantar departed • 66 kapal",
   "ringkasan_status": "kuning",
-  "subjudul": "Rabu, 23 Desember 2026 • 17.41 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-23T17:41:40+08:00",
+  "subjudul": "Rabu, 23 Desember 2026 • 17.59 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-23T17:59:35+08:00",
   "sumber_data": {
     "tos_snapshot": "2026-12-23T17:16:00+08:00",
-    "manning_masuk": "2026-12-23T15:14:24+08:00",
+    "manning_masuk": "2026-12-23T17:57:59+08:00",
     "ba_map_update": "2026-12-23T17:05:00+08:00",
     "website_live": "2026-12-23T17:41:40+08:00",
     "rbm_monitoring": "2026-12-22T18:24:00+08:00",
@@ -66,7 +66,7 @@
     "ba_map_cek": "2026-12-23T17:14:00+08:00",
     "daily_meeting_cek": "2026-12-23T10:21:00+08:00",
     "rbm_cek": "2026-12-23T17:17:24+08:00",
-    "manning_cek": "2026-12-23T15:36:27+08:00",
+    "manning_cek": "2026-12-23T17:59:35+08:00",
     "alat_cek": "2026-12-23T16:15:00+08:00"
   },
   "rbm": {
