@@ -9,13 +9,13 @@
  "theme_color": "#0f766e",
  "icons": [
   {
-   "src": "https://lh3.googleusercontent.com/d/1JiEw5qcB6aETkOejXL4sCNhJw9wr9Ddw=w192",
+   "src": "https://lh3.googleusercontent.com/d/1JiEw5qcB6aETkOejXL4sCNhJw9wr9Ddw=s192",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "https://lh3.googleusercontent.com/d/1JiEw5qcB6aETkOejXL4sCNhJw9wr9Ddw=w512",
+   "src": "https://lh3.googleusercontent.com/d/1JiEw5qcB6aETkOejXL4sCNhJw9wr9Ddw=s512",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any"
