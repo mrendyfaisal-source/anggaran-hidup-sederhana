@@ -21,41 +21,7 @@ footer{color:#94a3b8;margin:18px 0;line-height:1.5}button{font:inherit;font-weig
 <div class="summary" id="ringkasan"></div><section class="grid" id="grid"></section>
 <footer id="catatan"></footer><button onclick="location.reload()">Muat ulang</button></main>
 <script>
-const cadangan={"catatan": "Daily Meeting peserta Grup B, IT TEAM, HSSE ALL TEAM • Manning Group B 83 personel, 7 HT dobel, breakdown RTG-05, RTG-11, HDT-13 • BA MAP pagi 23 Des belum ada di Drive, acuan sementara sore 22 Des update 16.15 • RBM 59/65 CONFIRMED menunggu billing.", "judul": "Papan Status Kerjaan", "kartu": [{"isi": "65 kapal • 33.701 box
-40.101 TEU
-YOR 54,00%
-dwelling 3,47 hari", "nama": "TOS", "status": "hijau", "sumber": "Sumber: TOS run 09.14 WITA
-Working snapshot 09.19
-Oriental BSH GBP TOS 23,278
-Pematangsiantar 34,525"}, {"isi": "Group B 23 Des 08.00–16.00
-83 personel
-Drive tepat 1 file", "nama": "Manning", "status": "hijau", "sumber": "Sumber: Drive masuk 06.37 WITA
-Cek dobel 09.17, tidak dobel"}, {"isi": "Pagi 23 Des belum ada di Drive
-Acuan sementara sore 22 Des
-Update 16.15", "nama": "BA MAP", "status": "kuning", "sumber": "Sumber: cek Drive 09.00 & 09.17 WITA
-Malam tidak ada, kata Rendy"}, {"isi": "Selesai • peserta Grup B
-IT TEAM • HSSE ALL TEAM
-Excel + PDF di Drive", "nama": "Daily Meeting", "status": "hijau", "sumber": "Koreksi terverifikasi 10.21 WITA
-Tepat 1 Excel + 1 PDF
-Tidak dobel"}, {"isi": "59/65 CONFIRMED
-1 FINALIZED • 0 DRAFT
-5 kosong menunggu billing", "nama": "RBM / Nota", "status": "kuning", "sumber": "Cek dobel 07.58 WITA
-Ekspor 59 = CONFIRMED
-Belum ada file baru hari ini"}, {"isi": "Hero 65 kapal • 40.101 TEU
-Working snapshot 23 Des 09.19
-Kedua website live", "nama": "Website", "status": "hijau", "sumber": "Hero terverifikasi live browser
-Direksi.html diperbarui &
-publish kedua repo 10.38 WITA"}, {"isi": "KIRA — Muse Spark 1.3
-Harian: C Claude Sonnet 5.6
-G Gemini 4 Helium • O GPT-6.2 Sol
-Audit: C Claude Opus 5.6
-G Gemini 4 Carbon • O GPT-6.3 Astra", "nama": "Asisten", "status": "hijau", "sumber": "Tim berempat aktif lengkap
-Tidak kosong/terpotong
-Saldo kredit API Claude C: US$20.00
-per screenshot Rendy 11.08 WITA
-Auto-reload off"}, {"isi": "Hanya perubahan material
-dikabari segera", "nama": "Peringatan", "status": "hijau", "sumber": "Aturan skill
-Rutin Kerja KIRA"}], "output": "Papan-Status-Kerjaan-2026-12-22-1005.png", "ringkasan": "65 kapal • Daily Meeting Grup B terkoreksi • BA pagi belum ada", "ringkasan_status": "kuning", "subjudul": "Rabu, 23 Desember 2026 • 11.11 WITA • TPK Banjarmasin", "diperbarui_pada": "2026-12-23T11:11:00+08:00", "sumber_data": {"tos_snapshot": "2026-12-23T09:19:00+08:00", "manning_masuk": "2026-12-23T06:37:20+08:00", "ba_map_update": "2026-12-22T16:15:00+08:00", "website_live": "2026-12-23T10:41:00+08:00", "rbm_monitoring": "2026-12-22T18:24:00+08:00", "asisten_cek": "2026-12-23T11:11:00+08:00", "ba_map_cek": "2026-12-23T09:17:42+08:00", "daily_meeting_cek": "2026-12-23T10:21:00+08:00", "rbm_cek": "2026-12-23T07:58:00+08:00"}, "rbm": {"total": 65, "confirmed": 59, "finalized": 1, "draft": 0, "kosong": 5}};
+const cadangan={"catatan": "Daily Meeting peserta Grup B, IT TEAM, HSSE ALL TEAM • Manning Group B 83 personel, 7 HT dobel, breakdown RTG-05, RTG-11, HDT-13 • BA MAP pagi 23 Des belum ada di Drive, acuan sementara sore 22 Des update 16.15 • RBM 59/65 CONFIRMED menunggu billing.", "judul": "Papan Status Kerjaan", "kartu": [{"isi": "65 kapal • 33.701 box\n40.101 TEU\nYOR 54,00%\ndwelling 3,47 hari", "nama": "TOS", "status": "hijau", "sumber": "Sumber: TOS run 09.14 WITA\nWorking snapshot 09.19\nOriental BSH GBP TOS 23,278\nPematangsiantar 34,525"}, {"isi": "Group B 23 Des 08.00–16.00\n83 personel\nDrive tepat 1 file", "nama": "Manning", "status": "hijau", "sumber": "Sumber: Drive masuk 06.37 WITA\nCek dobel 09.17, tidak dobel"}, {"isi": "Pagi 23 Des belum ada di Drive\nAcuan sementara sore 22 Des\nUpdate 16.15", "nama": "BA MAP", "status": "kuning", "sumber": "Sumber: cek Drive 09.00 & 09.17 WITA\nMalam tidak ada, kata Rendy"}, {"isi": "Selesai • peserta Grup B\nIT TEAM • HSSE ALL TEAM\nExcel + PDF di Drive", "nama": "Daily Meeting", "status": "hijau", "sumber": "Koreksi terverifikasi 10.21 WITA\nTepat 1 Excel + 1 PDF\nTidak dobel"}, {"isi": "59/65 CONFIRMED\n1 FINALIZED • 0 DRAFT\n5 kosong menunggu billing", "nama": "RBM / Nota", "status": "kuning", "sumber": "Cek dobel 07.58 WITA\nEkspor 59 = CONFIRMED\nBelum ada file baru hari ini"}, {"isi": "Hero 65 kapal • 40.101 TEU\nWorking snapshot 23 Des 09.19\nKedua website live", "nama": "Website", "status": "hijau", "sumber": "Hero terverifikasi live browser\nDireksi.html diperbarui &\npublish kedua repo 10.38 WITA"}, {"isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra", "nama": "Asisten", "status": "hijau", "sumber": "Tim berempat aktif lengkap\nTidak kosong/terpotong\nSaldo kredit API Claude C: US$20.00\nper screenshot Rendy 11.08 WITA\nAuto-reload off"}, {"isi": "Hanya perubahan material\ndikabari segera", "nama": "Peringatan", "status": "hijau", "sumber": "Aturan skill\nRutin Kerja KIRA"}], "output": "Papan-Status-Kerjaan-2026-12-22-1005.png", "ringkasan": "65 kapal • Daily Meeting Grup B terkoreksi • BA pagi belum ada", "ringkasan_status": "kuning", "subjudul": "Rabu, 23 Desember 2026 • 11.11 WITA • TPK Banjarmasin", "diperbarui_pada": "2026-12-23T11:11:00+08:00", "sumber_data": {"tos_snapshot": "2026-12-23T09:19:00+08:00", "manning_masuk": "2026-12-23T06:37:20+08:00", "ba_map_update": "2026-12-22T16:15:00+08:00", "website_live": "2026-12-23T10:41:00+08:00", "rbm_monitoring": "2026-12-22T18:24:00+08:00", "asisten_cek": "2026-12-23T11:11:00+08:00", "ba_map_cek": "2026-12-23T09:17:42+08:00", "daily_meeting_cek": "2026-12-23T10:21:00+08:00", "rbm_cek": "2026-12-23T07:58:00+08:00"}, "rbm": {"total": 65, "confirmed": 59, "finalized": 1, "draft": 0, "kosong": 5}};
 function tampil(d){judul.textContent=d.judul;subjudul.textContent=d.subjudul;ringkasan.textContent=d.ringkasan;
 catatan.textContent=(d.catatan||'')+' Hijau=beres/aman • Kuning=menunggu aman • Merah=kendala.';
 grid.innerHTML=d.kartu.map(k=>`<article class="card ${k.status}"><div class="top"><h2>${k.nama}</h2><span class="badge">${k.status.toUpperCase()}</span></div><div class="isi">${k.isi}</div><div class="sumber">${k.sumber}</div></article>`).join('');}
