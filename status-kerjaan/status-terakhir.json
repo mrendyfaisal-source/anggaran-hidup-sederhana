@@ -1,5 +1,5 @@
 {
-  "catatan": "RTG-08 RFU 16.15 WITA; sudah termasuk ready sehingga alat tetap 46 ready, 5 catatan, 3 breakdown. BA MAP sore update 15.50 masuk Drive tepat 1. TOS 13.14 tetap 65 kapal, RBM 59/65 menunggu billing.",
+  "catatan": "BA MAP sore revisi update 17.05 masuk Drive tepat 1. Pematangsiantar depart 16.37, Oriental rawan sisa muat, Nehemia ETB 18.00. TOS 13.14 tetap 65 kapal, RBM 59/65 menunggu billing.",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -15,10 +15,10 @@
       "sumber": "Drive cek 15.36 • masuk 15.14\n19 penugasan HT, 17 HT berbeda\nBreakdown RTG-05/11, HDT-13"
     },
     {
-      "isi": "Sore 23 Des update 15.50\nDrive tepat 1 file\nBOR 23/12 88% · 24/12 81%",
+      "isi": "Sore revisi 23 Des update 17.05\nDrive tepat 1 file\nBOR 23/12 88% · 24/12 81%",
       "nama": "BA MAP",
-      "status": "hijau",
-      "sumber": "Sumber: BA MAP sore kiriman Rendy\nMasuk Drive 15.56, tepat 1 file\nBerikutnya Nehemia 18.00"
+      "status": "kuning",
+      "sumber": "Sumber: BA MAP sore revisi kiriman Rendy\nMasuk Drive 17.14, tepat 1 file\nPematangsiantar depart 16.37\nBerikutnya Nehemia 18.00"
     },
     {
       "isi": "Selesai • peserta Grup B\nIT TEAM • HSSE ALL TEAM\nExcel + PDF di Drive",
@@ -52,18 +52,18 @@
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
-  "ringkasan": "RTG-08 RFU • BA sore siap",
+  "ringkasan": "BA MAP revisi 17.05 • Oriental rawan",
   "ringkasan_status": "kuning",
-  "subjudul": "Rabu, 23 Desember 2026 • 16.29 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-23T16:29:00+08:00",
+  "subjudul": "Rabu, 23 Desember 2026 • 17.15 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-23T17:15:00+08:00",
   "sumber_data": {
     "tos_snapshot": "2026-12-23T13:18:00+08:00",
     "manning_masuk": "2026-12-23T15:14:24+08:00",
-    "ba_map_update": "2026-12-23T15:50:00+08:00",
+    "ba_map_update": "2026-12-23T17:05:00+08:00",
     "website_live": "2026-12-23T16:26:00+08:00",
     "rbm_monitoring": "2026-12-22T18:24:00+08:00",
     "asisten_cek": "2026-12-23T11:11:00+08:00",
-    "ba_map_cek": "2026-12-23T15:56:00+08:00",
+    "ba_map_cek": "2026-12-23T17:14:00+08:00",
     "daily_meeting_cek": "2026-12-23T10:21:00+08:00",
     "rbm_cek": "2026-12-23T15:17:25+08:00",
     "manning_cek": "2026-12-23T15:36:27+08:00",
