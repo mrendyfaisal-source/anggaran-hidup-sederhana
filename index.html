@@ -118,11 +118,12 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 </div>
 <label>Keterangan<br><input type="text" id="f-cat" maxlength="80" placeholder="mis. QRIS makan" required></label>
 <button type="submit">+ Catat</button>
-<p class="note" style="margin:0">Catatan tersimpan di HP ini saja. Pengeluaran pokok + lain-lain mengurangi jatah Rp250.000/hari; AI dicatat terpisah.</p>
+<p class="note" style="margin:0">Catatan tersimpan di HP ini saja. Pengeluaran pokok + lain-lain mengurangi jatah Rp250.000/hari; AI dicatat terpisah dan mengurangi pos AI BNI. <b>Auto-debit AI tetap di Jenius: langsung ganti dari BNI hari yang sama sebesar nominal persis.</b></p>
 </form>
 <div class="row"><span>Keluar hari ini (pokok + lain-lain)</span><b id="keluar-hari">Rp0</b></div>
 <div class="row"><span>Lain-lain 7 hari terakhir</span><b id="lain-minggu">Rp0</b></div>
 <div class="row"><span>AI bulan ini</span><b id="ai-bulan">Rp0</b></div>
+<div class="row"><span>AI hari ini — ganti BNI → Jenius hari ini</span><b id="ai-hari">Rp0</b></div>
 <div id="tx-list"></div>
 </section>
 <div id="detail" hidden>
@@ -189,7 +190,7 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <section class="card bad">
 <p class="label">6 · Biaya Tetap — Pos AI terpisah</p>
 <div class="value">Rp750.000<span style="font-size:15px;color:var(--muted)"> / bulan</span></div>
-<p class="small">Pos AI dibayar dari BNI. Auto-debit AI jangan mengambil pos pelunasan Jenius. Ini <b>usulan genap, belum final</b>. Pisahkan sumber bayar/kartunya agar tidak mengambil pos pelunasan.</p>
+<p class="small"><b>Keputusan Rendy:</b> pembayaran otomatis AI biar saja tetap di Jenius, tidak perlu dipindah atau dimatikan. Setiap auto-debit AI yang memakai saldo Jenius <b>wajib langsung diganti dari BNI pada hari yang sama sebesar nominal persis</b>, agar pos pelunasan Jenius kembali utuh. Bila belum diganti, pos pelunasan dianggap berkurang sementara dan harus dibereskan sebelum belanja lain. Pos AI usulan Rp750.000/bulan ditanggung BNI dan dicatat terpisah; ini <b>usulan genap, belum final</b>.</p>
 </section>
 <section class="card">
 <p class="label">6 · Biaya Tetap — Admin bank</p>
@@ -217,6 +218,7 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <li>Belanja harian hanya dari <b>BNI Harian</b>. BSI tabungan saja, tidak untuk belanja.</li>
 <li>Kalau hari ini lewat, kekurangan mengurangi jatah besok.</li>
 <li>Jangan ambil <b>Jenius pelunasan</b>, modal bakso, atau tabungan untuk menutup belanja.</li>
+<li>Auto-debit AI boleh tetap di Jenius, tetapi <b>langsung ganti dari BNI hari yang sama</b> sebesar nominal persis. Selama belum diganti, pos pelunasan berkurang sementara dan belanja lain ditahan sampai beres.</li>
 <li>Sisa jatah mingguan dipindah ke tabungan.</li>
 <li>Setiap malam kirim screenshot mutasi BNI Harian ke KIRA, atau catat di bawah.</li>
 </ul>
@@ -240,7 +242,7 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <h2 style="margin-top:16px">Langkah pemisahan uang</h2>
 <ul>
 <li>Pindahkan <b>Rp22.331.516</b> ke Jenius agar tepat Rp22.400.000, atau transfer genap <b>Rp22.350.000</b>.</li>
-<li>Pisahkan sumber auto-debit AI dari pos pelunasan.</li>
+<li>Pembayaran otomatis AI tetap di Jenius. Setiap auto-debit AI langsung diganti dari BNI hari yang sama sebesar nominal persis agar pos pelunasan utuh.</li>
 <li>Transfer <b>Rp609.118</b> dari BNI ke BSI agar BSI Tabungan menjadi Rp10.300.000: tabungan Rp3.600.000 + modal bakso Rp6.700.000 terkunci.</li>
 <li>Sisa BNI untuk harian <b>Rp250.000/hari</b> atau Rp1.750.000/minggu + AI/admin.</li>
 <li>BSI tidak untuk belanja harian.</li>
@@ -266,12 +268,13 @@ function simpan(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
 function render(){
  var hari=iso(new Date()), minggu=new Date(); minggu.setDate(minggu.getDate()-6);
  var awalMinggu=iso(minggu), awalBulan=hari.slice(0,7);
- var keluar=0,lain=0,ai=0,keluarMinggu=0;
+ var keluar=0,lain=0,ai=0,aiHari=0,keluarMinggu=0;
  data.forEach(function(x){
   if(x.tgl===hari&&x.pos!=='ai')keluar+=x.jml;
   if(x.tgl>=awalMinggu&&x.pos==='lain')lain+=x.jml;
   if(x.tgl>=awalMinggu&&x.pos!=='ai')keluarMinggu+=x.jml;
   if(x.tgl.slice(0,7)===awalBulan&&x.pos==='ai')ai+=x.jml;
+  if(x.tgl===hari&&x.pos==='ai')aiHari+=x.jml;
  });
  var sisaHari=BATAS-keluar,sisaMinggu=1750000-keluarMinggu,boleh=Math.min(sisaHari,sisaMinggu);
  document.getElementById('boleh-hari').textContent=boleh<0?'Lebih '+rp(-boleh):rp(boleh);
@@ -281,6 +284,7 @@ function render(){
  document.getElementById('keluar-hari').textContent=rp(keluar);
  document.getElementById('lain-minggu').textContent=rp(lain)+' / Rp500.000';
  document.getElementById('ai-bulan').textContent=rp(ai);
+ var ah=document.getElementById('ai-hari');if(ah)ah.textContent=rp(aiHari);
  var list=document.getElementById('tx-list');list.innerHTML='';
  data.slice().reverse().slice(0,30).forEach(function(x){
   var idx=data.indexOf(x);
