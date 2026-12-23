@@ -1,5 +1,5 @@
 {
-  "catatan": "Run TOS cloud 05.14: tidak ada departed baru, rekap tetap 67 kapal / 35.032 box / 41.649 TEU. Working Nehemia dan Lumoso snapshot 05.50, YOR 52,99%, dwelling 3,47 hari. Website kedua repo live terverifikasi snapshot 05.50.",
+  "catatan": "Manning Group B Shift 1 Kedua 24 Des 08.00–16.00 masuk Drive tepat 1. Intan Daya 17, Lumoso Bahagia, Icon Nehemia 1. HT 27 penugasan, 23 HT tidak dobel, HT17/20/21/24 dobel. QCC02 dobel Intan/Lumoso.",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -9,10 +9,10 @@
       "sumber": "Sumber: TOS run 05.14 WITA\nWorking 2 kapal snapshot 05.50\nNehemia LD sisa 46 BSH 33,552\nLumoso LD sisa 69 BSH 33,895"
     },
     {
-      "isi": "Group D Shift 3 Pertama — REVISI\n24 Des 00.00–08.00\nRTG 15 Reza Setiawan • E-RTG 4 ALL\nDrive tepat 1 • HT 24 penugasan, 5 dobel",
+      "isi": "Group B Shift 1 Kedua\n24 Des 08.00–16.00\n83 personel • bantuan 2\nDrive tepat 1 • HT 27 penugasan, 4 dobel",
       "nama": "Manning",
       "status": "kuning",
-      "sumber": "Manning revisi kiriman Rendy 22.32 WITA\nIsi file Drive sama diganti, tepat 1\nOriental • Lumoso • Nehemia\nKonfirmasi planner E-RTG 4 ALL/HT/SOA/RTG10"
+      "sumber": "Manning kiriman Rendy 06.14 WITA\nDrive tepat 1, MD5 sama\nIntan Daya 17 • Lumoso • Nehemia\nKonfirmasi planner QCC02/HT/RTG10"
     },
     {
       "isi": "Sore revisi 23 Des update 17.05\nDrive tepat 1 file\nBOR 23/12 88% · 24/12 81%",
@@ -54,11 +54,11 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "TOS 05.50 • 2 Working • YOR 52,99%",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 24 Desember 2026 • 06.05 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-24T06:05:00+08:00",
+  "subjudul": "Kamis, 24 Desember 2026 • 06.14 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-24T06:14:00+08:00",
   "sumber_data": {
     "tos_snapshot": "2026-12-24T05:50:00+08:00",
-    "manning_masuk": "2026-12-23T22:32:22+08:00",
+    "manning_masuk": "2026-12-24T06:14:26+08:00",
     "ba_map_update": "2026-12-23T17:05:00+08:00",
     "website_live": "2026-12-24T06:01:00+08:00",
     "rbm_monitoring": "2026-12-23T18:46:00+08:00",
@@ -66,7 +66,7 @@
     "ba_map_cek": "2026-12-23T17:14:00+08:00",
     "daily_meeting_cek": "2026-12-23T21:17:27+08:00",
     "rbm_cek": "2026-12-24T05:55:08+08:00",
-    "manning_cek": "2026-12-23T22:33:00+08:00",
+    "manning_cek": "2026-12-24T06:14:47+08:00",
     "alat_cek": "2026-12-23T16:15:00+08:00"
   },
   "rbm": {
