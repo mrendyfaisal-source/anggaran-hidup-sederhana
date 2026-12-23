@@ -1,12 +1,12 @@
 {
-  "catatan": "BA MAP siang 23 Des update 11.21 masuk Drive tepat 1 • Oriental BSH GBP TOS 23,278 target 24 rawan ETD 24/12 00.58 • Pematangsiantar aman • Berikutnya Nehemia 18.00, Lumoso Bahagia 20.00 • RBM 59/65 menunggu billing.",
+  "catatan": "Run TOS 13.14: tidak ada departed baru, rekap tetap 65 kapal • Oriental BSH GBP TOS 29,735 DS sisa 9 LD sisa 324 ETD lewat • Pematangsiantar BSH 33,348 sisa LD 65 • YOR 54,09% dwelling 3,48 • RBM 59/65 menunggu billing.",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "65 kapal • 33.701 box\n40.101 TEU\nYOR 54,00%\ndwelling 3,47 hari",
+      "isi": "65 kapal • 33.701 box\n40.101 TEU\nYOR 54,09%\ndwelling 3,48 hari",
       "nama": "TOS",
-      "status": "hijau",
-      "sumber": "Sumber: TOS run 09.14 WITA\nWorking snapshot 09.19\nOriental BSH GBP TOS 23,278\nPematangsiantar 34,525"
+      "status": "kuning",
+      "sumber": "Sumber: TOS run 13.14 WITA\nWorking snapshot 13.18\nOriental BSH GBP TOS 29,735\nPematangsiantar 33,348"
     },
     {
       "isi": "Group B 23 Des 08.00–16.00\n83 personel\nDrive tepat 1 file",
@@ -33,10 +33,10 @@
       "sumber": "Cek RBM otomatis 13.17 WITA\nEkspor Desember 59 = CONFIRMED\n5 kosong menunggu billing"
     },
     {
-      "isi": "Hero 65 kapal • 40.101 TEU\nWorking snapshot 23 Des 09.19\nKedua website live",
+      "isi": "Hero 65 kapal • 40.101 TEU\nWorking snapshot 23 Des 13.18\nPublish kedua repo, live propagasi",
       "nama": "Website",
-      "status": "hijau",
-      "sumber": "Hero terverifikasi live browser\nDireksi.html diperbarui &\npublish kedua repo 10.38 WITA"
+      "status": "kuning",
+      "sumber": "Commit org 58206f7, salinan 84a1244\nLive dicek 13.31 masih snapshot 09.19\nPropagasi GitHub Pages"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
@@ -52,15 +52,15 @@
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
-  "ringkasan": "65 kapal • BA MAP siang masuk • Oriental rawan ETD",
+  "ringkasan": "65 kapal • tidak ada departed baru • Oriental LD belum mulai",
   "ringkasan_status": "kuning",
-  "subjudul": "Rabu, 23 Desember 2026 • 13.17 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-23T13:17:00+08:00",
+  "subjudul": "Rabu, 23 Desember 2026 • 13.32 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-23T13:32:00+08:00",
   "sumber_data": {
-    "tos_snapshot": "2026-12-23T09:19:00+08:00",
+    "tos_snapshot": "2026-12-23T13:18:00+08:00",
     "manning_masuk": "2026-12-23T06:37:20+08:00",
     "ba_map_update": "2026-12-23T11:21:00+08:00",
-    "website_live": "2026-12-23T10:41:00+08:00",
+    "website_live": "2026-12-23T13:31:00+08:00",
     "rbm_monitoring": "2026-12-22T18:24:00+08:00",
     "asisten_cek": "2026-12-23T11:11:00+08:00",
     "ba_map_cek": "2026-12-23T11:28:00+08:00",
