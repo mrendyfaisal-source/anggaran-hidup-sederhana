@@ -15,7 +15,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="description" content="Anggaran sederhana: Jenius untuk pelunasan, BSI untuk harian dan tabungan.">
+<meta name="description" content="Anggaran sederhana: BNI untuk harian, BSI tabungan saja, Jenius untuk pelunasan.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="manifest" href="manifest.json">
 <style>
@@ -82,7 +82,7 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <section class="hero" style="margin:0">
 <p class="label">Boleh belanja hari ini</p>
 <div class="money" id="boleh-hari">Rp250.000</div>
-<p id="boleh-catatan">Dari BSI Harian saja.</p>
+<p id="boleh-catatan">Dari BNI Harian saja.</p>
 </section>
 <section class="card warn">
 <span class="pill warn">BELUM DIPINDAH</span>
@@ -91,14 +91,14 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <p class="small">Target, bukan saldo sekarang. Jangan disentuh.</p>
 </section>
 <section class="card">
-<p class="label">BSI Harian — sisa jatah minggu ini</p>
+<p class="label">BNI Harian — sisa jatah minggu ini</p>
 <div class="value" id="sisa-minggu">Rp1.750.000</div>
 <p class="small">Jatah Rp250.000/hari.</p>
 </section>
 <section class="card">
-<p class="label">Terkunci — jangan disentuh</p>
+<p class="label">BSI Tabungan Terkunci — jangan disentuh</p>
 <div class="value">Rp10.300.000</div>
-<p class="small">Tabungan Rp3.600.000 + modal bakso Rp6.700.000.</p>
+<p class="small">Tabungan Rp3.600.000 + modal bakso Rp6.700.000. BSI tidak untuk belanja.</p>
 </section>
 </section>
 <div class="actions">
@@ -143,17 +143,17 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 
 <section class="card">
 <h2>2 · Pos Uang</h2>
-<p class="small" style="margin:0 0 8px"><b>Alur gaji:</b> BNI transit → Jenius Pelunasan → BSI Tabungan + modal bakso → BSI Harian → Pos AI + admin bank.</p>
-<div class="row"><span>BNI — transit gaji, saldo sekarang</span><b>Rp31.307.078</b></div>
+<p class="small" style="margin:0 0 8px"><b>Alur gaji:</b> gaji masuk BNI → transfer Jenius Pelunasan → transfer BSI Tabungan saja → sisa BNI untuk harian + Pos AI/admin.</p>
+<div class="row"><span>BNI — gaji masuk + harian + AI/admin, saldo sekarang</span><b>Rp31.307.078</b></div>
 <div class="row"><span>Jenius — pelunasan, target genap</span><b>Rp22.400.000</b></div>
-<div class="row"><span>BSI Harian — jatah mingguan</span><b>Rp1.750.000</b></div>
-<div class="row"><span>BSI Tabungan — modal bakso terkunci</span><b>Rp6.700.000</b></div>
-<p class="small">Saldo BSI yang bisa dipakai sekarang Rp9.690.882, belum dipisah antara harian dan tabungan. Modal bakso + target tabungan = Rp10.300.000, jadi BSI masih kurang Rp609.118 sebelum dana harian. Bila dana harian 30 hari juga ditempatkan di BSI, total kebutuhan BSI Rp17.800.000 dan perlu transfer Rp8.109.118 dari sisa BNI; pos AI + admin Rp810.000 tetap di BNI transit. Pisahkan BSI Harian dan BSI Tabungan secara fisik/kantong bila tersedia agar belanja tidak memakan modal.</p>
+<div class="row"><span>BNI Harian — jatah mingguan</span><b>Rp1.750.000</b></div>
+<div class="row"><span>BSI Tabungan saja — tabungan + modal bakso terkunci</span><b>Rp10.300.000</b></div>
+<p class="small">Saldo BSI sekarang Rp9.690.882 yang bisa dipakai, khusus tabungan dan tidak untuk belanja. Target BSI Rp10.300.000, jadi perlu transfer Rp609.118 dari BNI. Rute genap: BNI → Jenius Rp22.350.000 dan BNI → BSI Rp609.118, sisa BNI Rp8.347.960 untuk harian 30 hari Rp7.500.000 + AI usulan Rp750.000 + admin asumsi Rp60.000, buffer Rp37.960. Opsi transfer persis ke Jenius Rp22.331.516 menyisakan buffer Rp56.444.</p>
 </section>
 
 <div class="grid">
 <section class="card">
-<p class="label">3 · Kontrol Harian — BSI Harian — batas uji coba</p>
+<p class="label">3 · Kontrol Harian — BNI Harian — batas uji coba</p>
 <div class="value">Rp250.000<span style="font-size:15px;color:var(--muted)"> / hari</span></div>
 <p class="small">Diisi mingguan <b>Rp1.750.000</b>. Lain-lain maksimal Rp500.000/minggu, sudah termasuk jatah ini.</p>
 <p class="small" id="sisa-hari-detail">Sisa hari ini: Rp250.000</p>
@@ -182,14 +182,14 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <h2>5 · Tabungan — BSI Tabungan</h2>
 <div class="row"><span>Modal Bakso Bengawan — terkunci</span><b>Rp6.700.000</b></div>
 <div class="row"><span>Tabungan</span><b>dipindah duluan</b></div>
-<p class="small">Setiap gajian: isi Jenius, pindah tabungan ke BSI Tabungan, isi BSI Harian, baru belanja. Modal usaha jangan dipakai harian.</p>
+<p class="small">Setiap gajian: gaji masuk BNI, isi Jenius, pindah tabungan ke BSI Tabungan saja, sisa BNI untuk harian + AI/admin, baru belanja. BSI tidak untuk belanja harian dan modal usaha jangan dipakai.</p>
 </section>
 
 <div class="grid">
 <section class="card bad">
 <p class="label">6 · Biaya Tetap — Pos AI terpisah</p>
 <div class="value">Rp750.000<span style="font-size:15px;color:var(--muted)"> / bulan</span></div>
-<p class="small">Auto-debit AI jangan mengambil pos pelunasan Jenius. Ini <b>usulan genap, belum final</b>. Pisahkan sumber bayar/kartunya agar tidak mengambil pos pelunasan.</p>
+<p class="small">Pos AI dibayar dari BNI. Auto-debit AI jangan mengambil pos pelunasan Jenius. Ini <b>usulan genap, belum final</b>. Pisahkan sumber bayar/kartunya agar tidak mengambil pos pelunasan.</p>
 </section>
 <section class="card">
 <p class="label">6 · Biaya Tetap — Admin bank</p>
@@ -214,11 +214,11 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <section class="card">
 <h2>Aturan kontrol KIRA</h2>
 <ul>
-<li>Belanja harian hanya dari <b>BSI Harian</b>.</li>
+<li>Belanja harian hanya dari <b>BNI Harian</b>. BSI tabungan saja, tidak untuk belanja.</li>
 <li>Kalau hari ini lewat, kekurangan mengurangi jatah besok.</li>
 <li>Jangan ambil <b>Jenius pelunasan</b>, modal bakso, atau tabungan untuk menutup belanja.</li>
 <li>Sisa jatah mingguan dipindah ke tabungan.</li>
-<li>Setiap malam kirim screenshot mutasi BSI Harian ke KIRA, atau catat di bawah.</li>
+<li>Setiap malam kirim screenshot mutasi BNI Harian ke KIRA, atau catat di bawah.</li>
 </ul>
 </section>
 
@@ -228,7 +228,7 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <summary>Lihat rincian saldo &amp; hutang</summary>
 <h2 style="margin-top:10px">Saldo 23 Des 2026 pukul 16.35–16.36 WITA</h2>
 <div class="row"><span>BNI</span><b>Rp31.307.078</b></div>
-<div class="row"><span>BSI yang bisa dipakai</span><b>Rp9.690.882</b></div>
+<div class="row"><span>Saldo BSI tabungan yang bisa dipakai</span><b>Rp9.690.882</b></div>
 <div class="row"><span>Jenius</span><b>Rp68.484</b></div>
 <div class="row"><span><b>Total bisa dipakai</b></span><b>Rp41.066.444</b></div>
 <p class="small">BSI saldo tercatat Rp9.740.882,40 dengan saldo tertahan Rp50.000, jadi yang bisa dipakai Rp9.690.882. Nomor rekening tidak ditampilkan.</p>
@@ -241,9 +241,9 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <ul>
 <li>Pindahkan <b>Rp22.331.516</b> ke Jenius agar tepat Rp22.400.000, atau transfer genap <b>Rp22.350.000</b>.</li>
 <li>Pisahkan sumber auto-debit AI dari pos pelunasan.</li>
-<li>Kunci modal bakso <b>Rp6.700.000</b> di BSI Tabungan.</li>
-<li>Isi BSI Harian <b>Rp1.750.000</b> untuk minggu pertama.</li>
-<li>Sisanya tabungan, dipindah duluan sebelum belanja.</li>
+<li>Transfer <b>Rp609.118</b> dari BNI ke BSI agar BSI Tabungan menjadi Rp10.300.000: tabungan Rp3.600.000 + modal bakso Rp6.700.000 terkunci.</li>
+<li>Sisa BNI untuk harian <b>Rp250.000/hari</b> atau Rp1.750.000/minggu + AI/admin.</li>
+<li>BSI tidak untuk belanja harian.</li>
 </ul>
 </details>
 
@@ -275,7 +275,7 @@ function render(){
  });
  var sisaHari=BATAS-keluar,sisaMinggu=1750000-keluarMinggu,boleh=Math.min(sisaHari,sisaMinggu);
  document.getElementById('boleh-hari').textContent=boleh<0?'Lebih '+rp(-boleh):rp(boleh);
- document.getElementById('boleh-catatan').textContent=boleh<0?'Sudah lewat batas. Besok kurangi jatah, jangan ambil tabungan/Jenius.':'Dari BSI Harian saja.';
+ document.getElementById('boleh-catatan').textContent=boleh<0?'Sudah lewat batas. Besok kurangi jatah, jangan ambil tabungan/Jenius.':'Dari BNI Harian saja.';
  document.getElementById('sisa-minggu').textContent=sisaMinggu<0?'Lebih '+rp(-sisaMinggu):rp(sisaMinggu);
  var sd=document.getElementById('sisa-hari-detail');if(sd)sd.textContent='Sisa hari ini: '+rp(sisaHari)+(keluar>BATAS?' — lewat, kurangi jatah besok':'');
  document.getElementById('keluar-hari').textContent=rp(keluar);
