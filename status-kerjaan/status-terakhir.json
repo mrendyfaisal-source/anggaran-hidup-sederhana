@@ -49,26 +49,6 @@
       "nama": "Peringatan",
       "status": "hijau",
       "sumber": "Aturan skill\nRutin Kerja KIRA"
-    },
-    {
-      "nama": "Kredit Asisten",
-      "status": "kuning",
-      "isi": "Catatan terakhir — BUKAN saldo live\nC Claude Sonnet/Opus 5.6: US$20 tercatat\nG Gemini Helium/Carbon: tes OK, jumlah ?\nO GPT-6.2 Sol/6.3 Astra: US$9,79 tercatat",
-      "sumber": "C 23 Des 2026 11.08 WITA, auto-reload off saat dicek\nG habis 24 Des 11.59, diisi, tes OK 12.03 WITA\nO 20 Des 2026 sore WITA\nSaldo aktual bisa lebih kecil; API key biasa tidak bisa membaca saldo",
-      "tautan": [
-        {
-          "label": "Cek Claude ↗",
-          "url": "https://platform.claude.com/spending/billing"
-        },
-        {
-          "label": "Cek Gemini ↗",
-          "url": "https://aistudio.google.com/billing"
-        },
-        {
-          "label": "Cek OpenAI ↗",
-          "url": "https://platform.openai.com/settings/organization/billing/overview"
-        }
-      ]
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -87,8 +67,7 @@
     "daily_meeting_cek": "2026-12-24T09:05:00+08:00",
     "rbm_cek": "2026-12-24T21:17:00+08:00",
     "manning_cek": "2026-12-24T22:10:00+08:00",
-    "alat_cek": "2026-12-23T16:15:00+08:00",
-    "kredit_asisten_cek": "2026-12-24T23:55:00+08:00"
+    "alat_cek": "2026-12-23T16:15:00+08:00"
   },
   "rbm": {
     "total": 68,
