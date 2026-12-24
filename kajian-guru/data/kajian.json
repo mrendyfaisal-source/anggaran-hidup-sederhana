@@ -1,1 +1,63 @@
-{"judulAplikasi":"Kajian Guru","kajian":[{"berkasData":"data/hadits-1.js","halaman":11,"id":"hadits-1","judul":"Fawaid Hadits 1 (Hadits Niat)","nomor":1},{"berkasData":"data/hadits-2.js","halaman":12,"id":"hadits-2","judul":"Fawaid Hadits 2 (Islam, Iman dan Ihsan)","nomor":2}],"kitab":"Daurah Kitab al-Arba’in an-Nawawiyyah","penulis":"Muhammad Abduh Negara"}
+{
+  "judulAplikasi": "Kajian Guru",
+  "kajian": [
+    {
+      "berkasData": "data/hadits-1.js",
+      "halaman": 11,
+      "id": "hadits-1",
+      "judul": "Fawaid Hadits 1 (Hadits Niat)",
+      "nomor": 1,
+      "intisari": {
+        "judul": "Intisari Ringkas",
+        "pembuka": "Nilai amal ditentukan niatnya. Luruskan niat karena Allah agar amal diterima dan berpahala.",
+        "poin": [
+          "Hadits niat diletakkan di awal kitab sebagai pengingat pelajar agar ikhlas. Hadits ini disebut sepertiga ilmu, karena amal berasal dari hati, lisan, dan anggota badan; niat adalah amal hati yang paling penting.",
+          "Amal tidak bernilai secara syariat dan tidak berpahala tanpa niat. Ibadah pokok seperti shalat, haji, dan puasa tidak sah tanpa niat.",
+          "Niat tempatnya di hati. Melafazkannya dianjurkan banyak ulama untuk menguatkan niat.",
+          "Niat membedakan ibadah dari kebiasaan dan satu ibadah dari ibadah lain. Tentukan ibadahnya secara spesifik, misalnya qadha shalat apa.",
+          "Hijrah karena Allah dan Rasul-Nya diterima. Jika tujuannya dunia, hasilnya sesuai niat itu.",
+          "Jika sudah berniat beramal saleh lalu terhalang uzur, pahala niat tetap didapat.",
+          "Perbuatan baik yang bermanfaat, jika diniatkan mencari ridha Allah, terhitung ibadah. Ikhlas mendatangkan pahala akhirat serta taufik dan keberuntungan di dunia."
+        ],
+        "amal": [
+          "Sebelum beramal, luruskan niat karena Allah.",
+          "Tentukan ibadah yang diniatkan secara spesifik.",
+          "Niatkan perbuatan baik untuk mencari ridha Allah.",
+          "Periksa apakah niat bergeser kepada tujuan dunia."
+        ]
+      }
+    },
+    {
+      "berkasData": "data/hadits-2.js",
+      "halaman": 12,
+      "id": "hadits-2",
+      "judul": "Fawaid Hadits 2 (Islam, Iman dan Ihsan)",
+      "nomor": 2,
+      "intisari": {
+        "judul": "Intisari Ringkas",
+        "pembuka": "Agama tegak dengan Islam, iman, dan ihsan: amal lahir, keyakinan batin, dan ibadah sebaik mungkin karena Allah.",
+        "poin": [
+          "Hadits ini agung dan menjadi poros agama karena mencakup asas agama, ketaatan hati dan fisik, serta perkara gaib.",
+          "Jika Islam dan iman disebut bersama, Islam adalah amal lahir dan iman amal batin. Jika disebut sendiri, keduanya bisa saling mencakup.",
+          "Islam berarti tunduk dan patuh kepada Allah, tegak dengan syahadat, shalat, zakat, puasa, dan haji.",
+          "Iman adalah pengakuan pasti kepada Allah tanpa sekutu, malaikat, kitab, Rasul, Hari Akhir, dan takdir. Menurut jumhur ulama salaf, iman bertambah dan berkurang; buahnya adalah amal.",
+          "Ihsan adalah memurnikan ibadah karena Allah dan mengerjakannya sebaik mungkin, seakan melihat-Nya. Bila tidak mampu, sadarilah bahwa Dia melihat kita.",
+          "Iman kepada qadar berarti meyakini Allah menetapkan baik dan buruk sebelum menciptakan makhluk, dan semuanya mengikuti qadha, qadar, dan pengaturan-Nya.",
+          "Tidak ada makhluk yang tahu kapan persis Hari Kiamat. Tandanya antara lain rusaknya akhlak, durhaka kepada orangtua, urusan diserahkan kepada bukan ahlinya, berlomba meninggikan bangunan, boros, dan sombong.",
+          "Adab belajar: berpakaian bersih, indah, dan wangi ke masjid atau majelis; jaga adab kepada ulama; bertanya hal bermanfaat; dan wajib berkata “Saya tidak tahu” bila memang tidak tahu."
+        ],
+        "amal": [
+          "Jaga lima rukun Islam.",
+          "Kuatkan keyakinan pada enam rukun iman dan jaga amal sebagai buah iman.",
+          "Beribadahlah ikhlas dan sebaik mungkin seakan melihat Allah; bila tidak mampu, sadari Allah melihatmu.",
+          "Imani baik dan buruk sebagai ketetapan dan pengaturan Allah.",
+          "Pakai pakaian bersih, indah, dan wangi ke masjid atau majelis, serta jaga adab kepada ulama.",
+          "Bertanyalah hal bermanfaat, termasuk bila hadirin membutuhkan penjelasan.",
+          "Bila tidak tahu, katakan: “Saya tidak tahu.”"
+        ]
+      }
+    }
+  ],
+  "kitab": "Daurah Kitab al-Arba’in an-Nawawiyyah",
+  "penulis": "Muhammad Abduh Negara"
+}
