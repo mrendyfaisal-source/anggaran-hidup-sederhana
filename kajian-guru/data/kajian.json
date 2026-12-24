@@ -25,6 +25,14 @@
         ]
       },
       "judul": "Fawaid Hadits 1 (Hadits Niat)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Dari Amirul Mukminin Abi Hafs Umar bin Al-Khaththab radhiyallahu 'anhu. Diriwayatkan oleh dua imam hadits, Abu Abdullah Muhammad bin Ismail bin Ibrahim bin Al-Mughirah bin Bardizbah Al-Bukhari dan Abu Al-Husain, Muslim bin Al-Hajjaj bin Muslim Al-Qusyairi An-Naishaburi di dalam kedua kitab shahih mereka yang merupakan kitab karya manusia yang paling shahih.",
+        "teks": [
+          "'An Amiril Mu'minin Abi Hafsh 'Umar ibnil Khaththab radhiyallahu 'anhu, qala: Sami'tu Rasulallahi shallallahu 'alaihi wasallam yaqul: “Innamal a'malu bin-niyyat, wa innama likullimri'in ma nawa. Faman kanat hijratuhu ilallahi wa rasulihi, fahijratuhu ilallahi wa rasulihi. Wa man kanat hijratuhu lidunya yushibuha, aw imra'atin yankihuha, fahijratuhu ila ma hajara ilaih.”",
+          "Rawahu imamal muhadditsin Abu 'Abdillah Muhammad ibn Isma'il ibn Ibrahim ibnil Mughirah ibn Bardizbah al-Bukhari, wa Abul Husain Muslim ibnul Hajjaj ibn Muslim al-Qusyairi an-Naisaburi radhiyallahu 'anhuma, fi shahihaihimal-ladzaini huma ashahhul kutubil mushannafah."
+        ]
+      },
       "nomor": 1
     },
     {
@@ -55,6 +63,19 @@
         ]
       },
       "judul": "Fawaid Hadits 2 (Islam, Iman dan Ihsan)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Diriwayatkan juga dari Umar radhiyallahu 'anhu. Riwayat Muslim.",
+        "teks": [
+          "'An 'Umar radhiyallahu 'anhu aidhan qala: Bainama nahnu 'inda Rasulillahi shallallahu 'alaihi wasallam dzata yaumin, idz thala'a 'alaina rajulun syadidu bayadhits-tsiyab, syadidu sawadisy-sya'r, la yura 'alaihi atsarus-safar, wa la ya'rifuhu minna ahad, hatta jalasa ilan-Nabiyyi shallallahu 'alaihi wasallam, fa-asnada rukbataihi ila rukbataihi, wa wadha'a kaffaihi 'ala fakhidzaihi, wa qala: “Ya Muhammad, akhbirni 'anil Islam?”",
+          "Qala: “Al-Islamu an tasyhada an la ilaha illallah, wa anna Muhammadan Rasulullah, wa tuqimash-shalah, wa tu'tiyaz-zakah, wa tashuma Ramadhan, wa tahujjal baita inistatha'ta ilaihi sabila.” Qala: “Shadaqta.” Fa'ajibna lahu, yas'aluhu wa yushaddiquhu!",
+          "Qala: “Fa-akhbirni 'anil iman?” Qala: “An tu'mina billah, wa mala'ikatihi, wa kutubihi, wa rusulihi, wal-yaumil akhir, wa tu'mina bil-qadari khairihi wa syarrih.” Qala: “Shadaqta.”",
+          "Qala: “Fa-akhbirni 'anil ihsan?” Qala: “An ta'budallaha ka-annaka tarah, fa-in lam takun tarahu fa-innahu yarak.”",
+          "Qala: “Fa-akhbirni 'anis-sa'ah?” Qala: “Mal-mas'ulu 'anha bi-a'lama minas-sa'il.”",
+          "Qala: “Fa-akhbirni 'an amaratiha?” Qala: “An talidal amatu rabbataha, wa an taral hufatal 'uratal 'alata ri'a'asy-sya'i yatathawaluna fil bunyan.”",
+          "Tsumman-thalaq, falabitstu maliyya, tsumma qala: “Ya 'Umar, atadri manis-sa'il?” Qultu: “Allahu wa rasuluhu a'lam.” Qala: “Fa-innahu Jibril, atakum yu'allimukum dinakum.” Rawahu Muslim."
+        ]
+      },
       "nomor": 2
     },
     {
@@ -85,6 +106,14 @@
         ]
       },
       "judul": "Fawaid Hadits 3 (Rukun Islam)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Dari Abu Abdurrahman Abdullah bin Umar bin Al-Khaththab radhiyallahu 'anhuma. Dikeluarkan oleh al-Bukhari dan Muslim.",
+        "teks": [
+          "'An Abi 'Abdirrahman 'Abdillah ibn 'Umar ibnil Khaththab radhiyallahu 'anhuma qala: Sami'tu Rasulallahi shallallahu 'alaihi wasallam yaqul: “Buniyal Islamu 'ala khams: Syahadati an la ilaha illallah, wa anna Muhammadan 'abduhu wa rasuluh, wa iqamish-shalah, wa ita'iz-zakah, wa hajjil bait, wa shaumi Ramadhan.”",
+          "Akhrajahul Bukhari wa Muslim."
+        ]
+      },
       "nomor": 3
     }
   ],
