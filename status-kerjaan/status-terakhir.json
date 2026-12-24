@@ -1,18 +1,18 @@
 {
-  "catatan": "Run TOS 17.14: tidak ada departed baru, rekap tetap 68 kapal. Working 17.18: Nehemia LD sisa 19 lewat ETD 17.00 BSH 19,038; Intan Daya 17 DS sisa 92/LD 270 BSH 22,240; Eden Mas ATB 15.08 DS sisa 164/LD 143 BSH 5,263. YOR 53,94% 17.19, dwelling 3,48, gate 22,17 mnt. Website org+salinan live terverifikasi. RBM 61/68 CONFIRMED. C/G/O harian lengkap.",
+  "catatan": "Alarm 19.17: TOS sempat merah 6,0 jam karena jam sumber papan masih 13.20; bukti snapshot TOS cloud 17.18 di kpi-tambahan.json, jam sumber dikoreksi dan alarm diulang. Cek dobel LOLOS SEMUA, RBM 61/68 LOLOS. Manning kuning umur 13,0 jam. Run TOS 17.14: tidak ada departed baru, rekap tetap 68 kapal. Working 17.18: Nehemia LD sisa 19 lewat ETD 17.00 BSH 19,038; Intan Daya 17 DS sisa 92/LD 270 BSH 22,240; Eden Mas ATB 15.08 DS sisa 164/LD 143 BSH 5,263. YOR 53,94% 17.19, dwelling 3,48, gate 22,17 mnt. Website org+salinan live terverifikasi. RBM 61/68 CONFIRMED. C/G/O harian lengkap.",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
       "isi": "68 kapal • 35.464 box\n42.163 TEU\nYOR 53,94%\ndwelling 3,48 hari",
       "nama": "TOS",
       "status": "kuning",
-      "sumber": "Sumber: TOS run 17.14 WITA\nWorking 3 kapal snapshot 17.18\nNehemia LD sisa 19 lewat ETD\nIntan 17 sisa 92/270 • Eden 164/143"
+      "sumber": "Sumber: TOS run 17.14 WITA\nWorking 3 kapal snapshot 17.18\nAlarm 19.17 hijau umur 2,0 jam\n(jam sumber 13.20 dikoreksi)"
     },
     {
       "isi": "Group B Shift 1 Kedua\n24 Des 08.00–16.00\n83 personel • bantuan 2\nDrive tepat 1 • HT 27 penugasan, 4 dobel",
       "nama": "Manning",
       "status": "kuning",
-      "sumber": "Manning kiriman Rendy 06.14 WITA\nCek Drive 07.05 tepat 1\nAlarm 17.19: umur 11,1 jam kuning\nShift 16.00–00.00 belum ada di Drive (cek 16.06)"
+      "sumber": "Manning kiriman Rendy 06.14 WITA\nCek Drive 07.05 tepat 1\nAlarm 19.17: umur 13,0 jam kuning\nShift 16.00–00.00 belum ada di Drive (cek 16.06)"
     },
     {
       "isi": "Siang 24 Des update 11.50\nBOR 24/12 85% · 25/12 83%\nIntan Daya 17 RAWAN\nEden 13.00 · Intan 3 20.00",
@@ -30,7 +30,7 @@
       "isi": "61/68 CONFIRMED\n0 FINALIZED • 2 DRAFT\n5 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA praya2 24 Des 16.57/16.59\nGalatia V CONFIRMED baru\nCek otomatis 17.19 LOLOS SEMUA"
+      "sumber": "Ekspor PRAYA praya2 24 Des 16.57/16.59\nGalatia V CONFIRMED baru\nCek otomatis 19.17 LOLOS SEMUA"
     },
     {
       "isi": "68 kapal terpublish\n3 Working snapshot 17.18\nOrg + salinan live terverifikasi",
@@ -42,7 +42,7 @@
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C/G/O harian lengkap\ncek run TOS 17.14 WITA\npercobaan pertama"
+      "sumber": "C/G/O harian lengkap\ncek alarm papan 19.17 WITA\npercobaan pertama"
     },
     {
       "isi": "Hanya perubahan material\ndikabari segera",
@@ -54,18 +54,18 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "TOS 17.18 • 3 Working • YOR 53,94%",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 24 Desember 2026 • 17.33 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-24",
+  "subjudul": "Kamis, 24 Desember 2026 • 19.17 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-24T19:17:00+08:00",
   "sumber_data": {
-    "tos_snapshot": "2026-12-24T13:20:00+08:00",
+    "tos_snapshot": "2026-12-24T17:18:00+08:00",
     "manning_masuk": "2026-12-24T06:14:26+08:00",
     "ba_map_update": "2026-12-24T11:50:00+08:00",
-    "website_live": "2026-12-24T14:06:00+08:00",
+    "website_live": "2026-12-24T17:14:00+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
-    "asisten_cek": "2026-12-24T13:40:00+08:00",
+    "asisten_cek": "2026-12-24T19:17:00+08:00",
     "ba_map_cek": "2026-12-24T11:58:00+08:00",
     "daily_meeting_cek": "2026-12-24T09:05:00+08:00",
-    "rbm_cek": "2026-12-24T17:19:00+08:00",
+    "rbm_cek": "2026-12-24T19:17:00+08:00",
     "manning_cek": "2026-12-24T07:05:00+08:00",
     "alat_cek": "2026-12-23T16:15:00+08:00"
   },
