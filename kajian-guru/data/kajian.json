@@ -5,9 +5,13 @@
       "berkasData": "data/hadits-1.js",
       "halaman": 11,
       "id": "hadits-1",
-      "judul": "Fawaid Hadits 1 (Hadits Niat)",
-      "nomor": 1,
       "intisari": {
+        "amal": [
+          "Sebelum beramal, luruskan niat karena Allah.",
+          "Tentukan ibadah yang diniatkan secara spesifik.",
+          "Niatkan perbuatan baik untuk mencari ridha Allah.",
+          "Periksa apakah niat bergeser kepada tujuan dunia."
+        ],
         "judul": "Intisari Ringkas",
         "pembuka": "Nilai amal ditentukan niatnya. Luruskan niat karena Allah agar amal diterima dan berpahala.",
         "poin": [
@@ -18,22 +22,25 @@
           "Hijrah karena Allah dan Rasul-Nya diterima. Jika tujuannya dunia, hasilnya sesuai niat itu.",
           "Jika sudah berniat beramal saleh lalu terhalang uzur, pahala niat tetap didapat.",
           "Perbuatan baik yang bermanfaat, jika diniatkan mencari ridha Allah, terhitung ibadah. Ikhlas mendatangkan pahala akhirat serta taufik dan keberuntungan di dunia."
-        ],
-        "amal": [
-          "Sebelum beramal, luruskan niat karena Allah.",
-          "Tentukan ibadah yang diniatkan secara spesifik.",
-          "Niatkan perbuatan baik untuk mencari ridha Allah.",
-          "Periksa apakah niat bergeser kepada tujuan dunia."
         ]
-      }
+      },
+      "judul": "Fawaid Hadits 1 (Hadits Niat)",
+      "nomor": 1
     },
     {
       "berkasData": "data/hadits-2.js",
       "halaman": 12,
       "id": "hadits-2",
-      "judul": "Fawaid Hadits 2 (Islam, Iman dan Ihsan)",
-      "nomor": 2,
       "intisari": {
+        "amal": [
+          "Jaga lima rukun Islam.",
+          "Kuatkan keyakinan pada enam rukun iman dan jaga amal sebagai buah iman.",
+          "Beribadahlah ikhlas dan sebaik mungkin seakan melihat Allah; bila tidak mampu, sadari Allah melihatmu.",
+          "Imani baik dan buruk sebagai ketetapan dan pengaturan Allah.",
+          "Pakai pakaian bersih, indah, dan wangi ke masjid atau majelis, serta jaga adab kepada ulama.",
+          "Bertanyalah hal bermanfaat, termasuk bila hadirin membutuhkan penjelasan.",
+          "Bila tidak tahu, katakan: “Saya tidak tahu.”"
+        ],
         "judul": "Intisari Ringkas",
         "pembuka": "Agama tegak dengan Islam, iman, dan ihsan: amal lahir, keyakinan batin, dan ibadah sebaik mungkin karena Allah.",
         "poin": [
@@ -45,17 +52,40 @@
           "Iman kepada qadar berarti meyakini Allah menetapkan baik dan buruk sebelum menciptakan makhluk, dan semuanya mengikuti qadha, qadar, dan pengaturan-Nya.",
           "Tidak ada makhluk yang tahu kapan persis Hari Kiamat. Tandanya antara lain rusaknya akhlak, durhaka kepada orangtua, urusan diserahkan kepada bukan ahlinya, berlomba meninggikan bangunan, boros, dan sombong.",
           "Adab belajar: berpakaian bersih, indah, dan wangi ke masjid atau majelis; jaga adab kepada ulama; bertanya hal bermanfaat; dan wajib berkata “Saya tidak tahu” bila memang tidak tahu."
-        ],
-        "amal": [
-          "Jaga lima rukun Islam.",
-          "Kuatkan keyakinan pada enam rukun iman dan jaga amal sebagai buah iman.",
-          "Beribadahlah ikhlas dan sebaik mungkin seakan melihat Allah; bila tidak mampu, sadari Allah melihatmu.",
-          "Imani baik dan buruk sebagai ketetapan dan pengaturan Allah.",
-          "Pakai pakaian bersih, indah, dan wangi ke masjid atau majelis, serta jaga adab kepada ulama.",
-          "Bertanyalah hal bermanfaat, termasuk bila hadirin membutuhkan penjelasan.",
-          "Bila tidak tahu, katakan: “Saya tidak tahu.”"
         ]
-      }
+      },
+      "judul": "Fawaid Hadits 2 (Islam, Iman dan Ihsan)",
+      "nomor": 2
+    },
+    {
+      "berkasData": "data/hadits-3.js",
+      "halaman": 14,
+      "id": "hadits-3",
+      "intisari": {
+        "amal": [
+          "Jaga syahadat dengan penuh keyakinan: tiada ilah selain Allah dan Muhammad adalah hamba dan utusan-Nya.",
+          "Dirikan shalat tepat waktu, sempurna syarat, rukun, adab, dan sunnahnya.",
+          "Tunaikan zakat bila harta mencapai nishab dan syaratnya terpenuhi.",
+          "Tunaikan haji ke Baitullah jika mampu.",
+          "Puasalah Ramadhan karena iman dan mengharap pahala Allah.",
+          "Jangan tinggalkan rukun Islam dan jangan ingkari kewajibannya."
+        ],
+        "judul": "Intisari Ringkas",
+        "pembuka": "Islam dibangun di atas lima rukun: syahadat tiada ilah selain Allah dan Muhammad adalah hamba dan utusan-Nya, shalat, zakat, haji, dan puasa Ramadhan. Jaga kelimanya agar agama tegak dengan sempurna.",
+        "poin": [
+          "Hadits Ibnu 'Umar ini (HR. al-Bukhari dan Muslim) agung, menjadi kaidah dan dasar Islam, serta mencakup hukum-hukumnya secara garis besar. Ia menghimpun rukun-rukun agama yang semuanya disebutkan dalam al-Qur'an, dan kandungannya masuk dalam Hadits Jibril.",
+          "Lima rukun ini fardhu 'ain dan kewajibannya terus berlaku hingga hari kiamat. Jihad, meski syiar dan puncak urusan agama, tidak dimasukkan; penjelasan ulama antara lain karena jihad fardhu kifayah, belum diwajibkan saat hadits ini disampaikan, atau kewajibannya tidak terus-menerus dan berakhir dengan turunnya Nabi 'Isa di akhir zaman.",
+          "Meninggalkan rukun selain syahadat tidak mengeluarkan seseorang dari Islam, tetapi keislamannya tidak sempurna, kecuali jika ia mengingkari kewajibannya. Meninggalkan shalat karena malas: tidak divonis kafir, tetapi dihukum had bunuh jika terus-menerus menolak shalat; menurut Imam Ahmad, ia dihukumi kafir dan dihukum bunuh atas kekafirannya.",
+          "Syahadat adalah pengakuan bahwa Allah ada dan Esa, serta Muhammad adalah Nabi dan Rasul-Nya. Syahadat menjadi pondasi rukun yang lain. Siapa mengucapkan 'tiada ilah selain Allah' dengan penuh keyakinan, ia akan masuk surga.",
+          "Mendirikan shalat berarti menjaganya tepat waktu dan menunaikannya sempurna dengan syarat, rukun, adab, dan sunnahnya. Buahnya menjauhkan dari perbuatan keji dan munkar (QS. Al-'Ankabut: 45). Shalat adalah syiar muslim dan tanda imannya; pembatas seseorang dengan syirik dan kufur adalah meninggalkan shalat (HR. Muslim).",
+          "Zakat adalah ibadah harta: memberikan bagian tertentu dari harta yang mencapai nishab dan memenuhi syarat wajib, kepada faqir dan yang berhak. Zakat mewujudkan keadilan, memenuhi kebutuhan orang kekurangan, serta menumbuhkan cinta, empati, dan saling menghormati.",
+          "Haji adalah menuju al-Masjid al-Haram pada bulan-bulan haji untuk manasik sebagaimana dicontohkan Nabi. Haji ibadah harta dan fisik, bermanfaat bagi individu dan masyarakat, menjadi pertemuan terbesar umat Islam setiap tahun, diwajibkan mulai tahun ke-6 Hijriyyah bagi yang sanggup mengadakan perjalanan ke Baitullah (QS. Ali 'Imran: 97).",
+          "Puasa Ramadhan menyucikan jiwa, meningkatkan kualitas rohani, dan menyehatkan badan. Siapa berpuasa Ramadhan karena iman, melaksanakan perintah Allah, dan mengharap pahala serta ridha-Nya, dosa-dosanya yang terdahulu diampuni.",
+          "Dalam riwayat ini haji disebutkan sebelum puasa, sedangkan riwayat lain mendahulukan puasa. Menurut an-Nawawi, Ibnu 'Umar mendengarnya dua kali dari Nabi dan meriwayatkannya dengan dua redaksi pada waktu berbeda."
+        ]
+      },
+      "judul": "Fawaid Hadits 3 (Rukun Islam)",
+      "nomor": 3
     }
   ],
   "kitab": "Daurah Kitab al-Arba’in an-Nawawiyyah",
