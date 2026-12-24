@@ -1,4 +1,4 @@
-const CACHE='anggaran-sederhana-v44-20261223-sudah-terpisah';
+const CACHE='anggaran-sederhana-v45-20261224-gaji-normal';
 const FILES=['./','index.html','manifest.json','apple-touch-icon.png','icon-512.png','favicon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

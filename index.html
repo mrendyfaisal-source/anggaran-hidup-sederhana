@@ -81,7 +81,7 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <section class="simple" aria-label="Anggaran simpel">
 <section class="hero" style="margin:0">
 <p class="label">Boleh belanja hari ini</p>
-<div class="money" id="boleh-hari">Rp250.000</div>
+<div class="money" id="boleh-hari">Rp120.000</div>
 <p id="boleh-catatan">Dari BNI Harian saja.</p>
 </section>
 <section class="card">
@@ -92,8 +92,8 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 </section>
 <section class="card">
 <p class="label">BNI Harian — sisa jatah minggu ini</p>
-<div class="value" id="sisa-minggu">Rp1.750.000</div>
-<p class="small">Jatah Rp250.000/hari.</p>
+<div class="value" id="sisa-minggu">Rp840.000</div>
+<p class="small">Jatah Rp120.000/hari.</p>
 </section>
 <section class="card">
 <p class="label">BSI Tabungan Terkunci — jangan disentuh</p>
@@ -118,7 +118,7 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 </div>
 <label>Keterangan<br><input type="text" id="f-cat" maxlength="80" placeholder="mis. QRIS makan" required></label>
 <button type="submit">+ Catat</button>
-<p class="note" style="margin:0">Catatan tersimpan di HP ini saja. Pengeluaran pokok + lain-lain mengurangi jatah Rp250.000/hari; AI dicatat terpisah dan mengurangi pos AI BNI. <b>Auto-debit AI tetap di Jenius: langsung ganti dari BNI hari yang sama sebesar nominal persis.</b></p>
+<p class="note" style="margin:0">Catatan tersimpan di HP ini saja. Pengeluaran pokok + lain-lain mengurangi jatah Rp120.000/hari; AI dicatat terpisah dan mengurangi pos AI BNI. <b>Auto-debit AI tetap di Jenius: langsung ganti dari BNI hari yang sama sebesar nominal persis.</b></p>
 </form>
 <div class="row"><span>Keluar hari ini (pokok + lain-lain)</span><b id="keluar-hari">Rp0</b></div>
 <div class="row"><span>Lain-lain 7 hari terakhir</span><b id="lain-minggu">Rp0</b></div>
@@ -147,17 +147,31 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <p class="small" style="margin:0 0 8px"><b>Alur gaji:</b> gaji masuk BNI → transfer Jenius Pelunasan → transfer BSI Tabungan saja → sisa BNI untuk harian + Pos AI/admin.</p>
 <div class="row"><span>BNI — gaji masuk + harian + AI/admin, saldo sekarang</span><b>Rp8.338.960</b></div>
 <div class="row"><span>Jenius — pelunasan, saldo sekarang</span><b>Rp22.418.484</b></div>
-<div class="row"><span>BNI Harian — jatah mingguan</span><b>Rp1.750.000</b></div>
+<div class="row"><span>BNI Harian — jatah mingguan</span><b>Rp840.000</b></div>
 <div class="row"><span>BSI Tabungan saja — tabungan + modal bakso terkunci</span><b>Rp10.300.000</b></div>
-<p class="small">Pemisahan selesai 23 Des 2026: BNI → Jenius Rp22.350.000 (biaya Rp6.500) dan BNI → BSI Rp609.118 (biaya Rp2.500). BSI sekarang Rp10.350.000,40, tertahan Rp50.000, bisa dipakai Rp10.300.000,40 dan terkunci untuk tabungan + modal bakso. Sisa BNI Rp8.338.960 untuk harian 30 hari Rp7.500.000 + AI usulan Rp750.000 + admin asumsi Rp60.000 + buffer Rp28.960.</p>
+<p class="small">Pemisahan selesai 23 Des 2026: BNI → Jenius Rp22.350.000 (biaya Rp6.500) dan BNI → BSI Rp609.118 (biaya Rp2.500). BSI sekarang Rp10.350.000,40, tertahan Rp50.000, bisa dipakai Rp10.300.000,40 dan terkunci untuk tabungan + modal bakso. Sisa BNI Rp8.338.960 adalah saldo sesudah pemisahan dari gaji Desember yang dobel. Mulai gaji normal berikutnya berlaku alokasi baru di bawah.</p>
+</section>
+
+<section class="card">
+<h2>Alokasi gaji normal — Rp17.500.000</h2>
+<p class="small" style="margin:0 0 8px">Gaji Desember 2026 dobel hanya bulan itu. Mulai gaji normal berikutnya:</p>
+<div class="row"><span>Istri</span><b>Rp7.000.000</b></div>
+<div class="row"><span>Tagihan air, listrik, internet, kesehatan</span><b>Rp1.500.000</b></div>
+<div class="row"><span>AI + admin bank</span><b>±Rp810.000</b></div>
+<div class="row"><span>Hidup harian Rp120.000 × 30 hari</span><b>Rp3.600.000</b></div>
+<div class="row"><span>Tabungan BSI</span><b>Rp1.500.000</b></div>
+<div class="row"><span>Tabungan HP Galaxy S25 — Jenius m-Card</span><b>Rp1.500.000</b></div>
+<div class="row"><span>Buffer tak terduga</span><b>±Rp1.590.000</b></div>
+<div class="row"><span><b>Total</b></span><b>Rp17.500.000</b></div>
+<p class="small">Target HP Galaxy S25 12/256 GB <b>Rp11.999.000</b>, ditabung Rp1.500.000 per gaji di Jenius m-Card/Saldo Aktif, penuh 8 gaji Januari–Agustus 2027 (setoran terakhir cukup Rp1.499.000). Jenius e-Card khusus pelunasan. Bulan 31 hari perlu tambahan Rp120.000 dari buffer. Buffer tidak terpakai masuk tabungan HP.</p>
 </section>
 
 <div class="grid">
 <section class="card">
 <p class="label">3 · Kontrol Harian — BNI Harian — batas uji coba</p>
-<div class="value">Rp250.000<span style="font-size:15px;color:var(--muted)"> / hari</span></div>
-<p class="small">Diisi mingguan <b>Rp1.750.000</b>. Lain-lain maksimal Rp500.000/minggu, sudah termasuk jatah ini.</p>
-<p class="small" id="sisa-hari-detail">Sisa hari ini: Rp250.000</p>
+<div class="value">Rp120.000<span style="font-size:15px;color:var(--muted)"> / hari</span></div>
+<p class="small">Jatah mingguan <b>Rp840.000</b>. Di dalam jatah itu, porsi lain-lain maksimal Rp500.000/minggu.</p>
+<p class="small" id="sisa-hari-detail">Sisa hari ini: Rp120.000</p>
 </section>
 <section class="card warn">
 <p class="label">Kartu kredit &amp; cicilan baru</p>
@@ -182,8 +196,10 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <section class="card">
 <h2>5 · Tabungan — BSI Tabungan</h2>
 <div class="row"><span>Modal Bakso Bengawan — terkunci</span><b>Rp6.700.000</b></div>
-<div class="row"><span>Tabungan</span><b>dipindah duluan</b></div>
-<p class="small">Setiap gajian: gaji masuk BNI, isi Jenius, pindah tabungan ke BSI Tabungan saja, sisa BNI untuk harian + AI/admin, baru belanja. BSI tidak untuk belanja harian dan modal usaha jangan dipakai.</p>
+<div class="row"><span>Tabungan BSI per gaji normal</span><b>Rp1.500.000</b></div>
+<div class="row"><span>Tabungan HP S25 per gaji — Jenius m-Card</span><b>Rp1.500.000</b></div>
+<div class="row"><span>Target HP Galaxy S25 12/256 GB</span><b>Rp11.999.000</b></div>
+<p class="small">Setiap gajian normal: gaji masuk BNI, kirim istri + tagihan, pindah tabungan BSI Rp1.500.000, pindah tabungan HP ke Jenius m-Card Rp1.500.000, sisa BNI untuk harian + AI/admin + buffer, baru belanja. BSI tidak untuk belanja harian dan modal usaha jangan dipakai.</p>
 </section>
 
 <div class="grid">
@@ -200,14 +216,14 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 </div>
 
 <section class="card">
-<h2>Simulasi 30 hari</h2>
-<div class="row"><span>BNI sesudah pemisahan uang</span><b>Rp8.338.960</b></div>
-<div class="row"><span>Hidup Rp250.000 × 30 hari</span><b>−Rp7.500.000</b></div>
-<div class="row"><span>Asumsi admin 3 bank</span><b>−Rp60.000</b></div>
-<div class="row"><span>Pos AI usulan genap</span><b>−Rp750.000</b></div>
-<div class="row"><span><b>Buffer sesudah semua pos BNI</b></span><b>Rp28.960</b></div>
-<div class="row"><span>Tabungan yang sudah terkunci di BSI</span><b>Rp3.600.000</b></div>
-<p class="small">Ini simulasi 30 hari, bukan janji cukup untuk setiap bulan. Bulan 31 hari perlu tambahan Rp250.000 sehingga buffer Rp28.960 tidak cukup; kekurangan diambil dari gaji berikutnya atau target tabungan diturunkan, jangan dari Jenius/modal. Biaya admin mengurangi sisa tabungan, jatah harian tetap Rp250.000. Pos AI memakai usulan genap Rp750.000/bulan, belum final.</p>
+<h2>Cek alokasi gaji normal</h2>
+<div class="row"><span>Gaji normal</span><b>Rp17.500.000</b></div>
+<div class="row"><span>Istri + tagihan</span><b>−Rp8.500.000</b></div>
+<div class="row"><span>AI + admin</span><b>−±Rp810.000</b></div>
+<div class="row"><span>Hidup Rp120.000 × 30 hari</span><b>−Rp3.600.000</b></div>
+<div class="row"><span>Tabungan BSI + tabungan HP</span><b>−Rp3.000.000</b></div>
+<div class="row"><span><b>Buffer tersisa</b></span><b>±Rp1.590.000</b></div>
+<p class="small">Disetujui Rendy 24 Des 2026. Porsi lain-lain maksimal Rp500.000/minggu di dalam jatah harian Rp840.000/minggu, bukan tambahan di luar jatah. Bulan 31 hari memakai Rp120.000 dari buffer. Jangan ambil Jenius e-Card pelunasan, BSI terkunci, atau modal bakso untuk menutup kekurangan.</p>
 </section>
 
 <section class="card">
@@ -242,19 +258,19 @@ footer{font-size:13px;color:var(--muted);margin-top:18px}
 <li>Transfer genap <b>Rp22.350.000</b> ke Jenius sudah berhasil, biaya Rp6.500.</li>
 <li>Pembayaran otomatis AI tetap di Jenius. Setiap auto-debit AI langsung diganti dari BNI hari yang sama sebesar nominal persis agar pos pelunasan utuh.</li>
 <li>Transfer <b>Rp609.118</b> dari BNI ke BSI sudah berhasil, biaya Rp2.500. BSI Tabungan menjadi Rp10.300.000 yang bisa dipakai: tabungan Rp3.600.000 + modal bakso Rp6.700.000 terkunci.</li>
-<li>Sisa BNI untuk harian <b>Rp250.000/hari</b> atau Rp1.750.000/minggu + AI/admin.</li>
+<li>Sisa BNI untuk harian <b>Rp120.000/hari</b> atau Rp840.000/minggu + AI/admin.</li>
 <li>BSI tidak untuk belanja harian.</li>
 </ul>
 </details>
 
 </div>
-<footer>Data utama 23 Des 2026 sesudah pemisahan uang. Jenius pelunasan, BSI tabungan saja, BNI harian.</footer>
+<footer>Saldo terpisah 23 Des 2026. Alokasi gaji normal disetujui Rendy 24 Des 2026. Jenius e-Card pelunasan, Jenius m-Card tabungan HP, BSI tabungan saja, BNI harian.</footer>
 </main>
 <script>
 (function(){
 'use strict';
 var KEY='anggaran-konsep-jenis-bsi-v1';
-var BATAS=250000;
+var BATAS=120000;
 var nf=new Intl.NumberFormat('id-ID');
 function rp(n){return (n<0?'−Rp':'Rp')+nf.format(Math.abs(Math.round(n)))}
 function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
@@ -274,7 +290,7 @@ function render(){
   if(x.tgl.slice(0,7)===awalBulan&&x.pos==='ai')ai+=x.jml;
   if(x.tgl===hari&&x.pos==='ai')aiHari+=x.jml;
  });
- var sisaHari=BATAS-keluar,sisaMinggu=1750000-keluarMinggu,boleh=Math.min(sisaHari,sisaMinggu);
+ var sisaHari=BATAS-keluar,sisaMinggu=840000-keluarMinggu,boleh=Math.min(sisaHari,sisaMinggu);
  document.getElementById('boleh-hari').textContent=boleh<0?'Lebih '+rp(-boleh):rp(boleh);
  document.getElementById('boleh-catatan').textContent=boleh<0?'Sudah lewat batas. Besok kurangi jatah, jangan ambil tabungan/Jenius.':'Dari BNI Harian saja.';
  document.getElementById('sisa-minggu').textContent=sisaMinggu<0?'Lebih '+rp(-sisaMinggu):rp(sisaMinggu);
