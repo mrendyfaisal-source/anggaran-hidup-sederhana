@@ -1,12 +1,12 @@
 {
-  "catatan": "BA MAP siang 24 Des update 11.50 masuk Drive tepat 1. Intan Daya 17 B1 RAWAN BSH 16,82 target 25; Nehemia selesai sisa 0/0 ETD 16.55; berikutnya Eden Mas 13.00, Intan Daya 3 20.00, Derya Mas 25/07.00. BOR 24/12 85%. Asisten-G Gemini 4 Helium gagal HTTP 402 kredit habis ±11.59 WITA saat cek BA MAP; C/O lengkap.",
+  "catatan": "Run TOS 13.14: tidak ada departed baru, rekap tetap 68 kapal. KOREKSI ATD LUMOSO BAHAGIA 541 08.45->12.42 (GBP 24,686), .xlsm/rekap/Drive/SharePoint/Daftar dikoreksi. Working 13.20: Nehemia sisa 0/0 BSH 22,753 ETD 17.00; Intan Daya 17 DS sisa 239 BSH 10,122 ETD 25/09.26. YOR 51,85% 13.21, dwelling 3,48. Website live organisasi terverifikasi 14.06; salinan data live, panel cache. RBM 60/68 LOLOS. C/G/O harian lengkap.",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "68 kapal • 35.464 box\n42.163 TEU\nYOR 51,34%\ndwelling 3,47 hari",
+      "isi": "68 kapal • 35.464 box\n42.163 TEU\nYOR 51,85%\ndwelling 3,48 hari",
       "nama": "TOS",
       "status": "kuning",
-      "sumber": "Sumber: TOS run 09.14 WITA\nWorking 1 kapal snapshot 09.20\nNehemia DS/LD sisa 0 BSH 28,780\nIntan Daya 17 B1 Ready"
+      "sumber": "Sumber: TOS run 13.14 WITA\nWorking 2 kapal snapshot 13.20\nNehemia sisa 0/0 BSH 22,753\nIntan Daya 17 DS sisa 239 BSH 10,122"
     },
     {
       "isi": "Group B Shift 1 Kedua\n24 Des 08.00–16.00\n83 personel • bantuan 2\nDrive tepat 1 • HT 27 penugasan, 4 dobel",
@@ -30,19 +30,19 @@
       "isi": "60/68 CONFIRMED\n1 FINALIZED • 2 DRAFT\n5 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "RBM+Monitoring 23 Des 18.44/18.46\nLumoso 541 kosong menunggu billing\nCek otomatis 13.17 LOLOS SEMUA"
+      "sumber": "RBM+Monitoring 23 Des 18.44/18.46\nLumoso 541 kosong menunggu billing\nCek otomatis 13.38 LOLOS SEMUA"
     },
     {
-      "isi": "68 kapal terpublish\n1 Working snapshot 09.20\nRepo organisasi live terverifikasi",
+      "isi": "68 kapal terpublish\n2 Working snapshot 13.20\nRepo organisasi live terverifikasi",
       "nama": "Website",
       "status": "kuning",
-      "sumber": "Publish run TOS 09.14 WITA\nYOR 51,34% • dwelling 3,47\nSalinan mrendy propagasi"
+      "sumber": "Publish run TOS 13.14 WITA\nYOR 51,85% • dwelling 3,48\nSalinan data live, panel cache"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
       "nama": "Asisten",
-      "status": "kuning",
-      "sumber": "C/O lengkap cek BA MAP\nG Gemini 4 Helium gagal\nHTTP 402 kredit habis ±11.59"
+      "status": "hijau",
+      "sumber": "C/G/O harian lengkap\ncek run TOS 13.14 WITA\npercobaan pertama"
     },
     {
       "isi": "Hanya perubahan material\ndikabari segera",
@@ -52,20 +52,20 @@
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
-  "ringkasan": "TOS 09.20 • 1 Working • YOR 51,34%",
+  "ringkasan": "TOS 13.20 • 2 Working • YOR 51,85%",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 24 Desember 2026 • 13.17 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-24T13:17:00+08:00",
+  "subjudul": "Kamis, 24 Desember 2026 • 14.11 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-24T14:11:00+08:00",
   "sumber_data": {
-    "tos_snapshot": "2026-12-24T09:20:00+08:00",
+    "tos_snapshot": "2026-12-24T13:20:00+08:00",
     "manning_masuk": "2026-12-24T06:14:26+08:00",
     "ba_map_update": "2026-12-24T11:50:00+08:00",
-    "website_live": "2026-12-24T09:48:00+08:00",
+    "website_live": "2026-12-24T14:06:00+08:00",
     "rbm_monitoring": "2026-12-23T18:46:00+08:00",
-    "asisten_cek": "2026-12-24T11:59:00+08:00",
+    "asisten_cek": "2026-12-24T13:40:00+08:00",
     "ba_map_cek": "2026-12-24T11:58:00+08:00",
     "daily_meeting_cek": "2026-12-24T09:05:00+08:00",
-    "rbm_cek": "2026-12-24T13:17:00+08:00",
+    "rbm_cek": "2026-12-24T13:38:00+08:00",
     "manning_cek": "2026-12-24T07:05:00+08:00",
     "alat_cek": "2026-12-23T16:15:00+08:00"
   },
