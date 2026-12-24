@@ -225,6 +225,39 @@
         ]
       },
       "nomor": 7
+    },
+    {
+      "berkasData": "data/hadits-8.js",
+      "halaman": 12,
+      "id": "hadits-8",
+      "intisari": {
+        "amal": [
+          "Jaga syahadat, dirikan shalat, dan tunaikan zakat agar kehormatan diri dan harta terjaga.",
+          "Jangan ganggu nyawa dan harta muslim; hormati hak sesama muslim.",
+          "Tunaikan kewajiban Islam, termasuk mengganti harta orang lain yang dirusak atau dihilangkan.",
+          "Nilai manusia dari yang tampak; urusan batin serahkan kepada Allah."
+        ],
+        "judul": "Intisari Ringkas",
+        "pembuka": "Siapa bersyahadat, mendirikan shalat, dan menunaikan zakat, darah dan hartanya terjaga kecuali dengan hak Islam, dan perhitungannya ada pada Allah. Kehormatan seorang muslim wajib dijaga.",
+        "poin": [
+          "Hadits ini tidak dipahami dalam bentuk umumnya, tetapi dikhususkan pada selain Ahli Kitab. Ahli Kitab (Yahudi dan Nasrani) diperangi hingga masuk Islam atau membayar jizyah (QS. At-Taubah: 29). Ini termasuk bab takhshish as-Sunnah dengan al-Qur'an.",
+          "Ulama berbeda pendapat siapa yang diambil jizyahnya: asy-Syafi'i hanya dari Ahlul Kitab; Ahmad, Abu Tsaur, ats-Tsauri, Abu Hanifah dan pengikutnya juga dari Majusi; al-Auza'i dan Malik dari semua orang kafir kecuali orang murtad.",
+          "Dengan sekadar mengucapkan dua kalimat syahadat, seseorang terjaga nyawa dan hartanya dan diterima keislamannya. Jika sesudah itu ia mendirikan shalat dan menunaikan zakat, hak dan kewajibannya sama dengan muslim lainnya; jika menolak salah satu rukun Islam, mereka diperangi.",
+          "Jamaah yang menolak atau meninggalkan salah satu rukun Islam dan punya kekuatan diperangi oleh pemimpin kaum muslimin, sebagaimana penolak shalat dan zakat diperangi pada masa Abu Bakr ash-Shiddiq.",
+          "Malik dan asy-Syafi'i: orang yang enggan shalat dihukum bunuh sebagai had; Ahmad, Ishaq, dan Ibn al-Mubarak: dihukum bunuh karena kafir. Meninggalkan zakat, puasa, atau haji menurut asy-Syafi'i tidak dihukum bunuh; pendapat masyhur dari Ahmad, peninggal zakat juga dihukum bunuh.",
+          "“Kecuali dengan hak Islam” maksudnya hukum qishash bagi pembunuh, rajam bagi pezina, potong tangan bagi pencuri, ganti rugi harta yang dirusak atau dihilangkan, dan kewajiban Islam lainnya yang mengikat setiap muslim.",
+          "“Perhitungan mereka ada pada Allah” maksudnya Nabi menerapkan hukum sesuai yang tampak (zhahir), sedangkan batin diserahkan kepada Allah. Ini dalil jumhur ulama bahwa keislaman orang yang menampakkan Islam dan menyembunyikan kekufuran diterima secara zhahir."
+        ]
+      },
+      "judul": "Fawaid Hadits 8 (Kehormatan Seorang Muslim)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Dari Ibnu Umar radhiyallahu 'anhuma. Diriwayatkan oleh al-Bukhari dan Muslim.",
+        "teks": [
+          "'An Ibni 'Umar radhiyallahu 'anhuma: Anna Rasulallahi shallallahu 'alaihi wasallam qala: “Umirtu an uqatilannasa hatta yasyhadu an la ilaha illallah, wa anna Muhammadan Rasulullah, wa yuqimush-shalah, wa yu'tuz-zakah. Fa-idza fa'alu dzalik, 'ashamu minni dima'ahum wa amwalahum illa bihaqqil Islam, wa hisabuhum 'alallahi ta'ala.” Rawahul Bukhari wa Muslim."
+        ]
+      },
+      "nomor": 8
     }
   ],
   "kitab": "Daurah Kitab al-Arba’in an-Nawawiyyah",
