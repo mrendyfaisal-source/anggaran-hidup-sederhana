@@ -54,8 +54,8 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "TOS 05.50 • 2 Working • YOR 52,99%",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 24 Desember 2026 • 09.05 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-24T09:05:00+08:00",
+  "subjudul": "Kamis, 24 Desember 2026 • 09.17 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-24T09:17:00+08:00",
   "sumber_data": {
     "tos_snapshot": "2026-12-24T05:50:00+08:00",
     "manning_masuk": "2026-12-24T06:14:26+08:00",
@@ -65,7 +65,7 @@
     "asisten_cek": "2026-12-24T09:02:00+08:00",
     "ba_map_cek": "2026-12-24T08:05:00+08:00",
     "daily_meeting_cek": "2026-12-24T09:05:00+08:00",
-    "rbm_cek": "2026-12-24T05:55:08+08:00",
+    "rbm_cek": "2026-12-24T09:17:00+08:00",
     "manning_cek": "2026-12-24T07:05:00+08:00",
     "alat_cek": "2026-12-23T16:15:00+08:00"
   },
