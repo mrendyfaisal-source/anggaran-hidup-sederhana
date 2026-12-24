@@ -419,6 +419,39 @@
         ]
       },
       "nomor": 13
+    },
+    {
+      "berkasData": "data/hadits-14.js",
+      "halaman": 9,
+      "id": "hadits-14",
+      "intisari": {
+        "amal": [
+          "Jaga kehormatan darah dan nyawa sesama muslim; jangan menumpahkannya tanpa hak.",
+          "Jauhi zina dan jaga kehormatan diri serta keluarga.",
+          "Jangan membunuh; selesaikan perselisihan tanpa kekerasan dan utamakan pemaafan.",
+          "Jaga agama dan shalat, serta tetap bersama jamaah kaum muslimin.",
+          "Serahkan penegakan hukuman kepada penguasa/imam, bukan main hakim sendiri."
+        ],
+        "judul": "Intisari Ringkas",
+        "pembuka": "Darah seorang muslim yang bersaksi tiada ilah selain Allah dan Muhammad adalah utusan Allah itu terjaga dan tidak halal ditumpahkan, kecuali karena tiga perkara: pezina muhshan, qishash pembunuhan sengaja, dan orang yang meninggalkan agamanya serta memisahkan diri dari jamaah.",
+        "poin": [
+          "Orang yang bersyahadat, membenarkan wujud dan keesaan Allah serta kenabian dan kerasulan Muhammad shallallahu 'alaihi wasallam, darahnya terjaga dan nyawanya terpelihara; tidak boleh dibunuh kecuali karena tiga kejahatan dalam hadits ini. Imam wajib menghukum bunuh tiga pelaku ini demi kemaslahatan umum: menjaga jiwa, nasab, dan agama.",
+          "Pezina muhshan — orang merdeka, baligh, berakal, yang pernah berhubungan badan dalam pernikahan shahih — dihukum rajam hingga mati berdasarkan kesepakatan ulama, sebagaimana pernah dilakukan di masa Nabi kepada Ma'iz bin Malik dan al-Ghamidiyyah. Hikmahnya: ia mengganti nikmat halal dari Allah dengan zina yang haram.",
+          "An-nafsu bin-nafs adalah qishash pembunuhan sengaja: pembunuh muslim secara sengaja dihukum bunuh juga, kecuali wali terbunuh memaafkan. Pengikut Abu Hanifah berdalil hadits ini untuk qishash muslim yang membunuh kafir dzimmi atau orang merdeka yang membunuh budak; mayoritas ulama — Malik, asy-Syafi'i, al-Laits, dan Ahmad — berpendapat sebaliknya.",
+          "At-tarik lidinihi al-mufariq lil-jama'ah adalah orang murtad dari Islam, dengan keyakinan, perkataan, maupun perbuatan; ia dihukum mati setelah diminta bertaubat dan tidak mau bertaubat. Termasuk di sini kelompok pemberontak yang meninggalkan syiar agama dan menyebarkan bid'ah seperti khawarij, serta orang yang meninggalkan shalat.",
+          "Menurut Ibnu Hajar al-Haitami, batasan tiga perkara dalam hadits ini hakiki: orang yang telah masuk Islam terpelihara darah dan nyawanya kecuali pada tiga perkara ini saja, dan ketiganya mencakup semua perkara yang membolehkan hukuman mati dalam Islam."
+        ]
+      },
+      "judul": "Fawaid Hadits 14 (Kehormatan Darah Muslim)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Dari Ibnu Mas'ud radhiyallahu 'anhu. Diriwayatkan oleh al-Bukhari dan Muslim.",
+        "teks": [
+          "'An Ibni Mas'ud radhiyallahu 'anhu qala: Qala Rasulullahi shallallahu 'alaihi wasallam: “La yahillu damumri'in muslim, yasyhadu an la ilaha illallah, wa anni Rasulullah, illa bi-ihda tsalats: ats-tsayyibuz-zani, wan-nafsu bin-nafs, wat-tariku lidinihil-mufariqu lil-jama'ah.”",
+          "Rawahul Bukhari wa Muslim."
+        ]
+      },
+      "nomor": 14
     }
   ],
   "kitab": "Daurah Kitab al-Arba’in an-Nawawiyyah",
