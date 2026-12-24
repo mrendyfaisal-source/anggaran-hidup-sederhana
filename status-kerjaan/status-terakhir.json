@@ -1,12 +1,13 @@
 {
-  "catatan": "Run TOS 05.14: tidak ada departed baru, rekap tetap 70 kapal/36.260 box/43.246 TEU. Working 05.17 INTAN DAYA 17 LD sisa 128 BSH GBP TOS 22,989 ETD 09.26; INTAN DAYA 3 sisa DS 23/LD 23 BSH 20,111 lewat ETD 05.00 masih Working 05.24. YOR 59,27% 05.20, dwelling 3,49, gate tampil 22,03 mnt. EDEN MAS ATD TOS 02.31 vs rekap 02.11 menunggu verifikasi Operation Report run berikutnya. Website org live terverifikasi 05.17; salinan commit masuk, live masih propagasi (69 kapal) saat cek. C/G/O harian lengkap.",
+  "catatan": "Run TOS 01.14: ICON NEHEMIA kapal 69 dan EDEN MAS kapal 70, rekap 70 kapal/36.260 box/43.246 TEU, Drive/SharePoint/Produksi/Daftar terverifikasi. Working 01.17 INTAN DAYA 17+INTAN DAYA 3, YOR 59,70%, dwelling 3,49, RBM 61/70. Website org+mrendy live; snapshot terbaru 05.17 YOR 59,27% dwelling 3,49.",
+  "diperbarui_pada": "2026-12-25T05:47:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
       "isi": "70 kapal • 36.260 box\n43.246 TEU\nYOR 59,27%\ndwelling 3,49 hari",
       "nama": "TOS",
       "status": "kuning",
-      "sumber": "Sumber: TOS run 05.14 WITA\nWorking 2 kapal snapshot 05.17\nATD Eden 02.31 vs rekap 02.11"
+      "sumber": "Sumber: TOS run 01.14 WITA\nWorking 01.17 Intan Daya 17+3\nSnapshot terbaru 05.17"
     },
     {
       "isi": "Group A Shift 1 Pertama\n25 Des 08.00–16.00\n83 personel • deploy kosong\nDrive tepat 1 • HT 23 tidak dobel",
@@ -30,13 +31,13 @@
       "isi": "61/70 CONFIRMED\n0 FINALIZED • 2 DRAFT\n7 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA praya2 24 Des\nTotal mengikuti rekap 70\nBelum CONFIRMED 9"
+      "sumber": "Ekspor PRAYA praya2 24 Des\nKapal 69-70 belum CONFIRMED\nCek otomatis LOLOS"
     },
     {
-      "isi": "70 kapal terpublish\n2 Working snapshot 05.17\nOrg live terverifikasi\nSalinan propagasi",
+      "isi": "70 kapal terpublish\n2 Working snapshot 05.17\nOrg + salinan live terverifikasi",
       "nama": "Website",
       "status": "kuning",
-      "sumber": "Publish run TOS 05.14 WITA\nYOR 59,27% • dwelling 3,49\nSalinan live masih 69 kapal"
+      "sumber": "Publish TOS 01.17 lalu 05.17\nYOR 59,27% • dwelling 3,49\nIntan Daya 17 + Intan Daya 3"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
@@ -52,28 +53,27 @@
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
+  "rbm": {
+    "confirmed": 61,
+    "draft": 2,
+    "finalized": 0,
+    "kosong": 7,
+    "total": 70
+  },
   "ringkasan": "TOS 05.17 • 2 Working • YOR 59,27%",
   "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 25 Desember 2026 • 05.50 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-25T05:50:00+08:00",
+  "subjudul": "Jumat, 25 Desember 2026 • 05.47 WITA • TPK Banjarmasin",
   "sumber_data": {
-    "tos_snapshot": "2026-12-25T05:17:00+08:00",
-    "manning_masuk": "2026-12-25T05:45:00+08:00",
-    "ba_map_update": "2026-12-24T11:50:00+08:00",
-    "website_live": "2026-12-25T05:47:00+08:00",
-    "rbm_monitoring": "2026-12-24T16:59:00+08:00",
+    "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-25T05:35:00+08:00",
     "ba_map_cek": "2026-12-24T11:58:00+08:00",
+    "ba_map_update": "2026-12-24T11:50:00+08:00",
     "daily_meeting_cek": "2026-12-24T09:05:00+08:00",
-    "rbm_cek": "2026-12-24T21:17:00+08:00",
     "manning_cek": "2026-12-25T05:48:00+08:00",
-    "alat_cek": "2026-12-23T16:15:00+08:00"
-  },
-  "rbm": {
-    "total": 70,
-    "confirmed": 61,
-    "finalized": 0,
-    "draft": 2,
-    "kosong": 7
+    "manning_masuk": "2026-12-25T05:45:00+08:00",
+    "rbm_cek": "2026-12-25T01:27:00+08:00",
+    "rbm_monitoring": "2026-12-24T16:59:00+08:00",
+    "tos_snapshot": "2026-12-25T05:17:00+08:00",
+    "website_live": "2026-12-25T05:47:00+08:00"
   }
 }
