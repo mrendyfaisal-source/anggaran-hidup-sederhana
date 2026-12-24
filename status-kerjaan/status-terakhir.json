@@ -1,5 +1,5 @@
 {
-  "catatan": "Run TOS 13.14: tidak ada departed baru, rekap tetap 68 kapal. KOREKSI ATD LUMOSO BAHAGIA 541 08.45->12.42 (GBP 24,686), .xlsm/rekap/Drive/SharePoint/Daftar dikoreksi. Working 13.20: Nehemia sisa 0/0 BSH 22,753 ETD 17.00; Intan Daya 17 DS sisa 239 BSH 10,122 ETD 25/09.26. YOR 51,85% 13.21, dwelling 3,48. Website live organisasi terverifikasi 14.06; salinan data live, panel cache. RBM 60/68 LOLOS. C/G/O harian lengkap.",
+  "catatan": "Run TOS 13.14: tidak ada departed baru, rekap tetap 68 kapal. KOREKSI ATD LUMOSO BAHAGIA 541 08.45->12.42 (GBP 24,686), .xlsm/rekap/Drive/SharePoint/Daftar dikoreksi. Working 13.20: Nehemia sisa 0/0 BSH 22,753 ETD 17.00; Intan Daya 17 DS sisa 239 BSH 10,122 ETD 25/09.26. YOR 51,85% 13.21, dwelling 3,48. Website live organisasi terverifikasi 14.06; salinan data live, panel cache. RBM 61/68 CONFIRMED (Galatia V baru) LOLOS. C/G/O harian lengkap.",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -27,10 +27,10 @@
       "sumber": "Dibuat 09.05 WITA\nTOS 05.50 • BA sore revisi 23\nManning Group B Shift 1 Kedua"
     },
     {
-      "isi": "60/68 CONFIRMED\n1 FINALIZED • 2 DRAFT\n5 kosong menunggu billing",
+      "isi": "61/68 CONFIRMED\n0 FINALIZED • 2 DRAFT\n5 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "RBM+Monitoring 23 Des 18.44/18.46\nLumoso 541 kosong menunggu billing\nCek otomatis 15.18 LOLOS SEMUA"
+      "sumber": "Ekspor PRAYA praya2 24 Des 16.57/16.59\nGalatia V CONFIRMED baru\nCek otomatis LOLOS SEMUA"
     },
     {
       "isi": "68 kapal terpublish\n2 Working snapshot 13.20\nRepo organisasi live terverifikasi",
@@ -54,25 +54,25 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "TOS 13.20 • 2 Working • YOR 51,85%",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 24 Desember 2026 • 15.18 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-24T15:18:00+08:00",
+  "subjudul": "Kamis, 24 Desember 2026 • 17.02 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-24T17:02:00+08:00",
   "sumber_data": {
     "tos_snapshot": "2026-12-24T13:20:00+08:00",
     "manning_masuk": "2026-12-24T06:14:26+08:00",
     "ba_map_update": "2026-12-24T11:50:00+08:00",
     "website_live": "2026-12-24T14:06:00+08:00",
-    "rbm_monitoring": "2026-12-23T18:46:00+08:00",
+    "rbm_monitoring": "2026-12-24T16:59:00+08:00",
     "asisten_cek": "2026-12-24T13:40:00+08:00",
     "ba_map_cek": "2026-12-24T11:58:00+08:00",
     "daily_meeting_cek": "2026-12-24T09:05:00+08:00",
-    "rbm_cek": "2026-12-24T15:18:00+08:00",
+    "rbm_cek": "2026-12-24T17:02:00+08:00",
     "manning_cek": "2026-12-24T07:05:00+08:00",
     "alat_cek": "2026-12-23T16:15:00+08:00"
   },
   "rbm": {
     "total": 68,
-    "confirmed": 60,
-    "finalized": 1,
+    "confirmed": 61,
+    "finalized": 0,
     "draft": 2,
     "kosong": 5
   }
