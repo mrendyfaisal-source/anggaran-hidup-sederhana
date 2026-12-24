@@ -1,12 +1,12 @@
 {
-  "catatan": "Manning Group A Shift 1 Pertama 25 Des 08.00-16.00 masuk 05.45, Drive tepat 1, 83 personel, HT 23 tidak dobel; konfirmasi planner QCC02/QCC04 dobel, Intan Daya 3 ETC 07.18 sisa 0/89, RTG10. TOS snapshot 17.18 24 Des, RBM 61/68. C/G/O harian lengkap.",
+  "catatan": "Run TOS 05.14: tidak ada departed baru, rekap tetap 70 kapal/36.260 box/43.246 TEU. Working 05.17 INTAN DAYA 17 LD sisa 128 BSH GBP TOS 22,989 ETD 09.26; INTAN DAYA 3 sisa DS 23/LD 23 BSH 20,111 lewat ETD 05.00 masih Working 05.24. YOR 59,27% 05.20, dwelling 3,49, gate tampil 22,03 mnt. EDEN MAS ATD TOS 02.31 vs rekap 02.11 menunggu verifikasi Operation Report run berikutnya. Website org live terverifikasi 05.17; salinan commit masuk, live masih propagasi (69 kapal) saat cek. C/G/O harian lengkap.",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "68 kapal • 35.464 box\n42.163 TEU\nYOR 53,94%\ndwelling 3,48 hari",
+      "isi": "70 kapal • 36.260 box\n43.246 TEU\nYOR 59,27%\ndwelling 3,49 hari",
       "nama": "TOS",
       "status": "kuning",
-      "sumber": "Sumber: TOS run 17.14 WITA\nWorking 3 kapal snapshot 17.18\nAlarm 21.17 hijau umur 4,0 jam"
+      "sumber": "Sumber: TOS run 05.14 WITA\nWorking 2 kapal snapshot 05.17\nATD Eden 02.31 vs rekap 02.11"
     },
     {
       "isi": "Group A Shift 1 Pertama\n25 Des 08.00–16.00\n83 personel • deploy kosong\nDrive tepat 1 • HT 23 tidak dobel",
@@ -27,22 +27,22 @@
       "sumber": "Dibuat 09.05 WITA\nTOS 05.50 • BA sore revisi 23\nManning Group B Shift 1 Kedua"
     },
     {
-      "isi": "61/68 CONFIRMED\n0 FINALIZED • 2 DRAFT\n5 kosong menunggu billing",
+      "isi": "61/70 CONFIRMED\n0 FINALIZED • 2 DRAFT\n7 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA praya2 24 Des 16.57/16.59\nGalatia V CONFIRMED baru\nCek otomatis 21.17 LOLOS SEMUA"
+      "sumber": "Ekspor PRAYA praya2 24 Des\nTotal mengikuti rekap 70\nBelum CONFIRMED 9"
     },
     {
-      "isi": "68 kapal terpublish\n3 Working snapshot 17.18\nOrg + salinan live terverifikasi",
+      "isi": "70 kapal terpublish\n2 Working snapshot 05.17\nOrg live terverifikasi\nSalinan propagasi",
       "nama": "Website",
-      "status": "hijau",
-      "sumber": "Publish run TOS 17.14 WITA\nYOR 53,94% • dwelling 3,48\nAlarm 21.17 hijau umur 4,1 jam"
+      "status": "kuning",
+      "sumber": "Publish run TOS 05.14 WITA\nYOR 59,27% • dwelling 3,49\nSalinan live masih 69 kapal"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C/G/O harian lengkap\ncek Manning 25 Des 05.48 WITA\npercobaan pertama"
+      "sumber": "C/G/O harian lengkap\nrun TOS 25 Des 05.14 WITA\npercobaan pertama"
     },
     {
       "isi": "Hanya perubahan material\ndikabari segera",
@@ -52,17 +52,17 @@
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
-  "ringkasan": "TOS 17.18 • 3 Working • YOR 53,94%",
+  "ringkasan": "TOS 05.17 • 2 Working • YOR 59,27%",
   "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 25 Desember 2026 • 05.48 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-25T05:48:00+08:00",
+  "subjudul": "Jumat, 25 Desember 2026 • 05.50 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-25T05:50:00+08:00",
   "sumber_data": {
-    "tos_snapshot": "2026-12-24T17:18:00+08:00",
+    "tos_snapshot": "2026-12-25T05:17:00+08:00",
     "manning_masuk": "2026-12-25T05:45:00+08:00",
     "ba_map_update": "2026-12-24T11:50:00+08:00",
-    "website_live": "2026-12-24T17:14:00+08:00",
+    "website_live": "2026-12-25T05:47:00+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
-    "asisten_cek": "2026-12-25T05:48:00+08:00",
+    "asisten_cek": "2026-12-25T05:35:00+08:00",
     "ba_map_cek": "2026-12-24T11:58:00+08:00",
     "daily_meeting_cek": "2026-12-24T09:05:00+08:00",
     "rbm_cek": "2026-12-24T21:17:00+08:00",
@@ -70,10 +70,10 @@
     "alat_cek": "2026-12-23T16:15:00+08:00"
   },
   "rbm": {
-    "total": 68,
+    "total": 70,
     "confirmed": 61,
     "finalized": 0,
     "draft": 2,
-    "kosong": 5
+    "kosong": 7
   }
 }
