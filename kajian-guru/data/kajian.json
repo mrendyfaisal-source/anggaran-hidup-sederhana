@@ -325,6 +325,68 @@
         ]
       },
       "nomor": 10
+    },
+    {
+      "berkasData": "data/hadits-11.js",
+      "halaman": 11,
+      "id": "hadits-11",
+      "intisari": {
+        "amal": [
+          "Tinggalkan perkara yang meragukan halal-haramnya, ambil yang yakin halal.",
+          "Utamakan menghindari yang jelas haram sebelum berhati-hati berlebihan pada syubhat.",
+          "Keluar dari perbedaan pendapat ulama bila lebih aman dari syubhat.",
+          "Jaga harta dan nafkah dari sumber yang meragukan."
+        ],
+        "judul": "Intisari Ringkas",
+        "pembuka": "Ambil perkara yang yakin kebaikan dan kehalalannya, tinggalkan yang meragukan apakah baik atau buruk, halal atau haram. Itulah sikap wara' yang menjaga agama.",
+        "poin": [
+          "Makna hadits: ambillah perkara yang yakin akan kebaikan dan kehalalannya, tinggalkan yang meragukan. Abu Dzar berkata sempurnanya ketakwaan adalah meninggalkan sebagian hal yang halal karena takut jatuh pada yang haram. Perintah ini hukumnya mandub (anjuran); Umar berkata pekerjaan yang di dalamnya ada sebagian hal yang meragukan kehalalannya lebih baik daripada meminta-minta kepada manusia.",
+          "Jika ragu halal atau haram, tinggalkan saja. Aisyah ditanya hukum makan hewan buruan bagi orang ihram yang bukan buruannya sendiri, beliau berkata hal yang meragukanmu tinggalkan saja. Keluar dari khilaf ulama lebih utama karena lebih aman dari syubhat.",
+          "Al-Hafizh Yazid bin Zurai' tidak mau mengambil warisan ayahnya 500 ribu dinar karena ayahnya bekerja untuk para sultan; beliau mencari nafkah membuat keranjang daun kurma hingga akhir hayat.",
+          "Kehati-hatian sangat kuat dalam syubhat hanya layak untuk orang yang istiqamah dalam ketaatan dan kukuh ketakwaannya. Yang belum mampu menghindari yang jelas haram belum layak tingkatan ini. Ibnu Umar menegur penanya darah nyamuk padahal mereka membunuh al-Husain; Imam Ahmad menyebut minta izin menulis dengan wadah tintanya sebagai wara' yang tidak tepat.",
+          "Wara' di zaman sekarang: di zaman syubhat begitu banyak dan yang jelas halal sedikit, wara' yang benar adalah meninggalkan perkara yang jelas keharamannya."
+        ]
+      },
+      "judul": "Fawaid Hadits 11 (Tinggalkan Hal yang Meragukanmu)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Dari Abu Muhammad al-Hasan bin Ali bin Abi Thalib, cucu Rasulullah shallallahu 'alaihi wasallam dan kesayangannya, radhiyallahu 'anhuma. Diriwayatkan oleh at-Tirmidzi dan an-Nasa'i; at-Tirmidzi berkata haditsnya hasan shahih.",
+        "teks": [
+          "'An Abi Muhammad al-Hasan ibn 'Ali ibn Abi Thalib, sibtir Rasulillahi shallallahu 'alaihi wasallam wa raihanatihi, radhiyallahu 'anhuma qala: Hafizhtu min Rasulillahi shallallahu 'alaihi wasallam: “Da' ma yaribuka ila ma la yaribuk.” Rawahut-Tirmidzi wan-Nasa'i, wa qalat-Tirmidzi: haditsun hasanun shahih."
+        ]
+      },
+      "nomor": 11
+    },
+    {
+      "berkasData": "data/hadits-12.js",
+      "halaman": 8,
+      "id": "hadits-12",
+      "intisari": {
+        "amal": [
+          "Tinggalkan perkataan dan perbuatan yang tidak bermanfaat dunia dan akhirat.",
+          "Jaga waktu untuk tafakkur, doa, dzikir, dan amal saleh.",
+          "Berkata benar dan tunaikan amanat.",
+          "Jangan bermewah-mewahan dan mencari popularitas melebihi kebutuhan."
+        ],
+        "judul": "Intisari Ringkas",
+        "pembuka": "Di antara tanda baiknya Islam seseorang adalah meninggalkan sesuatu yang tidak berguna baginya. Jaga waktu dan lisan dari perkara fudhul yang tidak bermanfaat dunia dan akhirat.",
+        "poin": [
+          "“Husnu islamil-mar'i” artinya sempurnanya Islam seseorang dan ketundukannya terhadap hukum-hukumnya, tanda kebenaran imannya. Al-mar'u adalah manusia, mencakup laki-laki dan perempuan.",
+          "“Ma la ya'nihi” adalah perkara tidak penting (fudhul) urusan agama maupun dunia, perbuatan maupun perkataan. Melakukannya menunjukkan buruknya keislaman karena membuang waktu berharga untuk hal tidak bermanfaat.",
+          "Perbuatan bermanfaat adalah yang mewujudkan kemaslahatan dunia yang benar-benar dibutuhkan, seperti makanan, minuman, pakaian, tempat tinggal, serta yang menyelamatkan di akhirat. Di luar itu tidak bermanfaat, contohnya bermewah-mewahan, mengumpulkan makanan sekadar kenikmatan, mencari kedudukan dan popularitas, serta bermain dan bersenda gurau yang menjatuhkan muruah.",
+          "Batas perkataan tidak bermanfaat menurut al-Ghazali: jika tidak dikatakan tidak berdosa dan tidak rugi, tetapi membuang waktu dan lisan akan diminta pertanggungjawabannya. Waktu itu lebih baik untuk tafakkur, doa, dan tasbih.",
+          "Luqman al-Hakim mencapai kedudukannya dengan perkataan benar, menunaikan amanat, dan meninggalkan hal yang tidak bermanfaat."
+        ]
+      },
+      "judul": "Fawaid Hadits 12 (Meninggalkan Hal yang Tidak Bermanfaat)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Dari Abu Hurairah radhiyallahu 'anhu. Hadits hasan, diriwayatkan oleh at-Tirmidzi dan lainnya.",
+        "teks": [
+          "'An Abi Hurairah radhiyallahu 'anhu qala: Qala Rasulullahi shallallahu 'alaihi wasallam: “Min husni islamil-mar'i tarkuhu ma la ya'nih.” Haditsun hasan, rawahut-Tirmidzi wa ghairuh."
+        ]
+      },
+      "nomor": 12
     }
   ],
   "kitab": "Daurah Kitab al-Arba’in an-Nawawiyyah",
