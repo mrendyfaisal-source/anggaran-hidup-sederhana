@@ -829,6 +829,79 @@
         ]
       },
       "nomor": 27
+    },
+    {
+      "berkasData": "data/hadits-28.js",
+      "halaman": 13,
+      "id": "hadits-28",
+      "intisari": {
+        "amal": [
+          "Bertakwa kepada Allah dalam semua perintah dan larangan.",
+          "Mendengar dan taat kepada pemimpin dalam perkara bukan maksiat.",
+          "Berpegang teguh pada sunnah Nabi dan khulafa rasyidin.",
+          "Jauhi perkara baru tanpa dalil dalam agama."
+        ],
+        "judul": "Intisari Ringkas",
+        "pembuka": "Aku wasiatkan kepada kalian takwa kepada Allah, mendengar dan taat kepada pemimpin, dan berpegang teguh pada sunnahku serta sunnah khulafa rasyidin. Jauhi perkara baru, karena setiap bid'ah adalah kesesatan.",
+        "poin": [
+          "Hadits ini berisi anjuran alim memberikan mauizhah kepada murid yang bermanfaat bagi agama dan dunia, tidak terbatas hukum dan batas syariat, juga mengingatkan akhirat, kecintaan terhadap Rabb, dan berpaling dari dunia.",
+          "Wasiat takwa adalah jawami' al-kalim: melaksanakan semua perintah dan menjauhi semua larangan, bekal akhirat yang diperintahkan kepada seluruh hamba, sebagaimana wasiat Allah kepada ahli kitab dan kepada kita agar bertakwa (QS. An-Nisa [4]: 131).",
+          "Setelah wasiat takwa, Nabi memerintahkan mendengar dan taat kepada pemimpin meski budak dari Habasyah, sebagai mubalaghah pentingnya taat agar tidak lahir fitnah dan kerusakan. Ketaatan berlaku pemimpin adil maupun zalim selama perkara mubah, karena tidak ada ketaatan kepada makhluk dalam maksiat kepada Khaliq.",
+          "Perintah mendengar dan taat berlaku pada ulil amri kaum muslimin yang memerintah dengan Kitabullah dan Sunnah Rasulillah; dalam ketaatan kepada mereka keselamatan dunia, kemaslahatan kehidupan, dan tampaknya syiar agama. Hilangnya khilafah membuat umat guncang dan tercerai-berai; khalifah yang menegakkan hukum Allah tidak boleh diberontak, harus ditaati suka maupun tidak suka.",
+          "Rasulullah memberitahukan perselisihan umat sepeninggal beliau dan banyak kemungkaran, secara garis besar maupun terperinci kepada sebagian kecil shahabat seperti Hudzaifah dan Abu Hurairah; kabar ini salah satu mukjizat beliau.",
+          "Hadits ini perintah berpegang teguh pada as-Sunnah an-Nabawiyyah dan Sunnah al-Khulafa ar-Rasyidin ketika perpecahan dan perselisihan; as-Sunnah mencakup keyakinan, amal, dan perkataan. Penyebutannya setelah perintah taat ulil amri isyarat tidak ada ketaatan ulil amri kecuali dalam ketaatan kepada Allah.",
+          "Peringatan menghindari perkara muhdats dan bid'ah, setiap bid'ah kesesatan; bid'ah di sini perkara baru dibuat-buat tanpa ashl dalil dalam syariat, adapun yang memiliki ashl bukan bid'ah secara syariat meski disebut bid'ah secara bahasa.",
+          "Bid'ah syar'i semua perkara dibuat menyelisihi perintah asy-Syari dan dalilnya khusus maupun umum, padanya berlaku setiap bid'ah kesesatan. Bid'ah bahasa perkara dibuat tanpa contoh langsung sebelumnya, konteks bid'ah dianggap baik seperti perkataan Umar tentang qiyam Ramadhan dipimpin satu imam: sebaik-baik bid'ah adalah ini."
+        ]
+      },
+      "judul": "Fawaid Hadits 28 (Berpegang Teguh pada As-Sunnah)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Dari Abu Najih al-Irbadh bin Sariyah radhiyallahu 'anhu. Diriwayatkan oleh Abu Dawud dan at-Tirmidzi, at-Tirmidzi berkata hadits hasan shahih.",
+        "teks": [
+          "'An Abi Najih al-'Irbadh ibn Sariyah radhiyallahu 'anhu qala: Wa'azhana Rasulullahi shallallahu 'alaihi wasallam mau'izhatan wajilat minha al-qulub, wa dzarafat minha al-'uyun, faqulna: Ya Rasulallah, ka'annaha mau'izhatu muwaddi'in, fa-aushina. Qala: Ushikum bitaqwallah, was-sam'i wath-tha'ah, wa in ta'ammara 'alaikum 'abdun, fa-innahu man ya'isy minkum ba'di fasayara ikhtilafan katsira, fa'alaikum bisunnati wa sunnatil-khulafa'ir-rasyidinal-mahdiyyin, 'adhdhu 'alaiha bin-nawajidz, wa iyyakum wa muhdasatil-umur, fa-inna kulla bid'atin dhalalah.",
+          "Rawahu Abu Dawud wat-Tirmidzi, wa qala: haditsun hasanun shahih."
+        ]
+      },
+      "nomor": 28
+    },
+    {
+      "berkasData": "data/hadits-29.js",
+      "halaman": 15,
+      "id": "hadits-29",
+      "intisari": {
+        "amal": [
+          "Jaga syahadat, shalat, zakat, puasa, dan haji.",
+          "Perbanyak puasa sunnah, sedekah, dan shalat malam.",
+          "Jaga lisan dari syirik, ghibah, namimah, dan ucapan tanpa ilmu.",
+          "Mohon taufiq dan petunjuk kepada Allah."
+        ],
+        "judul": "Intisari Ringkas",
+        "pembuka": "Pokok agama Islam, tiangnya shalat, puncaknya jihad. Puasa perisai, sedekah menghapus kesalahan seperti air memadamkan api, dan shalat malam menghapus kesalahan. Jaga lisanmu, karena manusia tersungkur ke neraka akibat lisan mereka.",
+        "poin": [
+          "Taufiq di Tangan Allah; siapa Allah beri kemudahan mendapat petunjuk akan mendapatkannya, siapa tidak diberi kemudahan tidak akan mendapatkannya.",
+          "Amal shalih sebab masuk surga, surga diwariskan disebabkan amal yang dikerjakan (QS. Az-Zukhruf [43]: 72); tidak ada yang masuk surga karena amalnya maksudnya amal sendiri tidak membuat layak, Allah dengan karunia dan rahmat menjadikan amal sebab masuk surga, bahkan amal itu sendiri karunia dan rahmat Allah.",
+          "Pertanyaan amal memasukkan surga adalah perkara amat besar karena surga kemenangan dan nikmat tak hilang; Nabi menyebut rukun Islam dan kaidahnya yang Islam tidak sempurna tanpanya, lalu pintu kebaikan dan amal tathawwu yang mendekatkan hamba dan mengangkat derajat tertinggi.",
+          "Puasa perisai melindungi dari maksiat dunia dan api neraka akhirat; yang dimaksud memperbanyak puasa sunnah karena puasa wajib sudah disampaikan sebelumnya.",
+          "Sedekah sunnah menghapus kesalahan dosa kecil hak Allah seperti air memadamkan api; dosa besar hanya taubat, dosa hak manusia hanya ridha pemilik hak. Semua kebaikan menghapus keburukan (QS. Hud [11]: 114), sedekah dikhususkan karena manfaat meluas, ihsan kepada hamba Allah mendatangkan ridha dan menghapus kemurkaan-Nya.",
+          "Shalat malam utama karena khusyu dan fokus lebih mudah malam hari dan jauh dari riya, juga menghapus kesalahan. Waktu paling utama selaras hadits shahih pendapat asy-Syafi'i: pertengahan kedua malam bila dibagi dua, sepertiga terakhir bila dibagi tiga, bagian keempat dan kelima bila dibagi enam, terakhir paling utama mutlak karena Nabi senantiasa shalat malam waktu itu.",
+          "Pokok agama Islam yaitu dua kalimah syahadat, tanpa mengakuinya zhahir batin tidak ada bagian Islam. Tiang agama shalat, tanpa shalat keislaman runtuh seperti bangunan kehilangan tiang. Puncak agama jihad, amal paling utama setelah fardhu ain menurut Imam Ahmad.",
+          "Ulama berbeda amal paling utama setelah fardhu: asy-Syafi'i shalat fardhu dan sunnah, Ahmad jihad, Malik dan Abu Hanifah ilmu kemudian jihad.",
+          "Menjaga lisan pokok seluruh kebaikan, maksiat ucapan mencakup syirik dosa paling besar, berkata tentang Allah tanpa ilmu, kesaksian palsu, sihir, qadzaf, ghibah, namimah, dan maksiat lisan lain; maksiat anggota badan umumnya tidak terlepas dari maksiat lisan yang mengiringinya."
+        ]
+      },
+      "judul": "Fawaid Hadits 29 (Jalan Menuju Surga)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Dari Mu'adz bin Jabal radhiyallahu 'anhu. Diriwayatkan oleh at-Tirmidzi, ia berkata hadits hasan shahih.",
+        "teks": [
+          "'An Mu'adz ibn Jabal radhiyallahu 'anhu qala: Qultu: Ya Rasulallah, akhbirni bi'amalin yudkhilunil-jannata wa yuba'iduni 'anin-nar. Qala: Laqad sa'alta 'an 'azhim, wa innahu layasirun 'ala man yassarahullahu 'alaihi: Ta'budullaha wa la tusyriku bihi syai'a, wa tuqimush-shalah, wa tu'tiz-zakah, wa tashumu Ramadhan, wa tahujjul-bait.",
+          "Tsumma qala: Ala adulluka 'ala abwabil-khair? Ash-shaumu junnah, wash-shadaqatu tuthfi'ul-khathi'ata kama yuthfi'ul-ma'un-nar, wa shalatur-rajuli min jaufil-lail. Tsumma tala: Tatajafa junubuhum 'anil-madhaji' hatta balagha ya'malun. Tsumma qala: Ala ukhbiruka bira'sil-amri wa 'amudihi wa dzirwati sanamih? Qultu: Bala ya Rasulallah. Qala: Ra'sul-amril-Islam, wa 'amuduhush-shalah, wa dzirwatu sanamihil-jihad.",
+          "Tsumma qala: Ala ukhbiruka bimilaki dzalika kullih? Qultu: Bala ya Rasulallah. Fa-akhadza bilisani hi qala: Kuffa 'alaika hadza. Qultu: Ya Nabiyyallah, wa inna lamu'akhadzuna bima natakallamu bih? Qala: Tsakilatka ummuka ya Mu'adz, wa hal yakubbun-nasa fin-nari 'ala wujuhihim, aw qala 'ala manakhirihim, illa hasha'idu alsinatihim?",
+          "Rawahut-Tirmidzi, wa qala: haditsun hasanun shahih."
+        ]
+      },
+      "nomor": 29
     }
   ],
   "kitab": "Daurah Kitab al-Arba’in an-Nawawiyyah",
