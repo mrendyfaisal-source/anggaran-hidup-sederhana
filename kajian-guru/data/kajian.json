@@ -291,6 +291,40 @@
         ]
       },
       "nomor": 9
+    },
+    {
+      "berkasData": "data/hadits-10.js",
+      "halaman": 13,
+      "id": "hadits-10",
+      "intisari": {
+        "amal": [
+          "Jaga makanan, minuman, pakaian, dan rezeki dari yang haram agar doa tidak terhalang.",
+          "Bersihkan amal dari riya dan ujub; Allah hanya menerima yang thayyib.",
+          "Berdoa dengan hadir hati, prasangka baik, tidak tergesa-gesa, dan tidak meminta maksiat atau yang mustahil.",
+          "Kembalikan harta haram kepada pemiliknya; bila tidak mampu, sedekahkan atas nama pemiliknya."
+        ],
+        "judul": "Intisari Ringkas",
+        "pembuka": "Allah itu thayyib dan hanya menerima yang thayyib. Makanan, minuman, dan pakaian yang haram menghalangi dikabulkannya doa, maka jaga kehalalan rezeki dan amal yang bersih.",
+        "poin": [
+          "Hadits ini salah satu pondasi Islam dan dasar berbagai hukum, karena menjelaskan posisi doa, syarat dikabulkannya, dan penghalangnya. Doa adalah otak ibadah, hakikat tauhid dan keikhlasan, serta senjata terbaik orang beriman.",
+          "Allah disifati ath-thayyib, menyucikan Allah dari kekurangan dan hal kotor, termasuk al-asma al-husna yang diambil dari as-Sunnah. Allah hanya menerima yang thayyib: amal bersih dari riya dan ujub, harta bersih dari yang haram, thayyib menurut standar syariat.",
+          "Thayyib mencakup amal, harta, perkataan, dan keyakinan. Mukmin seluruhnya thayyib: hatinya beriman, lisannya berdzikir, anggota badannya beramal saleh buah keimanan.",
+          "Adab dan syarat doa: tidak meminta perkara maksiat atau mustahil, hadir hati, berprasangka baik doa dikabulkan, tidak tergesa-gesa, serta memperhatikan kehalalan makanan, minuman, dan pakaian.",
+          "Sebab dikabulkannya doa antara lain safar panjang, pakaian lusuh berambut kusut, mengangkat tangan ke langit, dan mengulang menyebut serta memuji Allah. Semua dilakukan orang dalam hadits ini, tetapi doanya tidak dikabulkan karena makanan, minuman, dan pakaiannya haram.",
+          "Sedekah dengan harta haram untuk diri sendiri tidak diterima, tidak berpahala, bahkan berdosa. Jika disedekahkan atas nama pemilik aslinya setelah tidak mampu mengembalikannya, boleh menurut kebanyakan ulama dan manfaatnya untuk pemilik asli.",
+          "Harta haram yang tidak diketahui pemiliknya: pendapat masyhur asy-Syafi'i disimpan hingga ditemukan pemiliknya bila masih ada harapan; al-Fudhail bin Iyadh melemparkannya ke laut. Ibnu Rajab menyatakan yang shahih disedekahkan atas nama pemiliknya, dan membuang atau menghancurkannya terlarang."
+        ]
+      },
+      "judul": "Fawaid Hadits 10 (Terhalangnya Doa)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Dari Abu Hurairah radhiyallahu 'anhu. Diriwayatkan oleh Muslim.",
+        "teks": [
+          "'An Abi Hurairah radhiyallahu 'anhu qala: Qala Rasulullahi shallallahu 'alaihi wasallam: “Innallaha ta'ala thayyibun la yaqbalu illa thayyiban, wa innallaha amaral mu'minina bima amara bihil mursalin, faqala ta'ala: ‘Ya ayyuhar-rusulu kulu minath-thayyibati wa'malu shaliha’, wa qala ta'ala: ‘Ya ayyuhal-ladzina amanu kulu min thayyibati ma razaqnakum’.”",
+          "“Tsumma dzakarar-rajula yuthilus-safara asy'atsa aghbar, yamuddu yadaihi ilas-sama': ‘Ya Rabb, ya Rabb’, wa math'amuhu haram, wa masyrabuhu haram, wa malbasuhu haram, wa ghudziya bil-haram, fa-anna yustajabu lidzalik?!” Rawahu Muslim."
+        ]
+      },
+      "nomor": 10
     }
   ],
   "kitab": "Daurah Kitab al-Arba’in an-Nawawiyyah",
