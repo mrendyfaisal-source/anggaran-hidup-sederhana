@@ -12,7 +12,7 @@
       "isi": "Group B Shift 1 Kedua\n24 Des 08.00–16.00\n83 personel • bantuan 2\nDrive tepat 1 • HT 27 penugasan, 4 dobel",
       "nama": "Manning",
       "status": "kuning",
-      "sumber": "Manning kiriman Rendy 06.14 WITA\nCek Drive 07.05 tepat 1\nIntan Daya 17 • Lumoso • Nehemia\nKonfirmasi planner QCC02/HT/RTG10"
+      "sumber": "Manning kiriman Rendy 06.14 WITA\nCek Drive 07.05 tepat 1\nAlarm 17.19: umur 11,1 jam kuning\nShift 16.00–00.00 belum ada di Drive (cek 16.06)"
     },
     {
       "isi": "Siang 24 Des update 11.50\nBOR 24/12 85% · 25/12 83%\nIntan Daya 17 RAWAN\nEden 13.00 · Intan 3 20.00",
@@ -30,7 +30,7 @@
       "isi": "61/68 CONFIRMED\n0 FINALIZED • 2 DRAFT\n5 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA praya2 24 Des 16.57/16.59\nGalatia V CONFIRMED baru\nCek otomatis LOLOS SEMUA"
+      "sumber": "Ekspor PRAYA praya2 24 Des 16.57/16.59\nGalatia V CONFIRMED baru\nCek otomatis 17.19 LOLOS SEMUA"
     },
     {
       "isi": "68 kapal terpublish\n2 Working snapshot 13.20\nRepo organisasi live terverifikasi",
@@ -54,8 +54,8 @@
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "ringkasan": "TOS 13.20 • 2 Working • YOR 51,85%",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 24 Desember 2026 • 17.02 WITA • TPK Banjarmasin",
-  "diperbarui_pada": "2026-12-24T17:02:00+08:00",
+  "subjudul": "Kamis, 24 Desember 2026 • 17.19 WITA • TPK Banjarmasin",
+  "diperbarui_pada": "2026-12-24T17:19:00+08:00",
   "sumber_data": {
     "tos_snapshot": "2026-12-24T13:20:00+08:00",
     "manning_masuk": "2026-12-24T06:14:26+08:00",
@@ -65,7 +65,7 @@
     "asisten_cek": "2026-12-24T13:40:00+08:00",
     "ba_map_cek": "2026-12-24T11:58:00+08:00",
     "daily_meeting_cek": "2026-12-24T09:05:00+08:00",
-    "rbm_cek": "2026-12-24T17:02:00+08:00",
+    "rbm_cek": "2026-12-24T17:19:00+08:00",
     "manning_cek": "2026-12-24T07:05:00+08:00",
     "alat_cek": "2026-12-23T16:15:00+08:00"
   },
