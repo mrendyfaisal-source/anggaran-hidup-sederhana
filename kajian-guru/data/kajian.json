@@ -190,6 +190,41 @@
         ]
       },
       "nomor": 5
+    },
+    {
+      "berkasData": "data/hadits-7.js",
+      "halaman": 12,
+      "id": "hadits-7",
+      "intisari": {
+        "amal": [
+          "Murnikan niat dan inginkan kebaikan bagi orang yang dinasihati, bukan khianat atau merendahkan.",
+          "Beriman dan taat kepada Allah, syukuri nikmat-Nya, dan ajarkan tauhid kepada orang lain dengan ikhlas.",
+          "Baca, hafal, tadabburi, ajarkan, dan amalkan al-Qur'an.",
+          "Hidupkan sunnah Nabi, ikuti perintahnya, jauhi larangannya, dan cintai keluarga serta shahabat beliau.",
+          "Hormati ulama, berprasangka baik kepada mereka, dan terima penjelasan hukum dari mereka.",
+          "Nasihati sesama muslim untuk kemaslahatan dunia dan akhirat dengan kata, amal, dan keteladanan."
+        ],
+        "judul": "Intisari Ringkas",
+        "pembuka": "Agama adalah nasihat: memurnikan niat dan menginginkan kebaikan bagi yang diberi nasihat — untuk Allah, Kitab-Nya, Rasul-Nya, pemimpin kaum muslimin, dan seluruh kaum muslimin.",
+        "poin": [
+          "Nasihat secara bahasa artinya memurnikan dan menjernihkan. Secara syariat artinya memurnikan pikiran dari sikap khianat terhadap yang diberi nasihat dan mengutamakan kemaslahatannya; juga dimaknai menginginkan dan mengupayakan kebaikan bagi yang mendapatkan nasihat.",
+          "Nasihat untuk Allah kembali kepada hamba, yaitu nasihat hamba kepada dirinya terkait Rabb-nya: beriman kepada Allah, menafikan semua sekutu bagi-Nya, tidak mengingkari sifat-sifat-Nya, menyifati-Nya dengan segala kesempurnaan dan menyucikan-Nya dari kekurangan, menaati-Nya dan tidak bermaksiat, cinta dan benci karena-Nya, berwala kepada yang menaati-Nya dan berlepas diri dari yang mendurhakai-Nya, berharap cinta-Nya dan menjauhi kemurkaan-Nya, mengakui dan mensyukuri nikmat-Nya, serta mengajak dan mengajarkan hal ini kepada orang lain dengan ikhlas.",
+          "Nasihat untuk Kitab Allah adalah beriman kepada seluruh kitab yang diturunkan Allah dan bahwa al-Qur'an penutup kitab-kitab itu sekaligus saksi atasnya, Kalamullah yang mukjizat dan dijaga Allah sendiri (QS. Al-Hijr: 9). Khusus al-Qur'an: membaca dan menghafalnya, membacanya dengan tartil dan suara indah sesuai kemampuan, mentadabburi dan memahami maknanya, mengajarkannya kepada generasi berikutnya, serta bertafaqquh dan mengamalkannya, karena membaca tanpa pemahaman kurang manfaatnya dan pemahaman tanpa amal tidak ada gunanya.",
+          "Nasihat untuk Rasulullah adalah menerima kebenaran risalahnya dan mengimani semua yang beliau sampaikan, menaati perintah dan larangannya, menolong agama yang beliau bawa, berwala kepada yang mencintai beliau dan memusuhi yang memusuhi beliau, serta mengagungkan kedudukan beliau. Juga menghidupkan sunnah-sunnahnya, menyebarkan ilmu as-Sunnah dan bertafaqquh memahaminya, menahan diri membahas as-Sunnah terlalu dalam tanpa ilmu, mengajak orang mengikuti as-Sunnah dan mengajarkannya dengan adab, mengagungkan as-Sunnah dan ahlinya, menjauhi pelaku bid'ah terhadap Sunnah beliau, serta mencintai keluarga dan shahabat beliau tanpa merendahkan salah seorang dari mereka.",
+          "Pemimpin kaum muslimin bisa bermakna penguasa, bisa juga ulama. Untuk penguasa muslim, nasihatnya adalah menginginkan persatuan umat di bawah kepemimpinan mereka yang adil, membenci perpecahan dan kerusakan karena kekuasaan lalim, menolong mereka dalam kebenaran dan menaatinya, serta mengingatkan penyelewengan dengan cara terbaik. Al-Khaththabi berkata bagian nasihat untuk mereka adalah shalat di belakang mereka, berjihad bersama mereka, dan menyerahkan zakat kepada mereka.",
+          "Untuk ulama, nasihatnya adalah menerima penjelasan hukum dari mereka, berprasangka baik, memenuhi hak-hak mereka, dan menghormati kedudukan mereka. Tanggung jawab ulama sendiri adalah mengajak manusia kembali pada al-Qur'an dan as-Sunnah, menjauhkan umat dari kesesatan dan hawa nafsu, membantah pendapat syadz, menjelaskan hadits shahih dari dhaif, dan mendakwahi penguasa untuk berhukum dengan Kitabullah dan Sunnah Rasul-Nya; mereka dihisab Allah jika lalai.",
+          "Nasihat untuk kaum muslimin adalah memberikan irsyad terkait kemaslahatan dunia dan akhirat mereka, tidak hanya dengan kata-kata tetapi juga amal dan keteladanan. Jika nasihat ini terwujud di masyarakat muslim, terwujud kemaslahatan, terlaksana amar ma'ruf nahi munkar, dan umat terhindar dari mafsadat dan bahaya."
+        ]
+      },
+      "judul": "Fawaid Hadits 7 (Agama adalah Nasihat)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Dari Abu Ruqayyah, Tamim bin Aus ad-Dari radhiyallahu 'anhu. HR. Muslim.",
+        "teks": [
+          "'An Abi Ruqayyah Tamim ibn Aus ad-Dari radhiyallahu 'anhu: An-nabiyya shallallahu 'alaihi wasallam qala: “Ad-dinu an-nashihah.” Qulna: “Liman?” Qala: “Lillah, wa likitabih, wa lirasulih, wa li-a'immatil muslimin wa 'ammatihim.” Rawahu Muslim."
+        ]
+      },
+      "nomor": 7
     }
   ],
   "kitab": "Daurah Kitab al-Arba’in an-Nawawiyyah",
