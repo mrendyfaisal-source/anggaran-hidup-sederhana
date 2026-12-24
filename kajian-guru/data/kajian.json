@@ -387,6 +387,38 @@
         ]
       },
       "nomor": 12
+    },
+    {
+      "berkasData": "data/hadits-13.js",
+      "halaman": 10,
+      "id": "hadits-13",
+      "intisari": {
+        "amal": [
+          "Cintai kebaikan untuk saudara muslim sebagaimana untuk diri sendiri.",
+          "Ikut gembira atas nikmat saudara dan ikut sedih atas musibahnya.",
+          "Bersihkan hati dari benci dan hasad.",
+          "Berbuat baik kepada sesama dan tahan diri dari menyakiti mereka.",
+          "Berkompetisi dalam kebaikan akhirat tanpa hasad."
+        ],
+        "judul": "Intisari Ringkas",
+        "pembuka": "Tidak sempurna iman seseorang hingga ia mencintai untuk saudaranya apa yang ia cintai untuk dirinya sendiri. Mukmin bagaikan satu jiwa dan satu tubuh, saling menginginkan kebaikan.",
+        "poin": [
+          "Maksud “la yu'min” adalah keimanan yang sempurna; pokok keimanan tetap terwujud meski sifat ini belum ada. Mukmin dengan mukmin lainnya bagaikan satu jiwa yang menginginkan kebaikan dan terhindar dari keburukan.",
+          "Muslim selayaknya menyukai ketaatan dan perkara mubah yang didapat saudara muslimnya sebagaimana dirinya menyukainya, dan membenci keburukan pada saudaranya sebagaimana ia benci untuk dirinya. Muslim bagaikan satu tubuh: jika satu anggota sakit, lainnya ikut merasakan; jika saudara sedih ikut sedih, jika gembira ikut gembira.",
+          "An-Nawawi mengutip Ibn ash-Shalah: makna hadits ini tidak sulit, karena kenikmatan yang didapat saudara tidak mengurangi kenikmatan kita. Mudah bagi hati yang bersih (al-qalb as-salim), sulit bagi hati kotor.",
+          "Siapa menginginkan orang lain mendapat kebaikan sebagaimana dirinya akan berbuat baik dan menahan diri menyakiti mereka, tersebar saling cinta, kebaikan, dan hilang keburukan. Ini hanya terwujud dengan selamatnya hati dari benci dan hasad.",
+          "Berkompetisi dalam kebaikan tanda kesempurnaan iman. Meminta kepada Allah keutamaan akhirat seperti saudara muslim dan bersungguh-sungguh meraihnya bukan hasad, bahkan tanda kesempurnaan iman (QS. Al-Muthaffifin [83]: 26)."
+        ]
+      },
+      "judul": "Fawaid Hadits 13 (Menginginkan Kebaikan untuk Sesama Muslim)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Dari Abu Hamzah Anas bin Malik radhiyallahu 'anhu, pembantu Rasulullah shallallahu 'alaihi wasallam, dari Nabi shallallahu 'alaihi wasallam. Diriwayatkan oleh al-Bukhari dan Muslim.",
+        "teks": [
+          "'An Abi Hamzah Anas ibn Malik radhiyallahu 'anhu, khadimi Rasulillahi shallallahu 'alaihi wasallam, 'anin-Nabiyyi shallallahu 'alaihi wasallam qala: “La yu'minu ahadukum hatta yuhibba li-akhihi ma yuhibbu linafsih.” Rawahul Bukhari wa Muslim."
+        ]
+      },
+      "nomor": 13
     }
   ],
   "kitab": "Daurah Kitab al-Arba’in an-Nawawiyyah",
