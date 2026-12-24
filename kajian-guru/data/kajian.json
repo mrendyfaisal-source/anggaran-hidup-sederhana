@@ -258,6 +258,39 @@
         ]
       },
       "nomor": 8
+    },
+    {
+      "berkasData": "data/hadits-9.js",
+      "halaman": 14,
+      "id": "hadits-9",
+      "intisari": {
+        "amal": [
+          "Jauhi semua yang dilarang Allah dan Rasul-Nya, jangan bermudah-mudahan masuk ke dalamnya.",
+          "Kerjakan perintah semampu kita, jangan tinggalkan seluruhnya karena tidak mampu sebagian.",
+          "Bertanyalah hal penting agama yang perlu penjelasan; jangan bertanya untuk mempersulit diri atau hal yang belum terjadi.",
+          "Jangan rajin ibadah tetapi tetap melakukan yang haram; utamakan menjauhi larangan."
+        ],
+        "judul": "Intisari Ringkas",
+        "pembuka": "Apa yang dilarang Nabi jauhi sepenuhnya, apa yang diperintahkan kerjakan semampu kita. Jangan banyak bertanya yang tidak berguna dan jangan membantah Nabi, karena itulah sebab kehancuran umat sebelum kita.",
+        "poin": [
+          "Hadits ini punya sabab wurud: Nabi berkhutbah mewajibkan haji, seseorang bertanya apakah setiap tahun sampai tiga kali, Nabi diam lalu bersabda jika beliau katakan ya maka haji diwajibkan tiap tahun dan umat tidak akan mampu. Ayat larangan banyak bertanya turun karena pertanyaan yang mengejek, mengetes Nabi, atau mempersulit diri.",
+          "Pertanyaan tercela adalah yang mempersulit diri sendiri, menanyakan hal yang tidak disebutkan syariat padahal syariat memudahkannya, dan menanyakan sesuatu yang belum terjadi. Adapun pertanyaan tentang hal penting agama yang sedang dihadapi dan perlu penjelasan, itu disyariatkan, bahkan bisa wajib.",
+          "Meninggalkan larangan, baik haram maupun makruh, berlaku dalam semua keadaan dan sepenuhnya; meninggalkan sebagian saja tetap dianggap melakukan yang dilarang. Meninggalkan larangan pada dasarnya tidak melakukan, sehingga tidak ada alasan tidak mampu, kecuali kondisi darurat seperti makan bangkai saat kelaparan hampir mati.",
+          "Melakukan perintah, baik wajib maupun mandub, sesuai batas kemampuan masing-masing. Allah tidak memberi taklif kecuali sesuai kemampuan, dan perintah diterima bila dilakukan semampunya.",
+          "Perhatian syariat pada meninggalkan larangan lebih besar daripada melakukan perintah. Keliru orang yang rajin ketaatan dan ketat pada yang mandub tetapi meremehkan larangan, misalnya rajin puasa namun bermuamalah riba. Pokok penghambaan adalah menjauhi yang haram: “Hindarilah hal-hal yang diharamkan, niscaya engkau menjadi orang yang paling menghambakan diri kepada Allah” (HR. at-Tirmidzi).",
+          "Dari hadits ini diambil kaidah: menolak mafsadat lebih utama daripada meraih maslahat. Boleh meninggalkan sebagian kewajiban karena kesulitan, seperti tidak berdiri saat shalat atau tayammum, tetapi tidak boleh melakukan yang haram kecuali darurat. Kadang meraih maslahat didahulukan, pada dasarnya memilih mafsadat paling ringan.",
+          "Perintah dalam hadits ini secara bahasa untuk yang hadir, tetapi secara syariat mencakup semua orang hingga hari kiamat."
+        ]
+      },
+      "judul": "Fawaid Hadits 9 (Larangan Membantah Nabi)",
+      "latin": {
+        "judul": "Latin Hadits",
+        "sumber": "Sumber riwayat: Dari Abu Hurairah Abdurrahman bin Shakhr radhiyallahu 'anhu. Diriwayatkan oleh al-Bukhari dan Muslim.",
+        "teks": [
+          "'An Abi Hurairah 'Abdirrahman ibn Shakhr radhiyallahu 'anhu qala: Sami'tu Rasulallahi shallallahu 'alaihi wasallam yaqul: “Ma nahaitukum 'anhu fajtanibuh, wa ma amartukum bihi faf'alu minhu mastatha'tum. Fa-innama ahlakal-ladzina min qablikum katsratu masa'ilihim, wakhtilafuhum 'ala anbiya'ihim.” Rawahul Bukhari wa Muslim."
+        ]
+      },
+      "nomor": 9
     }
   ],
   "kitab": "Daurah Kitab al-Arba’in an-Nawawiyyah",
