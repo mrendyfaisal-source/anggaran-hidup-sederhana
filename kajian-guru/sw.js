@@ -1,0 +1,1 @@
+const C='kajian-guru-v2';self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','manifest.json','icon.svg','data/kajian.json']))));self.addEventListener('fetch',e=>e.respondWith(fetch(e.request).then(x=>{let y=x.clone();caches.open(C).then(c=>c.put(e.request,y));return x}).catch(()=>caches.match(e.request))));
