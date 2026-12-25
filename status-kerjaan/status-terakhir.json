@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-25T19:32:00+08:00",
+  "diperbarui_pada": "2026-12-25T21:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -24,13 +24,13 @@
       "isi": "25 Des rapat 10.00 selesai\nPeserta Group A\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
       "nama": "Daily Meeting",
       "status": "hijau",
-      "sumber": "Dibuat 09.03 WITA\nCek dobel 19.17 Excel+PDF tepat 1+1\nManning Group A Shift 1 Pertama"
+      "sumber": "Dibuat 09.03 WITA\nCek dobel 21.17 Excel+PDF tepat 1+1\nManning Group A Shift 1 Pertama"
     },
     {
       "isi": "61/72 CONFIRMED\n0 FINALIZED • 2 DRAFT\n9 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 19.17 LOLOS\n61 Desember sama CONFIRMED"
+      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 21.17 LOLOS\n61 Desember sama CONFIRMED"
     },
     {
       "isi": "72 kapal terpublish\nWorking 17.28 tampil live\nYOR 60,61% • dwelling 3,46",
@@ -42,7 +42,7 @@
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C/G/O harian lengkap\nRun TOS 25 Des 17.14 WITA\npercobaan pertama"
+      "sumber": "C/G/O harian lengkap\nCek papan 25 Des 21.17 WITA\npercobaan pertama"
     },
     {
       "isi": "Hanya perubahan material\ndikabari segera",
@@ -61,10 +61,10 @@
   },
   "ringkasan": "72 kapal • Working DERYA MAS + MERATUS CILEGON • YOR 60,61% • BA MAP sore masuk",
   "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 25 Desember 2026 • 19.32 WITA • TPK Banjarmasin",
+  "subjudul": "Jumat, 25 Desember 2026 • 21.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
-    "asisten_cek": "2026-12-25T17:59:00+08:00",
+    "asisten_cek": "2026-12-25T21:17:00+08:00",
     "ba_map_cek": "2026-12-25T19:32:00+08:00",
     "ba_map_update": "2026-12-25T16:01:00+08:00",
     "daily_meeting_cek": "2026-12-25T09:03:00+08:00",
