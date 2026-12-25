@@ -1,6 +1,6 @@
 {
   "catatan": "TOS 09.18 Working Intan Daya 17 sisa muat 70 BSH GBP TOS 21,608 dan Intan Daya 3 sisa 29 BSH 18,931, YOR 58,07%, dwelling 3,49, rekap 70 kapal, RBM 61/70. EDEN MAS ATD 02.31 terverifikasi Operation Report, koreksi diterapkan Drive/SharePoint/Produksi/Daftar. Daily Meeting 25 Des selesai. BA MAP pagi 25 Des update 08.58.",
-  "diperbarui_pada": "2026-12-25T11:17:00+08:00",
+  "diperbarui_pada": "2026-12-25T13:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -25,13 +25,13 @@
       "isi": "25 Des rapat 10.00 selesai\nPeserta Group A\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
       "nama": "Daily Meeting",
       "status": "hijau",
-      "sumber": "Dibuat 09.03 WITA\nCek dobel 11.17 Excel+PDF tepat 1+1\nManning Group A Shift 1 Pertama"
+      "sumber": "Dibuat 09.03 WITA\nCek dobel 13.17 Excel+PDF tepat 1+1\nManning Group A Shift 1 Pertama"
     },
     {
       "isi": "61/70 CONFIRMED\n0 FINALIZED • 2 DRAFT\n7 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA praya2 24 Des\nKapal 69-70 belum CONFIRMED\nCek otomatis 11.17 LOLOS"
+      "sumber": "Ekspor PRAYA praya2 24 Des\nKapal 69-70 belum CONFIRMED\nCek otomatis 13.17 LOLOS"
     },
     {
       "isi": "70 kapal terpublish\n2 Working snapshot 09.18\nOrg + salinan live terverifikasi",
@@ -62,7 +62,7 @@
   },
   "ringkasan": "TOS 09.18 • 2 Working • YOR 58,07%",
   "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 25 Desember 2026 • 11.17 WITA • TPK Banjarmasin",
+  "subjudul": "Jumat, 25 Desember 2026 • 13.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-25T09:35:00+08:00",
