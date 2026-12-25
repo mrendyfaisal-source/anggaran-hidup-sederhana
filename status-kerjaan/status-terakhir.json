@@ -1,79 +1,79 @@
 {
- "catatan": "Run TOS 15.14 dari tab PC Rendy: INTAN DAYA 3 ATD 11.00 dan INTAN DAYA 17 ATD 11.45 diproses lengkap rekap 72 kapal/37.098 box/44.293 TEU, Drive 72/72/72, Produksi+Daftar selisih 0. Working DERYA MAS sisa DS60 LD447 BSH GBP TOS 27,971, MERATUS CILEGON DS sisa225 BSH 10,884, YOR 59,09%, dwelling 3,49 hari snapshot 09.21 (file 15.04 tidak lengkap). SharePoint belum terverifikasi run ini.",
- "diperbarui_pada": "2026-12-25T16:00:00+08:00",
- "judul": "Papan Status Kerjaan",
- "kartu": [
-  {
-   "isi": "72 kapal • 37.098 box\n44.293 TEU\nINTAN DAYA 3+17 departed\nWorking snapshot 15.00",
-   "nama": "TOS",
-   "status": "hijau",
-   "sumber": "TOS tab PC Rendy 15.00 WITA\nDERYA MAS BSH GBP TOS 27,971\nCILEGON BSH GBP TOS 10,884\nYOR 59,09% • dwelling 3,49"
+  "catatan": "Run TOS 15.14 dari tab PC Rendy: INTAN DAYA 3 ATD 11.00 dan INTAN DAYA 17 ATD 11.45 diproses lengkap rekap 72 kapal/37.098 box/44.293 TEU, Drive 72/72/72, Produksi+Daftar selisih 0. Working DERYA MAS sisa DS60 LD447 BSH GBP TOS 27,971, MERATUS CILEGON DS sisa225 BSH 10,884, YOR 59,09%, dwelling 3,49 hari snapshot 09.21 (file 15.04 tidak lengkap). SharePoint belum terverifikasi run ini.",
+  "diperbarui_pada": "2026-12-25T16:06:00+08:00",
+  "judul": "Papan Status Kerjaan",
+  "kartu": [
+    {
+      "isi": "72 kapal • 37.098 box\n44.293 TEU\nINTAN DAYA 3+17 departed\nWorking snapshot 15.00",
+      "nama": "TOS",
+      "status": "hijau",
+      "sumber": "TOS tab PC Rendy 15.00 WITA\nDERYA MAS BSH GBP TOS 27,971\nCILEGON BSH GBP TOS 10,884\nYOR 59,09% • dwelling 3,49"
+    },
+    {
+      "isi": "Group B Shift 2 Pertama\n25 Des 16.00–24.00\n83 personel • deploy kosong\nDrive tepat 1 • HT 23 tidak dobel",
+      "nama": "Manning",
+      "status": "kuning",
+      "sumber": "Manning kiriman Rendy 14.18 WITA\nCek Drive 14.18 tepat 1, MD5 sama\nArmada Senada • Derya Mas • Cilegon\nKonfirmasi planner QCC02 dobel/RTG10"
+    },
+    {
+      "isi": "Pagi 25 Des update 08.58\nSore belum ada di Drive\nBOR 25/12 87% · 26/12 82%\nCilegon 13.00 · Armada 18.00",
+      "nama": "BA MAP",
+      "status": "kuning",
+      "sumber": "Cek Drive 16.06 WITA\nTerbaru BA_MAP_251226_pagi.pdf\nMasuk Drive 09.23 WITA tepat 1\nBelum bukti belum terbit grup"
+    },
+    {
+      "isi": "25 Des rapat 10.00 selesai\nPeserta Group A\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
+      "nama": "Daily Meeting",
+      "status": "hijau",
+      "sumber": "Dibuat 09.03 WITA\nCek dobel 15.17 Excel+PDF tepat 1+1\nManning Group A Shift 1 Pertama"
+    },
+    {
+      "isi": "61/72 CONFIRMED\n0 FINALIZED • 2 DRAFT\n9 kosong menunggu billing",
+      "nama": "RBM / Nota",
+      "status": "kuning",
+      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\n61 Desember sama CONFIRMED, cek LOLOS"
+    },
+    {
+      "isi": "72 kapal terpublish\nWorking 15.00 tampil\nYOR 59,09% • dwelling 3,49",
+      "nama": "Website",
+      "status": "kuning",
+      "sumber": "Publish organisasi+mrendy\nVerifikasi live menyusul\nSharePoint belum terverifikasi"
+    },
+    {
+      "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
+      "nama": "Asisten",
+      "status": "hijau",
+      "sumber": "C/G/O harian lengkap\nManning 25 Des 14.18 WITA\npercobaan pertama"
+    },
+    {
+      "isi": "Hanya perubahan material\ndikabari segera",
+      "nama": "Peringatan",
+      "status": "hijau",
+      "sumber": "Aturan skill\nRutin Kerja KIRA"
+    }
+  ],
+  "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
+  "rbm": {
+    "confirmed": 61,
+    "draft": 2,
+    "finalized": 0,
+    "kosong": 9,
+    "total": 72
   },
-  {
-   "isi": "Group B Shift 2 Pertama\n25 Des 16.00–24.00\n83 personel • deploy kosong\nDrive tepat 1 • HT 23 tidak dobel",
-   "nama": "Manning",
-   "status": "kuning",
-   "sumber": "Manning kiriman Rendy 14.18 WITA\nCek Drive 14.18 tepat 1, MD5 sama\nArmada Senada • Derya Mas • Cilegon\nKonfirmasi planner QCC02 dobel/RTG10"
-  },
-  {
-   "isi": "Pagi 25 Des update 08.58\nBOR 25/12 87% · 26/12 82%\nIntan Daya 17 RAWAN ETD\nCilegon 13.00 · Armada 18.00",
-   "nama": "BA MAP",
-   "status": "kuning",
-   "sumber": "Kiriman Rendy 09.23 WITA\nDrive tepat 1, MD5 sama\nDerya Mas B3 waspada\nInfografis QA visual lolos"
-  },
-  {
-   "isi": "25 Des rapat 10.00 selesai\nPeserta Group A\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
-   "nama": "Daily Meeting",
-   "status": "hijau",
-   "sumber": "Dibuat 09.03 WITA\nCek dobel 15.17 Excel+PDF tepat 1+1\nManning Group A Shift 1 Pertama"
-  },
-  {
-   "isi": "61/72 CONFIRMED\n0 FINALIZED • 2 DRAFT\n9 kosong menunggu billing",
-   "nama": "RBM / Nota",
-   "status": "kuning",
-   "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\n61 Desember sama CONFIRMED, cek LOLOS"
-  },
-  {
-   "isi": "72 kapal terpublish\nWorking 15.00 tampil\nYOR 59,09% • dwelling 3,49",
-   "nama": "Website",
-   "status": "kuning",
-   "sumber": "Publish organisasi+mrendy\nVerifikasi live menyusul\nSharePoint belum terverifikasi"
-  },
-  {
-   "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
-   "nama": "Asisten",
-   "status": "hijau",
-   "sumber": "C/G/O harian lengkap\nManning 25 Des 14.18 WITA\npercobaan pertama"
-  },
-  {
-   "isi": "Hanya perubahan material\ndikabari segera",
-   "nama": "Peringatan",
-   "status": "hijau",
-   "sumber": "Aturan skill\nRutin Kerja KIRA"
+  "ringkasan": "72 kapal • INTAN DAYA 3+17 departed • Working DERYA MAS + MERATUS CILEGON • YOR 59,09%",
+  "ringkasan_status": "kuning",
+  "subjudul": "Jumat, 25 Desember 2026 • 16.06 WITA • TPK Banjarmasin",
+  "sumber_data": {
+    "alat_cek": "2026-12-23T16:15:00+08:00",
+    "asisten_cek": "2026-12-25T14:20:00+08:00",
+    "ba_map_cek": "2026-12-25T16:06:00+08:00",
+    "ba_map_update": "2026-12-25T08:58:00+08:00",
+    "daily_meeting_cek": "2026-12-25T09:03:00+08:00",
+    "manning_cek": "2026-12-25T14:18:00+08:00",
+    "manning_masuk": "2026-12-25T14:18:00+08:00",
+    "rbm_cek": "2026-12-25T15:56:00+08:00",
+    "rbm_monitoring": "2026-12-24T16:59:00+08:00",
+    "tos_snapshot": "2026-12-25T15:04:00+08:00",
+    "website_live": "2026-12-25T10:08:00+08:00"
   }
- ],
- "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
- "rbm": {
-  "confirmed": 61,
-  "draft": 2,
-  "finalized": 0,
-  "kosong": 9,
-  "total": 72
- },
- "ringkasan": "72 kapal • INTAN DAYA 3+17 departed • Working DERYA MAS + MERATUS CILEGON • YOR 59,09%",
- "ringkasan_status": "kuning",
- "subjudul": "Jumat, 25 Desember 2026 • 16.00 WITA • TPK Banjarmasin",
- "sumber_data": {
-  "alat_cek": "2026-12-23T16:15:00+08:00",
-  "asisten_cek": "2026-12-25T14:20:00+08:00",
-  "ba_map_cek": "2026-12-25T09:26:00+08:00",
-  "ba_map_update": "2026-12-25T08:58:00+08:00",
-  "daily_meeting_cek": "2026-12-25T09:03:00+08:00",
-  "manning_cek": "2026-12-25T14:18:00+08:00",
-  "manning_masuk": "2026-12-25T14:18:00+08:00",
-  "rbm_cek": "2026-12-25T15:56:00+08:00",
-  "rbm_monitoring": "2026-12-24T16:59:00+08:00",
-  "tos_snapshot": "2026-12-25T15:04:00+08:00",
-  "website_live": "2026-12-25T10:08:00+08:00"
- }
 }
