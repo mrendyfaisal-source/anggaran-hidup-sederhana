@@ -1,6 +1,6 @@
 {
   "catatan": "Run TOS 15.14 dari tab PC Rendy: INTAN DAYA 3 ATD 11.00 dan INTAN DAYA 17 ATD 11.45 diproses lengkap rekap 72 kapal/37.098 box/44.293 TEU, Drive 72/72/72, Produksi+Daftar selisih 0. Working DERYA MAS sisa DS60 LD447 BSH GBP TOS 27,971, MERATUS CILEGON DS sisa225 BSH 10,884, YOR 59,09%, dwelling 3,49 hari snapshot 09.21 (file 15.04 tidak lengkap). SharePoint belum terverifikasi run ini.",
-  "diperbarui_pada": "2026-12-25T16:06:00+08:00",
+  "diperbarui_pada": "2026-12-25T16:36:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -19,7 +19,7 @@
       "isi": "Pagi 25 Des update 08.58\nSore belum ada di Drive\nBOR 25/12 87% · 26/12 82%\nCilegon 13.00 · Armada 18.00",
       "nama": "BA MAP",
       "status": "kuning",
-      "sumber": "Cek Drive 16.06 WITA\nTerbaru BA_MAP_251226_pagi.pdf\nMasuk Drive 09.23 WITA tepat 1\nBelum bukti belum terbit grup"
+      "sumber": "Cek Drive 16.36 WITA\nTerbaru BA_MAP_251226_pagi.pdf\nMasuk Drive 09.23 WITA tepat 1\nBelum bukti belum terbit grup"
     },
     {
       "isi": "25 Des rapat 10.00 selesai\nPeserta Group A\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -62,11 +62,11 @@
   },
   "ringkasan": "72 kapal • INTAN DAYA 3+17 departed • Working DERYA MAS + MERATUS CILEGON • YOR 59,09%",
   "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 25 Desember 2026 • 16.06 WITA • TPK Banjarmasin",
+  "subjudul": "Jumat, 25 Desember 2026 • 16.36 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-25T14:20:00+08:00",
-    "ba_map_cek": "2026-12-25T16:06:00+08:00",
+    "ba_map_cek": "2026-12-25T16:36:00+08:00",
     "ba_map_update": "2026-12-25T08:58:00+08:00",
     "daily_meeting_cek": "2026-12-25T09:03:00+08:00",
     "manning_cek": "2026-12-25T14:18:00+08:00",
