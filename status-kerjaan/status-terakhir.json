@@ -1,6 +1,6 @@
 {
-  "catatan": "Manning Group A Shift 1 Pertama 25 Des 08.00-16.00 masuk 05.45 Drive tepat 1. Run TOS 01.14: ICON NEHEMIA kapal 69 dan EDEN MAS kapal 70, rekap 70 kapal/36.260 box/43.246 TEU, Drive/SharePoint/Produksi/Daftar terverifikasi. Working 01.17 INTAN DAYA 17+INTAN DAYA 3, YOR 59,70%, dwelling 3,49, RBM 61/70. Website org+mrendy live; snapshot terbaru 05.17 YOR 59,27% dwelling 3,49.",
-  "diperbarui_pada": "2026-12-25T05:52:00+08:00",
+  "catatan": "Manning Group A Shift 1 Pertama 25 Des 08.00-16.00 masuk 05.45 Drive tepat 1. Run TOS 01.14: ICON NEHEMIA kapal 69 dan EDEN MAS kapal 70, rekap 70 kapal/36.260 box/43.246 TEU, Drive/SharePoint/Produksi/Daftar terverifikasi. Working 01.17 INTAN DAYA 17+INTAN DAYA 3, YOR 59,70%, dwelling 3,49, RBM 61/70. Website org+mrendy live; snapshot terbaru 05.17 YOR 59,27% dwelling 3,49. Cek papan 07.19: alarm 0 merah, RBM LOLOS 61/70, dobel bersih 70/70/70; Daily Meeting 25 Des otomatis 09.00.",
+  "diperbarui_pada": "2026-12-25T07:19:25+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -19,7 +19,7 @@
       "isi": "Siang 24 Des update 11.50\nBOR 24/12 85% · 25/12 83%\nIntan Daya 17 RAWAN\nEden 13.00 · Intan 3 20.00",
       "nama": "BA MAP",
       "status": "kuning",
-      "sumber": "Kiriman Rendy 11.57 WITA\nDrive tepat 1 file\nAlarm 21.17 hijau umur 9,5 jam\nDerya Mas 25/07.00"
+      "sumber": "Kiriman Rendy 11.57 WITA\nDrive tepat 1 file\nAlarm 07.19 kuning umur 19,5 jam\nDerya Mas 25/07.00"
     },
     {
       "isi": "24 Des rapat 10.00 selesai\nPeserta Group B\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -31,7 +31,7 @@
       "isi": "61/70 CONFIRMED\n0 FINALIZED • 2 DRAFT\n7 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA praya2 24 Des\nKapal 69-70 belum CONFIRMED\nCek otomatis LOLOS"
+      "sumber": "Ekspor PRAYA praya2 24 Des\nKapal 69-70 belum CONFIRMED\nCek otomatis 07.19 LOLOS"
     },
     {
       "isi": "70 kapal terpublish\n2 Working snapshot 05.17\nOrg + salinan live terverifikasi",
@@ -62,7 +62,7 @@
   },
   "ringkasan": "TOS 05.17 • 2 Working • YOR 59,27%",
   "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 25 Desember 2026 • 05.52 WITA • TPK Banjarmasin",
+  "subjudul": "Jumat, 25 Desember 2026 • 07.19 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-25T05:35:00+08:00",
