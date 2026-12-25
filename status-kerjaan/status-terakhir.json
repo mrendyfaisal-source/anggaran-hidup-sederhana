@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-26T00:26:00+08:00",
+  "diperbarui_pada": "2026-12-26T04:57:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "72 kapal • 37.098 box\n44.293 TEU\nTidak ada departed baru\nWorking snapshot 21.18",
+      "isi": "72 kapal • 37.098 box\n44.293 TEU\nTidak ada departed baru\nWorking snapshot 01.18",
       "nama": "TOS",
       "status": "hijau",
-      "sumber": "TOS cloud 21.15–21.24 WITA\nARMADA BSH GBP TOS 15,015\nDERYA 32,796 • CILEGON 23,487\nYOR 60,23% • dwelling 3,46"
+      "sumber": "TOS cloud 01.14–01.22 WITA\nARMADA BSH GBP TOS 23,646\nDERYA 36,155 • CILEGON 25,318\nYOR 58,99% • dwelling 3,45"
     },
     {
       "isi": "Group A Shift 1 Kedua\n26 Des 08.00–16.00 • 83 personel\nDrive tepat 1 • HT 22 tidak dobel\nKonfirmasi planner ada",
@@ -30,19 +30,19 @@
       "isi": "61/72 CONFIRMED\n0 FINALIZED • 2 DRAFT\n9 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 21.17 LOLOS\n61 Desember sama CONFIRMED"
+      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 01.23 LOLOS\n61 Desember sama CONFIRMED"
     },
     {
-      "isi": "72 kapal terpublish\nWorking 21.18 tampil live\nYOR 60,23% • dwelling 3,46",
+      "isi": "72 kapal terpublish\nWorking 01.18 live salinan\nYOR 58,99% • dwelling 3,45\nOrganisasi propagasi",
       "nama": "Website",
-      "status": "hijau",
-      "sumber": "Live organisasi + mrendy\nterverifikasi 21.29 WITA\nSharePoint 72 file tanpa dobel"
+      "status": "kuning",
+      "sumber": "Publish org 901f1efa + mrendy eeb3777\nLive mrendy terverifikasi 04.55\nOrganisasi masih 21.18 saat cek"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C/G/O harian lengkap\nManning A Shift 1 26 Des\npercobaan pertama"
+      "sumber": "C/G/O harian lengkap\nRun TOS 26 Des 01.14\nG percobaan kedua"
     },
     {
       "isi": "Hanya perubahan material\ndikabari segera",
@@ -59,20 +59,20 @@
     "kosong": 9,
     "total": 72
   },
-  "ringkasan": "72 kapal • Working ARMADA SENADA + DERYA MAS + MERATUS CILEGON • YOR 60,23% • BA MAP sore masuk",
+  "ringkasan": "72 kapal • Working ARMADA SENADA + DERYA MAS + MERATUS CILEGON • YOR 58,99% • BA MAP sore masuk",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 26 Desember 2026 • 00.26 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 26 Desember 2026 • 04.57 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
-    "asisten_cek": "2026-12-26T00:26:00+08:00",
+    "asisten_cek": "2026-12-26T04:57:00+08:00",
     "ba_map_cek": "2026-12-25T19:32:00+08:00",
     "ba_map_update": "2026-12-25T16:01:00+08:00",
     "daily_meeting_cek": "2026-12-25T09:03:00+08:00",
     "manning_cek": "2026-12-26T00:26:00+08:00",
     "manning_masuk": "2026-12-26T00:24:00+08:00",
-    "rbm_cek": "2026-12-25T21:25:00+08:00",
+    "rbm_cek": "2026-12-26T01:23:00+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
-    "tos_snapshot": "2026-12-25T21:18:00+08:00",
-    "website_live": "2026-12-25T21:29:00+08:00"
+    "tos_snapshot": "2026-12-26T01:18:00+08:00",
+    "website_live": "2026-12-26T04:55:00+08:00"
   }
 }
