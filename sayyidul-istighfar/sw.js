@@ -1,4 +1,4 @@
-const CACHE = "sayyidul-istighfar-v2-20261224-quran";
+const CACHE = "sayyidul-istighfar-v3-20261226-tanpa-footer";
 const SHELL = ["./", "./index.html", "./manifest.json", "./apple-touch-icon-20261223.png", "./icon-192-20261223.png", "./icon-512-20261223.png", "./icon-20261223.svg"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
