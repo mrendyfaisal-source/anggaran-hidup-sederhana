@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-25T19:17:00+08:00",
+  "diperbarui_pada": "2026-12-25T19:32:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -15,10 +15,10 @@
       "sumber": "Manning kiriman Rendy 14.18 WITA\nCek Drive tepat 1\nSudah paling update"
     },
     {
-      "isi": "Pagi 25 Des update 08.58\nSore belum masuk Drive\nBOR prediksi 24 jam 45%\nCilegon 13.00 • Armada 18.00",
+      "isi": "Sore 25 Des update 16.01\nBOR 25/12 85% • 26/12 88%\nArmada 18.00 • Tanto 26/12.00\nDrive tepat 1",
       "nama": "BA MAP",
-      "status": "kuning",
-      "sumber": "Cek Drive 19.17 WITA (cek dobel)\nTerbaru BA_MAP_251226_pagi.pdf\nMasuk Drive 09.23 WITA tepat 1\nUmur 10,3 jam • belum bukti grup"
+      "status": "hijau",
+      "sumber": "BA MAP kiriman Rendy 19.32 WITA\nDrive tepat 1 tanpa dobel\nInfografis selesai QA visual"
     },
     {
       "isi": "25 Des rapat 10.00 selesai\nPeserta Group A\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -59,14 +59,14 @@
     "kosong": 9,
     "total": 72
   },
-  "ringkasan": "72 kapal • tidak ada departed baru • Working DERYA MAS + MERATUS CILEGON • YOR 60,61% • BA MAP sore belum masuk Drive",
+  "ringkasan": "72 kapal • Working DERYA MAS + MERATUS CILEGON • YOR 60,61% • BA MAP sore masuk",
   "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 25 Desember 2026 • 19.17 WITA • TPK Banjarmasin",
+  "subjudul": "Jumat, 25 Desember 2026 • 19.32 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-25T17:59:00+08:00",
-    "ba_map_cek": "2026-12-25T19:17:00+08:00",
-    "ba_map_update": "2026-12-25T08:58:00+08:00",
+    "ba_map_cek": "2026-12-25T19:32:00+08:00",
+    "ba_map_update": "2026-12-25T16:01:00+08:00",
     "daily_meeting_cek": "2026-12-25T09:03:00+08:00",
     "manning_cek": "2026-12-25T14:18:00+08:00",
     "manning_masuk": "2026-12-25T14:18:00+08:00",
