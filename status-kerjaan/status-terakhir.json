@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-26T21:19:09+08:00",
+  "diperbarui_pada": "2026-12-26T22:20:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "75 kapal • 39.036 box\n46.455 TEU\nRun 21.14 menunggu laptop\nWorking snapshot 18.30",
+      "isi": "75 kapal • 39.036 box\n46.455 TEU\nMERATUS SAMPIT Working\nSnapshot TOS cloud 22.20",
       "nama": "TOS",
-      "status": "kuning",
-      "sumber": "Aturan baru 19.46: laptop saja\nChrome laptop tak terjangkau run ini\nTANTO BSH GBP TOS 21,188 (18.30)\nYOR 54,25% • dwelling 3,45"
+      "status": "hijau",
+      "sumber": "DS sisa 32 box • LD belum tampil\nBSH GBP TOS 0 apa adanya\nYOR 54,82% • dwelling 3,49 hari"
     },
     {
       "isi": "Group B Shift 2 Kedua\n83 personel • 16.00–24.00\nDrive tepat 1 • tidak dobel",
@@ -33,10 +33,10 @@
       "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 21.19 LOLOS\n61 Desember sama CONFIRMED"
     },
     {
-      "isi": "75 kapal terpublish\nWorking 18.30\nYOR 54,25% • dwelling 3,45\nOrganisasi + salinan terpublish",
+      "isi": "75 kapal terpublish\nWorking 22.20\nYOR 54,82% • dwelling 3,49\nOrganisasi + salinan",
       "nama": "Website",
       "status": "hijau",
-      "sumber": "Publish org 381ff70 + mrendy 7eb6dce\nCache v244\nRepo remote terverifikasi"
+      "sumber": "Snapshot TOS cloud 22.20 WITA\nCache v246"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
@@ -59,9 +59,9 @@
     "kosong": 12,
     "total": 75
   },
-  "ringkasan": "75 kapal • TOS menunggu Chrome laptop • snapshot 18.30",
-  "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 26 Desember 2026 • 21.19 WITA • TPK Banjarmasin",
+  "ringkasan": "75 kapal • Working MERATUS SAMPIT • snapshot 22.20",
+  "ringkasan_status": "hijau",
+  "subjudul": "Sabtu, 26 Desember 2026 • 22.20 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-26T19:51:06+08:00",
@@ -72,7 +72,7 @@
     "manning_masuk": "2026-12-26T13:58:00+08:00",
     "rbm_cek": "2026-12-26T21:19:09+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
-    "tos_snapshot": "2026-12-26T18:30:00+08:00",
-    "website_live": "2026-12-26T19:51:06+08:00"
+    "tos_snapshot": "2026-12-26T22:20:00+08:00",
+    "website_live": "2026-12-26T22:20:00+08:00"
   }
 }
