@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-26T19:51:06+08:00",
+  "diperbarui_pada": "2026-12-26T21:15:36+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "75 kapal • 39.036 box\n46.455 TEU\nARMADA departed 15.16\nWorking snapshot 18.30",
+      "isi": "75 kapal • 39.036 box\n46.455 TEU\nRun 21.14 menunggu laptop\nWorking snapshot 18.30",
       "nama": "TOS",
-      "status": "hijau",
-      "sumber": "TOS cloud 17.16–19.07 WITA\nTANTO BSH GBP TOS 21,188\nDS sisa 56 • LD sisa 0\nYOR 54,25% • dwelling 3,45"
+      "status": "kuning",
+      "sumber": "Aturan baru 19.46: laptop saja\nChrome laptop tak terjangkau run ini\nTANTO BSH GBP TOS 21,188 (18.30)\nYOR 54,25% • dwelling 3,45"
     },
     {
       "isi": "Group B Shift 2 Kedua\n83 personel • 16.00–24.00\nDrive tepat 1 • tidak dobel",
@@ -30,7 +30,7 @@
       "isi": "61/75 CONFIRMED\n0 FINALIZED • 2 DRAFT\n12 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal run 17.14 LOLOS\n61 Desember sama CONFIRMED"
+      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 21.15 LOLOS\n61 Desember sama CONFIRMED"
     },
     {
       "isi": "75 kapal terpublish\nWorking 18.30\nYOR 54,25% • dwelling 3,45\nOrganisasi + salinan terpublish",
@@ -59,9 +59,9 @@
     "kosong": 12,
     "total": 75
   },
-  "ringkasan": "75 kapal • Working TANTO AMAN B3 • YOR 54,25%",
+  "ringkasan": "75 kapal • TOS menunggu Chrome laptop • snapshot 18.30",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 26 Desember 2026 • 19.51 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 26 Desember 2026 • 21.15 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-26T19:51:06+08:00",
@@ -70,7 +70,7 @@
     "daily_meeting_cek": "2026-12-26T09:02:00+08:00",
     "manning_cek": "2026-12-26T17:15:00+08:00",
     "manning_masuk": "2026-12-26T13:58:00+08:00",
-    "rbm_cek": "2026-12-26T19:51:06+08:00",
+    "rbm_cek": "2026-12-26T21:15:36+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
     "tos_snapshot": "2026-12-26T18:30:00+08:00",
     "website_live": "2026-12-26T19:51:06+08:00"
