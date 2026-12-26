@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-26T11:17:43+08:00",
+  "diperbarui_pada": "2026-12-26T13:21:38+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -15,10 +15,10 @@
       "sumber": "Manning kiriman Rendy 00.24 WITA\nDrive tepat 1 MD5 sama\nFlatten + JPG selesai"
     },
     {
-      "isi": "Sore 25 Des update 16.01\nBOR 25/12 85% • 26/12 88%\nArmada 18.00 • Tanto 26/12.00\nDrive tepat 1",
+      "isi": "Siang revisi 26 Des update 12.21\nBOR label 26/12 76% • 27/12 90%\nTANTO 12.00 • SAMPIT 18.00\nSABANG 22.00 • Drive tepat 1",
       "nama": "BA MAP",
       "status": "hijau",
-      "sumber": "BA MAP kiriman Rendy 19.32 WITA\nDrive tepat 1 tanpa dobel\nInfografis selesai QA visual"
+      "sumber": "BA MAP kiriman Rendy, Drive 12.27 WITA\nCek dobel 13.18 LOLOS tanpa dobel\nARMADA B1 ETD 16.44"
     },
     {
       "isi": "26 Des rapat 10.00 selesai\nPeserta Group A\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -30,7 +30,7 @@
       "isi": "61/73 CONFIRMED\n0 FINALIZED • 2 DRAFT\n10 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 11.17 LOLOS\n61 Desember sama CONFIRMED"
+      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 13.18 LOLOS\n61 Desember sama CONFIRMED"
     },
     {
       "isi": "73 kapal terpublish\nWorking 09.17\nYOR 54,63% • dwelling 3,43\nOrganisasi + salinan terpublish",
@@ -61,16 +61,16 @@
   },
   "ringkasan": "73 kapal • Working ARMADA SENADA + MERATUS CILEGON • TANTO AMAN Ready B3 • YOR 54,63%",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 26 Desember 2026 • 11.17 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 26 Desember 2026 • 13.21 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-26T09:26:00+08:00",
-    "ba_map_cek": "2026-12-25T19:32:00+08:00",
-    "ba_map_update": "2026-12-25T16:01:00+08:00",
+    "ba_map_cek": "2026-12-26T13:18:09+08:00",
+    "ba_map_update": "2026-12-26T12:21:00+08:00",
     "daily_meeting_cek": "2026-12-26T09:02:00+08:00",
     "manning_cek": "2026-12-26T00:26:00+08:00",
     "manning_masuk": "2026-12-26T00:24:00+08:00",
-    "rbm_cek": "2026-12-26T11:17:43+08:00",
+    "rbm_cek": "2026-12-26T13:18:09+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
     "tos_snapshot": "2026-12-26T09:17:00+08:00",
     "website_live": "2026-12-26T09:26:00+08:00"
