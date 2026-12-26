@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-26T09:17:00+08:00",
+  "diperbarui_pada": "2026-12-26T09:26:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "73 kapal • 37.785 box\n45.071 TEU\nDERYA MAS departed 04.07\nWorking snapshot 05.22",
+      "isi": "73 kapal • 37.785 box\n45.071 TEU\nTidak ada departed baru\nWorking snapshot 09.17",
       "nama": "TOS",
       "status": "hijau",
-      "sumber": "TOS cloud 05.15–05.30 WITA\nARMADA BSH GBP TOS 32,808\nCILEGON 30,147\nYOR 57,25% • dwelling 3,44"
+      "sumber": "TOS cloud 09.14–09.21 WITA\nARMADA BSH GBP TOS 32,294\nCILEGON 29,450 • TANTO Ready 1,553\nYOR 54,63% • dwelling 3,43"
     },
     {
       "isi": "Group A Shift 1 Kedua\n26 Des 08.00–16.00 • 83 personel\nDrive tepat 1 • HT 22 tidak dobel\nKonfirmasi planner ada",
@@ -33,16 +33,16 @@
       "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 09.17 LOLOS\n61 Desember sama CONFIRMED"
     },
     {
-      "isi": "73 kapal terpublish\nWorking 05.22 live salinan\nYOR 57,25% • dwelling 3,44\nOrganisasi terpublish",
+      "isi": "73 kapal terpublish\nWorking 09.17\nYOR 54,63% • dwelling 3,43\nOrganisasi + salinan terpublish",
       "nama": "Website",
       "status": "hijau",
-      "sumber": "Publish org 3d8e5a6 + mrendy 20ab909\nLive mrendy terverifikasi\nWorking 05.22/YOR 57,25%"
+      "sumber": "Publish org f38a93c + mrendy cd7b487\nCache v240\nVerifikasi live run ini"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C/G/O harian lengkap\nDaily Meeting 26 Des\nSemua percobaan pertama"
+      "sumber": "C/G/O harian lengkap\nRun TOS 26 Des 09.14\nSemua percobaan pertama"
     },
     {
       "isi": "Hanya perubahan material\ndikabari segera",
@@ -59,12 +59,12 @@
     "kosong": 10,
     "total": 73
   },
-  "ringkasan": "73 kapal • Working ARMADA SENADA + MERATUS CILEGON • YOR 57,25% • DERYA MAS departed 04.07",
+  "ringkasan": "73 kapal • Working ARMADA SENADA + MERATUS CILEGON • TANTO AMAN Ready B3 • YOR 54,63%",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 26 Desember 2026 • 09.17 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 26 Desember 2026 • 09.26 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
-    "asisten_cek": "2026-12-26T09:02:00+08:00",
+    "asisten_cek": "2026-12-26T09:26:00+08:00",
     "ba_map_cek": "2026-12-25T19:32:00+08:00",
     "ba_map_update": "2026-12-25T16:01:00+08:00",
     "daily_meeting_cek": "2026-12-26T09:02:00+08:00",
@@ -72,7 +72,7 @@
     "manning_masuk": "2026-12-26T00:24:00+08:00",
     "rbm_cek": "2026-12-26T09:17:00+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
-    "tos_snapshot": "2026-12-26T05:22:00+08:00",
-    "website_live": "2026-12-26T07:05:00+08:00"
+    "tos_snapshot": "2026-12-26T09:17:00+08:00",
+    "website_live": "2026-12-26T09:26:00+08:00"
   }
 }
