@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-26T14:23:51+08:00",
+  "diperbarui_pada": "2026-12-26T14:21:49+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "74 kapal • 38.377 box\n45.746 TEU\nMERATUS CILEGON departed\nATD 10.00 • snapshot 13.21",
+      "isi": "74 kapal • 38.377 box\n45.746 TEU\nCILEGON departed 10.00\nWorking snapshot 13.21",
       "nama": "TOS",
       "status": "hijau",
-      "sumber": "Run TOS 13.14 • B2 LD sisa 59\nBSH GBP TOS 32,748 • ETD 16.44\nYOR 53,00% • dwelling 3,44"
+      "sumber": "TOS cloud 13.17–13.35 WITA\nARMADA BSH GBP TOS 32,748\nTANTO Ready GBP kosong\nYOR 53,00% • dwelling 3,44"
     },
     {
       "isi": "Group B Shift 2 Kedua\n83 personel • 16.00–24.00\nDrive tepat 1 • tidak dobel",
@@ -15,10 +15,10 @@
       "sumber": "Masuk Drive 13.58 WITA\nShip Rahmadi • Yard Ibnu Sura H\nHSSE Agus Waluyo • HT 22 unik"
     },
     {
-      "isi": "Siang revisi update 12.21\nTANTO 12.00 • SAMPIT 18.00\nSABANG 22.00 • Drive tepat 1",
+      "isi": "Siang revisi 26 Des update 12.21\nBOR 25/12 84% • 26/12 76%\nArmada ETD 16.44 • Sampit 18.00\nDrive tepat 1 revisi",
       "nama": "BA MAP",
       "status": "hijau",
-      "sumber": "BOR label 26/12 76% • 27/12 90%\nARMADA B2 ETD 16.44\nTANTO B3 ATB 12.44 ETD 27/12 10.48"
+      "sumber": "BA MAP_261226_siang_rev.pdf\nDrive 12.27 WITA\nICON CORINTUS ETB 31 Des 12.00"
     },
     {
       "isi": "26 Des rapat 10.00 selesai\nPeserta Group A\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -30,19 +30,19 @@
       "isi": "61/74 CONFIRMED\n0 FINALIZED • 2 DRAFT\n11 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nTotal rekap 74 kapal run TOS 13.14\n61 CONFIRMED sama ekspor"
+      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal run 13.14 LOLOS\n61 Desember sama CONFIRMED"
     },
     {
-      "isi": "74 kapal run TOS 13.14\nWorking snapshot 13.21\nYOR 53,00% • dwelling 3,44",
+      "isi": "74 kapal terpublish\nWorking 13.21\nYOR 53,00% • dwelling 3,44\nOrganisasi + salinan terpublish",
       "nama": "Website",
       "status": "hijau",
-      "sumber": "YOR 13.22 • dwelling 13.25 WITA\nPublish repo folder status-kerjaan"
+      "sumber": "Publish org 4622f41 + mrendy befe60d\nCache v243\nLive dua salinan terverifikasi"
     },
     {
-      "isi": "KIRA — Muse Spark 1.3\nHarian: Sonnet 5.6/Helium/Sol\nAudit: Opus 5.6/Carbon/Astra",
+      "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C Claude • G Gemini • O GPT\nRun TOS 26 Des 13.14 WITA"
+      "sumber": "C/G/O harian lengkap\nRun TOS 26 Des 13.14\nSemua percobaan pertama"
     },
     {
       "isi": "Hanya perubahan material\ndikabari segera",
@@ -59,20 +59,20 @@
     "kosong": 11,
     "total": 74
   },
-  "ringkasan": "74 kapal • ARMADA B2 • YOR 53,00%",
+  "ringkasan": "74 kapal • Working ARMADA SENADA • TANTO AMAN Ready B3 • YOR 53,00%",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 26 Desember 2026 • 14.23 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 26 Desember 2026 • 14.21 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
-    "asisten_cek": "2026-12-26T09:26:00+08:00",
-    "ba_map_cek": "2026-12-26T13:18:09+08:00",
+    "asisten_cek": "2026-12-26T14:20:00+08:00",
+    "ba_map_cek": "2026-12-26T13:18:00+08:00",
     "ba_map_update": "2026-12-26T12:21:00+08:00",
     "daily_meeting_cek": "2026-12-26T09:02:00+08:00",
     "manning_cek": "2026-12-26T14:23:51+08:00",
     "manning_masuk": "2026-12-26T13:58:00+08:00",
-    "rbm_cek": "2026-12-26T13:18:09+08:00",
+    "rbm_cek": "2026-12-26T13:20:00+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
     "tos_snapshot": "2026-12-26T13:21:00+08:00",
-    "website_live": "2026-12-26T14:19:25+08:00"
+    "website_live": "2026-12-26T14:15:00+08:00"
   }
 }
