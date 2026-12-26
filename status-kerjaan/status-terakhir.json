@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-26T09:26:00+08:00",
+  "diperbarui_pada": "2026-12-26T11:17:43+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -30,7 +30,7 @@
       "isi": "61/73 CONFIRMED\n0 FINALIZED • 2 DRAFT\n10 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 09.17 LOLOS\n61 Desember sama CONFIRMED"
+      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 11.17 LOLOS\n61 Desember sama CONFIRMED"
     },
     {
       "isi": "73 kapal terpublish\nWorking 09.17\nYOR 54,63% • dwelling 3,43\nOrganisasi + salinan terpublish",
@@ -61,7 +61,7 @@
   },
   "ringkasan": "73 kapal • Working ARMADA SENADA + MERATUS CILEGON • TANTO AMAN Ready B3 • YOR 54,63%",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 26 Desember 2026 • 09.26 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 26 Desember 2026 • 11.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-26T09:26:00+08:00",
@@ -70,7 +70,7 @@
     "daily_meeting_cek": "2026-12-26T09:02:00+08:00",
     "manning_cek": "2026-12-26T00:26:00+08:00",
     "manning_masuk": "2026-12-26T00:24:00+08:00",
-    "rbm_cek": "2026-12-26T09:17:00+08:00",
+    "rbm_cek": "2026-12-26T11:17:43+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
     "tos_snapshot": "2026-12-26T09:17:00+08:00",
     "website_live": "2026-12-26T09:26:00+08:00"
