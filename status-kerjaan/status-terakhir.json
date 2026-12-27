@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-27T11:18:06.453252+08:00",
+  "diperbarui_pada": "2026-12-27T13:18:30.316534+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -30,7 +30,7 @@
       "isi": "61/76 CONFIRMED\n0 FINALIZED • 2 DRAFT\n13 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 27 Des 11.17 LOLOS\n61 Desember sama CONFIRMED"
+      "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nCek lokal 27 Des 13.17 LOLOS\n61 Desember sama CONFIRMED"
     },
     {
       "isi": "76 kapal • Working 09.19\nYOR 57,50% • dwelling 3,45\nPublish v249 terverifikasi\nLive dicek terbatas",
@@ -61,7 +61,7 @@
   },
   "ringkasan": "76 kapal • 2 Working • TANTO AMAN departed 08.00",
   "ringkasan_status": "kuning",
-  "subjudul": "Minggu, 27 Desember 2026 • 11.18 WITA • TPK Banjarmasin",
+  "subjudul": "Minggu, 27 Desember 2026 • 13.18 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-26T19:51:06+08:00",
@@ -70,7 +70,7 @@
     "daily_meeting_cek": "2026-12-27T09:05:00+08:00",
     "manning_cek": "2026-12-27T09:03:00+08:00",
     "manning_masuk": "2026-12-26T13:58:00+08:00",
-    "rbm_cek": "2026-12-27T11:17:28+08:00",
+    "rbm_cek": "2026-12-27T13:17:25+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
     "tos_snapshot": "2026-12-27T09:19:00+08:00",
     "website_live": "2026-12-27T09:51:00+08:00"
