@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-27T13:37:33.511875+08:00",
+  "diperbarui_pada": "2026-12-27T14:28:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -9,10 +9,10 @@
       "sumber": "SAMPIT BSH GBP TOS 39,140\nLD sisa 76\nYOR 55,20% • dwelling 3,45 hari"
     },
     {
-      "isi": "Shift rapat 27 Des 08.00–16.00\nbelum ada di Drive\nTerbaru Group B Shift 2 Kedua\n26 Des 16.00–24.00",
+      "isi": "Group A Shift 2 Pertama\n27 Des 16.00–24.00\n83 personel • HT 23 tidak dobel\nHSSE Suprapto",
       "nama": "Manning",
-      "status": "kuning",
-      "sumber": "Cek Drive 27 Des 09.03 WITA\n72 file, tidak dobel\nPeserta belum terkonfirmasi"
+      "status": "hijau",
+      "sumber": "File Rendy 27 Des\nDrive tepat 1, MD5 sama\n73 file, tidak dobel"
     },
     {
       "isi": "Pagi 27 Des update 10.38\nBOR 27/12 88%\nSABANG ETD 12.22\nBRANTAS ETB 12.00",
@@ -42,7 +42,7 @@
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C/G/O harian lengkap\nDaily Meeting 27 Des\nSemua percobaan pertama"
+      "sumber": "C/G/O harian lengkap\nManning 27 Des Shift 2\nSemua percobaan pertama"
     },
     {
       "isi": "Hanya perubahan material\ndikabari segera",
@@ -61,15 +61,15 @@
   },
   "ringkasan": "77 kapal • 1 Working • SABANG departed 12.07",
   "ringkasan_status": "kuning",
-  "subjudul": "Minggu, 27 Desember 2026 • 13.37 WITA • TPK Banjarmasin",
+  "subjudul": "Minggu, 27 Desember 2026 • 14.28 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-26T19:51:06+08:00",
     "ba_map_cek": "2026-12-27T10:48:59.661473+08:00",
     "ba_map_update": "2026-12-27T10:38:00+08:00",
     "daily_meeting_cek": "2026-12-27T09:05:00+08:00",
-    "manning_cek": "2026-12-27T09:03:00+08:00",
-    "manning_masuk": "2026-12-26T13:58:00+08:00",
+    "manning_cek": "2026-12-27T14:28:00+08:00",
+    "manning_masuk": "2026-12-27T14:28:00+08:00",
     "rbm_cek": "2026-12-27T13:37:33.511875+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
     "tos_snapshot": "2026-12-27T13:28:00+08:00",
