@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-27T21:57:00+08:00",
+  "diperbarui_pada": "2026-12-28T06:43:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "78 kapal • 40.439 box\n48.156 TEU\n2 kapal Working\nSnapshot TOS cloud 21.15",
+      "isi": "78 kapal • 40.439 box\n48.156 TEU\n2 kapal Working\nSnapshot TOS cloud 01.18",
       "nama": "TOS",
       "status": "hijau",
-      "sumber": "SAMARINDA B2 GBP 32,953\nBRANTAS B3 GBP 32,976\nYOR 56,82% • dwelling 3,46 hari"
+      "sumber": "SAMARINDA B2 GBP 38,880\nBRANTAS B3 GBP 35,713\nYOR 57,85% • dwelling 3,46 hari"
     },
     {
       "isi": "Group B Shift 3 Pertama\n28 Des 00.00–08.00\n81 personel • HT 21 tidak dobel\nHSSE Agus Waluyo",
@@ -18,7 +18,7 @@
       "isi": "Pagi 27 Des update 10.38\nBOR 27/12 88%\nSABANG ETD 12.22\nEdisi sore belum ada di Drive",
       "nama": "BA MAP",
       "status": "kuning",
-      "sumber": "BA_MAP_271226_pagi.pdf\nDrive tepat 1, MD5 sama\nCek 21.17 umur 10,7 jam"
+      "sumber": "BA_MAP_271226_pagi.pdf\nDrive tepat 1\nCek 01.15 umur 14,6 jam"
     },
     {
       "isi": "27 Des rapat 10.00 dibuat\nPeserta belum terkonfirmasi\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -33,10 +33,10 @@
       "sumber": "Ekspor PRAYA PC Rendy 25 Des 15.56\nSAMPIT belum masuk RBM\n61 Desember sama CONFIRMED"
     },
     {
-      "isi": "78 kapal • Working 21.15\nYOR 56,82% • dwelling 3,46\nPublish v258 run 21.14\nLive propagasi_pending",
+      "isi": "78 kapal • Working 01.18\nYOR 57,85% • dwelling 3,46\nPublish v259 run 01.14\nLive cek terbatas",
       "nama": "Website",
       "status": "hijau",
-      "sumber": "Run TOS 27 Des 21.14 WITA\nRepo remote terverifikasi\nBOR 47,3%"
+      "sumber": "Run TOS 28 Des 01.14 WITA\nRepo remote terverifikasi\nBOR 47,3%"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
@@ -61,18 +61,18 @@
   },
   "ringkasan": "78 kapal • 2 Working • SAMARINDA B2, BRANTAS B3",
   "ringkasan_status": "kuning",
-  "subjudul": "Minggu, 27 Desember 2026 • 21.57 WITA • TPK Banjarmasin",
+  "subjudul": "Senin, 28 Desember 2026 • 06.43 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-26T19:51:06+08:00",
-    "ba_map_cek": "2026-12-27T10:48:59.661473+08:00",
+    "ba_map_cek": "2026-12-28T01:15:00+08:00",
     "ba_map_update": "2026-12-27T10:38:00+08:00",
     "daily_meeting_cek": "2026-12-27T09:05:00+08:00",
     "manning_cek": "2026-12-27T21:21:00+08:00",
     "manning_masuk": "2026-12-27T21:21:00+08:00",
-    "rbm_cek": "2026-12-27T21:17:00+08:00",
+    "rbm_cek": "2026-12-28T01:15:00+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
-    "tos_snapshot": "2026-12-27T21:15:00+08:00",
-    "website_live": "2026-12-27T21:53:00+08:00"
+    "tos_snapshot": "2026-12-28T01:18:00+08:00",
+    "website_live": "2026-12-28T06:43:00+08:00"
   }
 }
