@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-27T09:51:00+08:00",
+  "diperbarui_pada": "2026-12-27T10:48:59.661473+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -15,10 +15,10 @@
       "sumber": "Cek Drive 27 Des 09.03 WITA\n72 file, tidak dobel\nPeserta belum terkonfirmasi"
     },
     {
-      "isi": "Siang revisi 26 Des update 12.21\nBOR 27/12 90%\nSABANG ETD 09.31\nBRANTAS ETB 12.00",
+      "isi": "Pagi 27 Des update 10.38\nBOR 27/12 88%\nSABANG ETD 12.22\nBRANTAS ETB 12.00",
       "nama": "BA MAP",
-      "status": "kuning",
-      "sumber": "BA_MAP_261226_siang_rev.pdf\nDrive tepat 1 revisi\nEdisi sore belum ada di Drive"
+      "status": "hijau",
+      "sumber": "BA_MAP_271226_pagi.pdf\nDrive tepat 1, MD5 sama\nDaily Report BOR 49%"
     },
     {
       "isi": "27 Des rapat 10.00 dibuat\nPeserta belum terkonfirmasi\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -61,12 +61,12 @@
   },
   "ringkasan": "76 kapal • 2 Working • TANTO AMAN departed 08.00",
   "ringkasan_status": "kuning",
-  "subjudul": "Minggu, 27 Desember 2026 • 09.51 WITA • TPK Banjarmasin",
+  "subjudul": "Minggu, 27 Desember 2026 • 10.48 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-26T19:51:06+08:00",
-    "ba_map_cek": "2026-12-27T09:03:00+08:00",
-    "ba_map_update": "2026-12-26T12:21:00+08:00",
+    "ba_map_cek": "2026-12-27T10:48:59.661473+08:00",
+    "ba_map_update": "2026-12-27T10:38:00+08:00",
     "daily_meeting_cek": "2026-12-27T09:05:00+08:00",
     "manning_cek": "2026-12-27T09:03:00+08:00",
     "manning_masuk": "2026-12-26T13:58:00+08:00",
