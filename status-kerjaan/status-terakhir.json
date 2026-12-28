@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-28T21:23:00+08:00",
+  "diperbarui_pada": "2026-12-29T05:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "80 kapal • 41.390 box\n49.222 TEU\nFLAMINGGO B1 sisa DS133\nRUMI B3 sisa DS409",
+      "isi": "80 kapal • 41.390 box\n49.222 TEU\nLogin terkunci 05.15\nSnapshot terakhir 21.19",
       "nama": "TOS",
-      "status": "hijau",
-      "sumber": "TOS cloud 21.19 WITA\nBSH GBP 26,011 / 22,156\nLUMOSO B4 belum departed"
+      "status": "merah",
+      "sumber": "TOS cloud 29 Des 05.15 WITA\nWrong Password over Valid Retry Count\nTanpa retry, tanpa pindah jalur"
     },
     {
       "isi": "Group B Shift 3 Kedua\n29 Des 00.00–08.00\n81 personel • HT 19 tidak dobel\nHSSE Agus Waluyo",
@@ -45,10 +45,10 @@
       "sumber": "C/G/O harian dicek run 21.14\nSemua merespons bila lolos"
     },
     {
-      "isi": "LUMOSO belum departed\nETD TOS 29 Des 03.37\nBA MAP sore ETD 19.01",
+      "isi": "Akun TOS terkunci\nLUMOSO departed belum terverifikasi\nFLAMINGGO + RUMI snapshot 21.19",
       "nama": "Peringatan",
-      "status": "kuning",
-      "sumber": "TOS cloud 21.16 WITA\nRekap tetap 80 kapal"
+      "status": "merah",
+      "sumber": "Perlu Rendy buka kunci /\nperbarui kredensial TOS\nsatu langkah di Secure Vault"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -59,9 +59,9 @@
     "kosong": 17,
     "total": 80
   },
-  "ringkasan": "80 kapal • FLAMINGGO + RUMI Working • LUMOSO belum departed",
-  "ringkasan_status": "kuning",
-  "subjudul": "Senin, 28 Desember 2026 • 21.23 WITA • TPK Banjarmasin",
+  "ringkasan": "80 kapal • TOS terkunci 05.15 • snapshot terakhir 28 Des 21.19",
+  "ringkasan_status": "merah",
+  "subjudul": "Selasa, 29 Desember 2026 • 05.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-28T08:36:00+08:00",
     "asisten_cek": "2026-12-28T17:36:00+08:00",
