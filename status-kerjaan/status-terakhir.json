@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-28T10:52:00+08:00",
+  "diperbarui_pada": "2026-12-28T11:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -61,7 +61,7 @@
   },
   "ringkasan": "80 kapal rekap • SAMARINDA + BRANTAS departed • LUMOSO B4 Working",
   "ringkasan_status": "kuning",
-  "subjudul": "Senin, 28 Desember 2026 • 10.52 WITA • TPK Banjarmasin",
+  "subjudul": "Senin, 28 Desember 2026 • 11.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-28T08:36:00+08:00",
     "asisten_cek": "2026-12-28T10:52:00+08:00",
@@ -70,10 +70,10 @@
     "daily_meeting_cek": "2026-12-28T09:02:00+08:00",
     "manning_cek": "2026-12-28T06:44:00+08:00",
     "manning_masuk": "2026-12-28T06:44:00+08:00",
-    "rbm_cek": "2026-12-28T10:52:00+08:00",
+    "rbm_cek": "2026-12-28T11:17:00+08:00",
     "rbm_monitoring": "2026-12-28T10:51:00+08:00",
+    "tos_cek": "2026-12-28T09:50:00+08:00",
     "tos_snapshot": "2026-12-28T09:19:00+08:00",
-    "website_live": "2026-12-28T09:18:00+08:00",
-    "tos_cek": "2026-12-28T09:50:00+08:00"
+    "website_live": "2026-12-28T09:18:00+08:00"
   }
 }
