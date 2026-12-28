@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-28T07:48:00+08:00",
+  "diperbarui_pada": "2026-12-28T09:02:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -21,10 +21,10 @@
       "sumber": "BA_MAP_271226_pagi.pdf\nDrive tepat 1\nAlarm 07.18 umur 20,7 jam"
     },
     {
-      "isi": "27 Des rapat 10.00 dibuat\nPeserta belum terkonfirmasi\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
+      "isi": "28 Des rapat 10.00 dibuat\nPeserta Manning D Shift 1\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
       "nama": "Daily Meeting",
-      "status": "kuning",
-      "sumber": "Dibuat 09.03 WITA\nManning shift rapat belum ada\nPDF 4 halaman QA visual lolos"
+      "status": "hijau",
+      "sumber": "Dibuat 09.02 WITA\nBA MAP pagi 27 update 10.38\nPDF 4 halaman QA visual lolos"
     },
     {
       "isi": "61/79 CONFIRMED\n0 FINALIZED • 2 DRAFT\n16 kosong menunggu billing",
@@ -61,13 +61,13 @@
   },
   "ringkasan": "79 kapal rekap • SAMARINDA departed 07.15 • BRANTAS B3 + LUMOSO B4 Working",
   "ringkasan_status": "kuning",
-  "subjudul": "Senin, 28 Desember 2026 • 07.48 WITA • TPK Banjarmasin",
+  "subjudul": "Senin, 28 Desember 2026 • 09.02 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-23T16:15:00+08:00",
     "asisten_cek": "2026-12-26T19:51:06+08:00",
     "ba_map_cek": "2026-12-28T06:45:00+08:00",
     "ba_map_update": "2026-12-27T10:38:00+08:00",
-    "daily_meeting_cek": "2026-12-27T09:05:00+08:00",
+    "daily_meeting_cek": "2026-12-28T09:02:00+08:00",
     "manning_cek": "2026-12-28T06:44:00+08:00",
     "manning_masuk": "2026-12-28T06:44:00+08:00",
     "rbm_cek": "2026-12-28T07:18:00+08:00",
