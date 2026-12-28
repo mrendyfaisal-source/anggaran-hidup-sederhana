@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-28T10:51:00+08:00",
+  "diperbarui_pada": "2026-12-28T10:52:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -30,7 +30,7 @@
       "isi": "61/80 CONFIRMED\n0 FINALIZED • 2 DRAFT\n17 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Tabel PRAYA Rendy 28 Des 10.49\nParsial 55/80, status 55/55 cocok\nEkspor Desember 61 = CONFIRMED"
+      "sumber": "Tabel PRAYA Rendy 28 Des 10.49–10.51\nLengkap 128 baris, rekap 63/63 cocok\nEkspor Desember 61 = CONFIRMED"
     },
     {
       "isi": "80 kapal • LUMOSO B4 Working\nYOR 57,01% • dwelling 3,51\nBSH GBP TOS 18,975 (09.19)",
@@ -42,7 +42,7 @@
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C/G/O harian lengkap\nManning D Shift 1 28 Des\nSemua percobaan pertama"
+      "sumber": "C/G/O harian lengkap\nCocok tabel PRAYA 128 baris\nSemua percobaan pertama"
     },
     {
       "isi": "Hanya perubahan material\ndikabari segera",
@@ -61,17 +61,17 @@
   },
   "ringkasan": "80 kapal rekap • SAMARINDA + BRANTAS departed • LUMOSO B4 Working",
   "ringkasan_status": "kuning",
-  "subjudul": "Senin, 28 Desember 2026 • 10.51 WITA • TPK Banjarmasin",
+  "subjudul": "Senin, 28 Desember 2026 • 10.52 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-28T08:36:00+08:00",
-    "asisten_cek": "2026-12-26T19:51:06+08:00",
+    "asisten_cek": "2026-12-28T10:52:00+08:00",
     "ba_map_cek": "2026-12-28T10:05:00+08:00",
     "ba_map_update": "2026-12-28T09:45:00+08:00",
     "daily_meeting_cek": "2026-12-28T09:02:00+08:00",
     "manning_cek": "2026-12-28T06:44:00+08:00",
     "manning_masuk": "2026-12-28T06:44:00+08:00",
-    "rbm_cek": "2026-12-28T10:49:00+08:00",
-    "rbm_monitoring": "2026-12-28T10:49:00+08:00",
+    "rbm_cek": "2026-12-28T10:52:00+08:00",
+    "rbm_monitoring": "2026-12-28T10:51:00+08:00",
     "tos_snapshot": "2026-12-28T09:19:00+08:00",
     "website_live": "2026-12-28T09:18:00+08:00",
     "tos_cek": "2026-12-28T09:50:00+08:00"
