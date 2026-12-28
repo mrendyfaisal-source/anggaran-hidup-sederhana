@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-28T09:32:00+08:00",
+  "diperbarui_pada": "2026-12-28T09:50:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "80 kapal • 41.390 box\n49.222 TEU\nSAMARINDA 07.15 • BRANTAS 09.00\nLUMOSO B4 Working DS sisa 54",
+      "isi": "80 kapal • 41.390 box\n49.222 TEU\nSAMARINDA 07.15 • BRANTAS 09.00\nLUMOSO B4 Working BSH 18,975",
       "nama": "TOS",
       "status": "kuning",
-      "sumber": "Snapshot TOS 09.27 WITA\nYOR 57,00% • dwelling 3,46 hari\nBSH SAM 28,306 • BRA 32,291"
+      "sumber": "Snapshot TOS 09.19-09.35 WITA\nYOR 57,01% • dwelling 3,51 hari\nBSH LUMOSO 18,975 • SAM 28,306 • BRA 32,291"
     },
     {
       "isi": "Group D Shift 1 Kedua\n28 Des 08.00–16.00\n75 personel • HT06 dobel\nHSSE Andi Yulianto",
@@ -33,7 +33,7 @@
       "sumber": "Ekspor PRAYA 25 Des 15.56\nCek lokal lolos, ekspor 61\nSAMARINDA+BRANTAS kosong billing"
     },
     {
-      "isi": "80 kapal • LUMOSO B4 Working\nYOR 57,00% • alat 46 ready 08.36\nPublish 09.32, live dicek",
+      "isi": "80 kapal • LUMOSO B4 Working\nYOR 57,01% • dwelling 3,51\nBSH GBP TOS 18,975 (09.19)",
       "nama": "Website",
       "status": "kuning",
       "sumber": "Website direksi update 09.32 WITA\nBOR 47,3%"
@@ -61,7 +61,7 @@
   },
   "ringkasan": "80 kapal rekap • SAMARINDA + BRANTAS departed • LUMOSO B4 Working",
   "ringkasan_status": "kuning",
-  "subjudul": "Senin, 28 Desember 2026 • 09.32 WITA • TPK Banjarmasin",
+  "subjudul": "Senin, 28 Desember 2026 • 09.50 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-28T08:36:00+08:00",
     "asisten_cek": "2026-12-26T19:51:06+08:00",
@@ -72,8 +72,8 @@
     "manning_masuk": "2026-12-28T06:44:00+08:00",
     "rbm_cek": "2026-12-28T09:17:27+08:00",
     "rbm_monitoring": "2026-12-24T16:59:00+08:00",
-    "tos_snapshot": "2026-12-28T09:27:00+08:00",
+    "tos_snapshot": "2026-12-28T09:19:00+08:00",
     "website_live": "2026-12-28T09:18:00+08:00",
-    "tos_cek": "2026-12-28T09:32:00+08:00"
+    "tos_cek": "2026-12-28T09:50:00+08:00"
   }
 }
