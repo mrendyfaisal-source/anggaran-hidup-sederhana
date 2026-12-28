@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-28T14:27:00+08:00",
+  "diperbarui_pada": "2026-12-28T15:19:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
       "isi": "80 kapal • 41.390 box\n49.222 TEU\nLUMOSO B4 DS0 • LD27\nBSH 18,975 (09.19)",
       "nama": "TOS",
-      "status": "kuning",
-      "sumber": "TOS laptop 13.32-13.42 WITA\nGBP tampil 0 tidak dipakai\nYOR 57,01% • dwelling 3,51"
+      "status": "merah",
+      "sumber": "TOS laptop 13.32-13.42 WITA\nAlarm 15.17: snapshot 09.19 umur 6,0 jam\nLewat batas 5 jam • YOR 57,01% • dwelling 3,51"
     },
     {
       "isi": "Group A Shift 2 Kedua\n28 Des 16.00–24.00\n83 personel • HT dobel 8 B2/B3\nHSSE Suprapto",
@@ -18,7 +18,7 @@
       "isi": "Siang revisi 28 Des update 14.02\nLUMOSO B4 ETD 19.01\nAntrian FLAMINGGO • RUMI\nTANTO SEHAT 29/12.00",
       "nama": "BA MAP",
       "status": "hijau",
-      "sumber": "BA_MAP_281226_siang_rev.pdf\nDrive tepat 1, MD5 sama\nDiproses 14.27 WITA"
+      "sumber": "BA_MAP_281226_siang_rev.pdf\nDrive tepat 1, MD5 sama\nDiproses 14.27 • cek dobel 15.17 lolos (54 file)"
     },
     {
       "isi": "28 Des rapat 10.00 dibuat\nPeserta Manning D Shift 1\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -30,7 +30,7 @@
       "isi": "61/80 CONFIRMED\n0 FINALIZED • 2 DRAFT\n17 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Tabel PRAYA Rendy 28 Des 10.49–10.51\nLengkap 128 baris, rekap 63/63 cocok\nEkspor Desember 61 = CONFIRMED"
+      "sumber": "Tabel PRAYA Rendy 28 Des 10.49–10.51\nLengkap 128 baris, rekap 63/63 cocok\nEkspor Desember 61 = CONFIRMED • cek 15.17 lolos"
     },
     {
       "isi": "80 kapal • LUMOSO B4 Working\nYOR 57,01% • dwelling 3,51\nBSH GBP TOS 18,975 (09.19)",
@@ -45,10 +45,10 @@
       "sumber": "C/G/O harian lengkap\nAudit TOS laptop 13.42 WITA\nSemua merespons"
     },
     {
-      "isi": "Hanya perubahan material\ndikabari segera",
+      "isi": "Alarm TOS basi 15.17 WITA\nSnapshot 09.19 lewat batas 5 jam",
       "nama": "Peringatan",
-      "status": "hijau",
-      "sumber": "Aturan skill\nRutin Kerja KIRA"
+      "status": "merah",
+      "sumber": "Cek lokal alarm_data_basi\nCek dobel + RBM lolos"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -59,9 +59,9 @@
     "kosong": 17,
     "total": 80
   },
-  "ringkasan": "80 kapal • LUMOSO B4 sisa DS0/LD27 • TOS laptop terbaca",
-  "ringkasan_status": "kuning",
-  "subjudul": "Senin, 28 Desember 2026 • 14.27 WITA • TPK Banjarmasin",
+  "ringkasan": "80 kapal • LUMOSO B4 sisa DS0/LD27 • alarm snapshot TOS basi",
+  "ringkasan_status": "merah",
+  "subjudul": "Senin, 28 Desember 2026 • 15.19 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-28T08:36:00+08:00",
     "asisten_cek": "2026-12-28T13:42:00+08:00",
