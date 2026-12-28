@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-28T14:08:00+08:00",
+  "diperbarui_pada": "2026-12-28T14:27:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -15,10 +15,10 @@
       "sumber": "File Rendy 28 Des 14.05\nDrive tepat 1, MD5 sama\n76 file, tidak dobel"
     },
     {
-      "isi": "Siang 28 Des update 12.25\nLUMOSO B4 ETD 19.01 RAWAN\nAntrian FLAMINGGO • RUMI\nTANTO SEHAT 29/12.00",
+      "isi": "Siang revisi 28 Des update 14.02\nLUMOSO B4 ETD 19.01\nAntrian FLAMINGGO • RUMI\nTANTO SEHAT 29/12.00",
       "nama": "BA MAP",
       "status": "hijau",
-      "sumber": "BA_MAP_281226_siang.pdf\nDrive tepat 1, MD5 sama\nDiproses 12.48 WITA"
+      "sumber": "BA_MAP_281226_siang_rev.pdf\nDrive tepat 1, MD5 sama\nDiproses 14.27 WITA"
     },
     {
       "isi": "28 Des rapat 10.00 dibuat\nPeserta Manning D Shift 1\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -61,12 +61,12 @@
   },
   "ringkasan": "80 kapal • LUMOSO B4 sisa DS0/LD27 • TOS laptop terbaca",
   "ringkasan_status": "kuning",
-  "subjudul": "Senin, 28 Desember 2026 • 14.08 WITA • TPK Banjarmasin",
+  "subjudul": "Senin, 28 Desember 2026 • 14.27 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-28T08:36:00+08:00",
     "asisten_cek": "2026-12-28T13:42:00+08:00",
-    "ba_map_cek": "2026-12-28T12:48:00+08:00",
-    "ba_map_update": "2026-12-28T12:25:00+08:00",
+    "ba_map_cek": "2026-12-28T14:27:00+08:00",
+    "ba_map_update": "2026-12-28T14:02:00+08:00",
     "daily_meeting_cek": "2026-12-28T09:02:00+08:00",
     "manning_cek": "2026-12-28T14:08:00+08:00",
     "manning_masuk": "2026-12-28T14:05:00+08:00",
