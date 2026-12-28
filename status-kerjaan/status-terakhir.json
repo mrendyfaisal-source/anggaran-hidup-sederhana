@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-28T13:42:00+08:00",
+  "diperbarui_pada": "2026-12-28T14:08:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -9,10 +9,10 @@
       "sumber": "TOS laptop 13.32-13.42 WITA\nGBP tampil 0 tidak dipakai\nYOR 57,01% • dwelling 3,51"
     },
     {
-      "isi": "Group D Shift 1 Kedua\n28 Des 08.00–16.00\n75 personel • HT06 dobel\nHSSE Andi Yulianto",
+      "isi": "Group A Shift 2 Kedua\n28 Des 16.00–24.00\n83 personel • HT dobel 8 B2/B3\nHSSE Suprapto",
       "nama": "Manning",
       "status": "hijau",
-      "sumber": "File Rendy 28 Des\nDrive tepat 1, MD5 sama\n75 file, tidak dobel"
+      "sumber": "File Rendy 28 Des 14.05\nDrive tepat 1, MD5 sama\n76 file, tidak dobel"
     },
     {
       "isi": "Siang 28 Des update 12.25\nLUMOSO B4 ETD 19.01 RAWAN\nAntrian FLAMINGGO • RUMI\nTANTO SEHAT 29/12.00",
@@ -61,15 +61,15 @@
   },
   "ringkasan": "80 kapal • LUMOSO B4 sisa DS0/LD27 • TOS laptop terbaca",
   "ringkasan_status": "kuning",
-  "subjudul": "Senin, 28 Desember 2026 • 13.42 WITA • TPK Banjarmasin",
+  "subjudul": "Senin, 28 Desember 2026 • 14.08 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-28T08:36:00+08:00",
     "asisten_cek": "2026-12-28T13:42:00+08:00",
     "ba_map_cek": "2026-12-28T12:48:00+08:00",
     "ba_map_update": "2026-12-28T12:25:00+08:00",
     "daily_meeting_cek": "2026-12-28T09:02:00+08:00",
-    "manning_cek": "2026-12-28T06:44:00+08:00",
-    "manning_masuk": "2026-12-28T06:44:00+08:00",
+    "manning_cek": "2026-12-28T14:08:00+08:00",
+    "manning_masuk": "2026-12-28T14:05:00+08:00",
     "rbm_cek": "2026-12-28T11:17:00+08:00",
     "rbm_monitoring": "2026-12-28T10:51:00+08:00",
     "tos_cek": "2026-12-28T13:42:00+08:00",
