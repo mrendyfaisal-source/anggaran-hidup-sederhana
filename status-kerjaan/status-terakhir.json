@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-29T13:24:00+08:00",
+  "diperbarui_pada": "2026-12-29T14:40:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -9,10 +9,10 @@
       "sumber": "TOS cloud 29 Des 13.15–13.26 WITA\nDrive 82/82/82 tanpa dobel\nYOR 53,80% snapshot 13.23"
     },
     {
-      "isi": "Group C Shift 1 Pertama\n29 Des 08.00–16.00\n81 personel • HT 23 tidak dobel\nShip Radillah • Yard Kuswari",
+      "isi": "Group A Shift 2 Pertama\n29 Des 16.00–24.00\n83 personel • HT 22 tidak dobel\nShip Dwiki • Yard Thesar",
       "nama": "Manning",
       "status": "hijau",
-      "sumber": "File Rendy 29 Des 06.42\nDrive tepat 1, MD5 sama\nCek dobel 13.17 Manning 78 lolos"
+      "sumber": "File Rendy 29 Des 14.38 WITA\nDrive tepat 1, MD5 sama\nCek dobel 14.39 Manning 79 lolos"
     },
     {
       "isi": "Pagi 29 Des update 08.58\nFLAMINGGO B1 ETD 12.35\nRUMI B3 ETD 22.35\nAntrian TANTO • INTAN DAYA 88",
@@ -61,15 +61,15 @@
   },
   "ringkasan": "82 kapal • FLAMINGGO departed 11.35 • RUMI Working BSH 37,545",
   "ringkasan_status": "hijau",
-  "subjudul": "Selasa, 29 Desember 2026 • 13.24 WITA • TPK Banjarmasin",
+  "subjudul": "Selasa, 29 Desember 2026 • 14.40 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-29T12:05:00+08:00",
     "asisten_cek": "2026-12-28T17:36:00+08:00",
     "ba_map_cek": "2026-12-29T09:10:00+08:00",
     "ba_map_update": "2026-12-29T08:58:00+08:00",
     "daily_meeting_cek": "2026-12-29T09:10:00+08:00",
-    "manning_cek": "2026-12-29T13:17:00+08:00",
-    "manning_masuk": "2026-12-29T06:42:00+08:00",
+    "manning_cek": "2026-12-29T14:40:00+08:00",
+    "manning_masuk": "2026-12-29T14:38:00+08:00",
     "rbm_cek": "2026-12-29T13:17:00+08:00",
     "rbm_monitoring": "2026-12-28T10:51:00+08:00",
     "tos_cek": "2026-12-29T13:24:00+08:00",
