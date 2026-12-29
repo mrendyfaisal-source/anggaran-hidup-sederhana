@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-29T09:10:00+08:00",
+  "diperbarui_pada": "2026-12-29T09:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -12,13 +12,13 @@
       "isi": "Group C Shift 1 Pertama\n29 Des 08.00–16.00\n81 personel • HT 23 tidak dobel\nShip Radillah • Yard Kuswari",
       "nama": "Manning",
       "status": "hijau",
-      "sumber": "File Rendy 29 Des 06.42\nDrive tepat 1, MD5 sama\nCek dobel 07.19 Manning 78 lolos"
+      "sumber": "File Rendy 29 Des 06.42\nDrive tepat 1, MD5 sama\nCek dobel 09.17 Manning 78 lolos"
     },
     {
       "isi": "Pagi 29 Des update 08.58\nFLAMINGGO B1 ETD 12.35\nRUMI B3 ETD 22.35\nAntrian TANTO • INTAN DAYA 88",
       "nama": "BA MAP",
       "status": "hijau",
-      "sumber": "BA_MAP_291226_pagi.pdf\nDrive tepat 1, MD5 sama\nCek dobel 09.09 lolos (56 file)"
+      "sumber": "BA_MAP_291226_pagi.pdf\nDrive tepat 1, MD5 sama\nCek dobel 09.17 lolos (56 file)"
     },
     {
       "isi": "29 Des rapat 10.00 revisi BA pagi\nPeserta Manning C Shift 1\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -30,13 +30,13 @@
       "isi": "61/81 CONFIRMED\n0 FINALIZED • 2 DRAFT\n18 kosong menunggu billing",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Tabel PRAYA Rendy 28 Des 10.49–10.51\nLengkap 128 baris, rekap 63/63 cocok\nEkspor Desember 61 = CONFIRMED • cek 07.19 lolos"
+      "sumber": "Tabel PRAYA Rendy 28 Des 10.49–10.51\nLengkap 128 baris, rekap 63/63 cocok\nEkspor Desember 61 = CONFIRMED • cek 09.17 lolos"
     },
     {
       "isi": "81 kapal • 2 Working\nYOR 57,32% • dwelling 3,52\ngate In12,47 Out32,14",
       "nama": "Website",
       "status": "kuning",
-      "sumber": "Sinkron Drive 29 Des pagi\nLive sesudah TOS belum terkonfirmasi\nAlarm 07.19 merah"
+      "sumber": "Sinkron Drive 29 Des pagi\nLive sesudah TOS belum terkonfirmasi\nAlarm 09.17 merah"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nHarian: C Claude Sonnet 5.6\nG Gemini 4 Helium • O GPT-6.2 Sol\nAudit: C Claude Opus 5.6\nG Gemini 4 Carbon • O GPT-6.3 Astra",
@@ -61,16 +61,16 @@
   },
   "ringkasan": "81 kapal • LUMOSO masuk • TOS laptop login",
   "ringkasan_status": "kuning",
-  "subjudul": "Selasa, 29 Desember 2026 • 09.10 WITA • TPK Banjarmasin",
+  "subjudul": "Selasa, 29 Desember 2026 • 09.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-28T08:36:00+08:00",
     "asisten_cek": "2026-12-28T17:36:00+08:00",
     "ba_map_cek": "2026-12-29T09:10:00+08:00",
     "ba_map_update": "2026-12-29T08:58:00+08:00",
     "daily_meeting_cek": "2026-12-29T09:10:00+08:00",
-    "manning_cek": "2026-12-29T07:19:00+08:00",
+    "manning_cek": "2026-12-29T09:17:00+08:00",
     "manning_masuk": "2026-12-29T06:42:00+08:00",
-    "rbm_cek": "2026-12-29T07:19:00+08:00",
+    "rbm_cek": "2026-12-29T09:17:00+08:00",
     "rbm_monitoring": "2026-12-28T10:51:00+08:00",
     "tos_cek": "2026-12-29T05:47:00+08:00",
     "tos_snapshot": "2026-12-29T05:47:00+08:00",
