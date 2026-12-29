@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-29T07:19:00+08:00",
+  "diperbarui_pada": "2026-12-29T09:10:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -15,16 +15,16 @@
       "sumber": "File Rendy 29 Des 06.42\nDrive tepat 1, MD5 sama\nCek dobel 07.19 Manning 78 lolos"
     },
     {
-      "isi": "Sore 28 Des update 17.05\nFLAMINGGO B1 ATB 16.51\nLUMOSO B4 ETD 19.01\nAntrian RUMI • TANTO SEHAT",
+      "isi": "Pagi 29 Des update 08.58\nFLAMINGGO B1 ETD 12.35\nRUMI B3 ETD 22.35\nAntrian TANTO • INTAN DAYA 88",
       "nama": "BA MAP",
       "status": "hijau",
-      "sumber": "BA_MAP_281226_sore.pdf\nDrive tepat 1, MD5 sama\nCek dobel 07.19 lolos (55 file)"
+      "sumber": "BA_MAP_291226_pagi.pdf\nDrive tepat 1, MD5 sama\nCek dobel 09.09 lolos (56 file)"
     },
     {
-      "isi": "28 Des rapat 10.00 dibuat\nPeserta Manning D Shift 1\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
+      "isi": "29 Des rapat 10.00 revisi BA pagi\nPeserta Manning C Shift 1\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
       "nama": "Daily Meeting",
       "status": "hijau",
-      "sumber": "Dibuat 09.02 WITA\nBA MAP pagi 27 update 10.38\nPDF 4 halaman QA visual lolos"
+      "sumber": "Revisi 09.10 WITA\nBA MAP pagi 29 update 08.58\nPDF 4 halaman QA visual lolos"
     },
     {
       "isi": "61/81 CONFIRMED\n0 FINALIZED • 2 DRAFT\n18 kosong menunggu billing",
@@ -61,13 +61,13 @@
   },
   "ringkasan": "81 kapal • LUMOSO masuk • TOS laptop login",
   "ringkasan_status": "kuning",
-  "subjudul": "Selasa, 29 Desember 2026 • 07.19 WITA • TPK Banjarmasin",
+  "subjudul": "Selasa, 29 Desember 2026 • 09.10 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-28T08:36:00+08:00",
     "asisten_cek": "2026-12-28T17:36:00+08:00",
-    "ba_map_cek": "2026-12-29T07:19:00+08:00",
-    "ba_map_update": "2026-12-28T17:05:00+08:00",
-    "daily_meeting_cek": "2026-12-28T09:02:00+08:00",
+    "ba_map_cek": "2026-12-29T09:10:00+08:00",
+    "ba_map_update": "2026-12-29T08:58:00+08:00",
+    "daily_meeting_cek": "2026-12-29T09:10:00+08:00",
     "manning_cek": "2026-12-29T07:19:00+08:00",
     "manning_masuk": "2026-12-29T06:42:00+08:00",
     "rbm_cek": "2026-12-29T07:19:00+08:00",
