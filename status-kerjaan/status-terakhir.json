@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-29T19:49:00+08:00",
+  "diperbarui_pada": "2026-12-29T21:19:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -27,10 +27,10 @@
       "sumber": "Revisi 09.10 WITA\nBA MAP pagi 29 update 08.58\nPDF 4 halaman QA visual lolos"
     },
     {
-      "isi": "64/82 CONFIRMED\n18 FINALIZED • 0 DRAFT\n0 kosong",
+      "isi": "64/82 CONFIRMED\n18 FINALIZED • 0 DRAFT\n0 kosong • ekspor Des 61",
       "nama": "RBM / Nota",
-      "status": "hijau",
-      "sumber": "Monitoring RBM Rendy 29 Des sore\n148 baris, basis 82 kapal\nProduksi OneDrive diperbarui"
+      "status": "kuning",
+      "sumber": "Monitoring RBM Rendy 29 Des sore\nCek lokal 21.17 WITA: 3 CONFIRMED\nbelum masuk file ekspor lokal"
     },
     {
       "isi": "82 kapal • 2 Working\nYOR 53,88% • dwelling 3,52\ngate In12,47 Out32,14",
@@ -59,9 +59,9 @@
     "kosong": 0,
     "total": 82
   },
-  "ringkasan": "82 kapal • RUMI sisa LD 62 • TANTO SEHAT B4 Working",
-  "ringkasan_status": "hijau",
-  "subjudul": "Selasa, 29 Desember 2026 • 19.49 WITA • TPK Banjarmasin",
+  "ringkasan": "82 kapal • RBM ekspor 61/64 CONFIRMED",
+  "ringkasan_status": "kuning",
+  "subjudul": "Selasa, 29 Desember 2026 • 21.19 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-29T16:22:00+08:00",
     "asisten_cek": "2026-12-28T17:36:00+08:00",
@@ -70,7 +70,7 @@
     "daily_meeting_cek": "2026-12-29T09:10:00+08:00",
     "manning_cek": "2026-12-29T14:40:00+08:00",
     "manning_masuk": "2026-12-29T14:38:00+08:00",
-    "rbm_cek": "2026-12-29T19:49:00+08:00",
+    "rbm_cek": "2026-12-29T21:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
     "tos_cek": "2026-12-29T17:26:00+08:00",
     "tos_snapshot": "2026-12-29T17:26:00+08:00",
