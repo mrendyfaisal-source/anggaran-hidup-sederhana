@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-29T17:10:00+08:00",
+  "diperbarui_pada": "2026-12-29T17:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -12,7 +12,7 @@
       "isi": "Group A Shift 2 Pertama\n29 Des 16.00–24.00\n83 personel • HT 22 tidak dobel\nShip Dwiki • Yard Thesar",
       "nama": "Manning",
       "status": "hijau",
-      "sumber": "File Rendy 29 Des 14.38 WITA\nDrive tepat 1, MD5 sama\nCek dobel 15.17 Manning 79 lolos"
+      "sumber": "File Rendy 29 Des 14.38 WITA\nDrive tepat 1, MD5 sama\nCek dobel 17.17 Manning 79 lolos"
     },
     {
       "isi": "Sore 29 Des update/log 16.49\nRUMI B3 ETD 21.33\nTANTO SEHAT B4 ETD 30/20.17\nAntrian INTAN DAYA 88 ETB 18.00",
@@ -61,7 +61,7 @@
   },
   "ringkasan": "82 kapal • RUMI ETD 21.33 • TANTO SEHAT B4",
   "ringkasan_status": "hijau",
-  "subjudul": "Selasa, 29 Desember 2026 • 17.10 WITA • TPK Banjarmasin",
+  "subjudul": "Selasa, 29 Desember 2026 • 17.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-29T16:22:00+08:00",
     "asisten_cek": "2026-12-28T17:36:00+08:00",
@@ -70,7 +70,7 @@
     "daily_meeting_cek": "2026-12-29T09:10:00+08:00",
     "manning_cek": "2026-12-29T14:40:00+08:00",
     "manning_masuk": "2026-12-29T14:38:00+08:00",
-    "rbm_cek": "2026-12-29T15:17:00+08:00",
+    "rbm_cek": "2026-12-29T17:17:00+08:00",
     "rbm_monitoring": "2026-12-28T10:51:00+08:00",
     "tos_cek": "2026-12-29T13:24:00+08:00",
     "tos_snapshot": "2026-12-29T13:24:00+08:00",
