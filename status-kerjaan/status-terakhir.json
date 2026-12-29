@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-29T14:40:00+08:00",
+  "diperbarui_pada": "2026-12-29T15:19:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -12,13 +12,13 @@
       "isi": "Group A Shift 2 Pertama\n29 Des 16.00–24.00\n83 personel • HT 22 tidak dobel\nShip Dwiki • Yard Thesar",
       "nama": "Manning",
       "status": "hijau",
-      "sumber": "File Rendy 29 Des 14.38 WITA\nDrive tepat 1, MD5 sama\nCek dobel 14.39 Manning 79 lolos"
+      "sumber": "File Rendy 29 Des 14.38 WITA\nDrive tepat 1, MD5 sama\nCek dobel 15.17 Manning 79 lolos"
     },
     {
-      "isi": "Pagi 29 Des update 08.58\nFLAMINGGO B1 ETD 12.35\nRUMI B3 ETD 22.35\nAntrian TANTO • INTAN DAYA 88",
+      "isi": "Siang 29 Des update/log 11.58\nRUMI B3 ETD 19.02\nTANTO SEHAT B4 ETB 13.00\nAntrian INTAN DAYA 88 B1 ETB 18.00",
       "nama": "BA MAP",
       "status": "hijau",
-      "sumber": "BA_MAP_291226_pagi.pdf\nDrive tepat 1, MD5 sama\nCek dobel 13.17 lolos (56 file)"
+      "sumber": "BA_MAP_291226_SIANG.pdf\nDrive tepat 1, MD5 sama\nCek dobel 15.17 lolos (57 file)"
     },
     {
       "isi": "29 Des rapat 10.00 revisi BA pagi\nPeserta Manning C Shift 1\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -45,10 +45,10 @@
       "sumber": "C/G/O harian dicek run 21.14\nSemua merespons bila lolos"
     },
     {
-      "isi": "RUMI B2 TOS (BA MAP B3)\nETD TOS 18.00 (BA MAP 22.35)\nTANTO SEHAT masih Ready",
+      "isi": "RUMI B2 TOS (BA MAP B3)\nETD TOS 18.00 (BA MAP siang 19.02)\nTANTO SEHAT ETB B4 13.00 BA MAP\nTOS 13.24 masih Ready",
       "nama": "Peringatan",
       "status": "kuning",
-      "sumber": "Snapshot TOS 29 Des 13.24 WITA\nBA MAP pagi update 08.58\nAlat 12.05 Ready45 Catatan6 Breakdown3"
+      "sumber": "Snapshot TOS 29 Des 13.24 WITA\nBA MAP siang update/log 11.58\nAlat 12.05 Ready45 Catatan6 Breakdown3"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -61,16 +61,16 @@
   },
   "ringkasan": "82 kapal • FLAMINGGO departed 11.35 • RUMI Working BSH 37,545",
   "ringkasan_status": "hijau",
-  "subjudul": "Selasa, 29 Desember 2026 • 14.40 WITA • TPK Banjarmasin",
+  "subjudul": "Selasa, 29 Desember 2026 • 15.19 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-29T12:05:00+08:00",
     "asisten_cek": "2026-12-28T17:36:00+08:00",
-    "ba_map_cek": "2026-12-29T09:10:00+08:00",
-    "ba_map_update": "2026-12-29T08:58:00+08:00",
+    "ba_map_cek": "2026-12-29T15:19:00+08:00",
+    "ba_map_update": "2026-12-29T11:58:00+08:00",
     "daily_meeting_cek": "2026-12-29T09:10:00+08:00",
     "manning_cek": "2026-12-29T14:40:00+08:00",
     "manning_masuk": "2026-12-29T14:38:00+08:00",
-    "rbm_cek": "2026-12-29T13:17:00+08:00",
+    "rbm_cek": "2026-12-29T15:17:00+08:00",
     "rbm_monitoring": "2026-12-28T10:51:00+08:00",
     "tos_cek": "2026-12-29T13:24:00+08:00",
     "tos_snapshot": "2026-12-29T13:24:00+08:00",
