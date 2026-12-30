@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-30T09:17:00+08:00",
+  "diperbarui_pada": "2026-12-30T09:44:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "83 kapal • 43.237 box\n51.465 TEU • data 01.34\nINTAN DAYA 88 B1\nTANTO SEHAT B4 sisa LD 211",
+      "isi": "84 kapal • 43.906 box\n52.330 TEU • data 09.32\nINTAN DAYA 88 B1 selesai kerja 08.59\nMERATUS PEMATANGSIANTAR B3",
       "nama": "TOS",
-      "status": "merah",
-      "sumber": "TOS cloud 05.14–05.15 sesi kosong\nautofill user salah, STOP tanpa submit\nSnapshot 01.34 umur 7,7 jam cek 09.17"
+      "status": "hijau",
+      "sumber": "TOS cloud sesi aktif 09.15–09.32\nTANTO SEHAT departed 09.20 BSH 33,092\nYOR 53,97% pukul 09.21"
     },
     {
       "isi": "Group C Shift 1 Kedua\n30 Des 08–16 • 81 personel\nShip Radillah\nYard Kuswandi Ari Perdana",
@@ -27,28 +27,28 @@
       "sumber": "BA MAP sore 29 update 16.49\nTOS 01.34 • alat 07.55 Ready47\nPDF 3 halaman QA visual lolos"
     },
     {
-      "isi": "64 CONFIRMED • 18 FINALIZED\n0 DRAFT • 1 kosong (SPIL RUMI)\nTotal 83 kapal",
+      "isi": "64 CONFIRMED • 18 FINALIZED\n0 DRAFT • 2 kosong\nSPIL RUMI + TANTO SEHAT\nTotal 84 kapal",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Cek lokal 09.17, hitungan sama\nEkspor Desember 61 dari 64 CONFIRMED\nPRAYA tidak dibuka run ini"
+      "sumber": "Data sore 29 Des, belum ada RBM baru\nPRAYA tidak dibuka run ini"
     },
     {
-      "isi": "83 kapal • 2 Working\nYOR 55,31% • dwelling 3,52\ngate In12,47 Out32,14",
+      "isi": "84 kapal • 2 Working\nYOR 53,97% • dwelling 3,52*\ngate In12,47 Out32,14*",
       "nama": "Website",
       "status": "kuning",
-      "sumber": "Data TOS terakhir 30 Des 01.34 WITA\nTidak diubah run 05.14"
+      "sumber": "*baseline, tidak terbaca run ini\nPublish website run ini berjalan"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nC Sonnet 5.6 • G Helium\nO GPT-6.2 Sol\nAudit Opus 5.6/Carbon/Astra",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C/G/O audit dicek run 05.14\nSemua merespons"
+      "sumber": "C/G/O harian dicek run 09.14\nSemua merespons"
     },
     {
-      "isi": "TOS belum terbaca, snapshot 01.34\nSTOP tanpa submit 05.15\nArahan Rendy 06.53: betulkan user TOS,\nlogin sekali run TOS berikut",
+      "isi": "Cooldown TOS s.d. 09.44\nBlok YOR terpadat belum\nterverifikasi ulang\nDS MERATUS belum pasti",
       "nama": "Peringatan",
-      "status": "merah",
-      "sumber": "Alarm 09.17: TOS merah, BA MAP kuning\nAlat 29 Des 22.07 Ready48 Catatan4 Breakdown2"
+      "status": "kuning",
+      "sumber": "Alat 07.55 Ready47 Catatan5\nBreakdown2 • BA MAP pagi belum masuk"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -56,12 +56,12 @@
     "confirmed": 64,
     "draft": 0,
     "finalized": 18,
-    "kosong": 1,
-    "total": 83
+    "kosong": 2,
+    "total": 84
   },
-  "ringkasan": "TOS belum terbaca sejak 01.34 • 83 kapal",
-  "ringkasan_status": "merah",
-  "subjudul": "Rabu, 30 Desember 2026 • 09.17 WITA • TPK Banjarmasin",
+  "ringkasan": "84 kapal • TANTO SEHAT departed 09.20",
+  "ringkasan_status": "kuning",
+  "subjudul": "Rabu, 30 Desember 2026 • 09.44 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T05:15:00+08:00",
@@ -70,9 +70,9 @@
     "daily_meeting_cek": "2026-12-30T09:02:00+08:00",
     "manning_cek": "2026-12-30T09:17:00+08:00",
     "manning_masuk": "2026-12-30T01:57:00+08:00",
-    "rbm_cek": "2026-12-30T09:17:00+08:00",
+    "rbm_cek": "2026-12-30T09:44:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
-    "tos_cek": "2026-12-30T05:15:00+08:00",
+    "tos_cek": "2026-12-30T09:32:00+08:00",
     "tos_snapshot": "2026-12-30T01:34:00+08:00",
     "website_live": "2026-12-30T01:34:00+08:00"
   }
