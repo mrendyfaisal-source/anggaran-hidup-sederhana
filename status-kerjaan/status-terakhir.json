@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-30T13:35:00+08:00",
+  "diperbarui_pada": "2026-12-30T14:15:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -9,10 +9,10 @@
       "sumber": "Snapshot TOS 13.25–13.29\nINTAN DAYA 88 masih Working B1\nETD TOS 15.10"
     },
     {
-      "isi": "Group C Shift 1 Kedua\n30 Des 08–16 • 81 personel\nShip Radillah\nYard Kuswandi Ari Perdana",
+      "isi": "Shift 2 Kedua 30 Des 16–24\n83 personel • HT 23 tidak dobel\nShip Dwiki Bani Aris Munandar\nYard Thesar Raywulan",
       "nama": "Manning",
-      "status": "kuning",
-      "sumber": "Alarm 13.17 umur file 11,3 jam\nEdisi shift berjalan benar\nMenunggu edisi shift 16.00"
+      "status": "hijau",
+      "sumber": "Drive tepat 1 file tanpa dobel\nNama file Group D, isi Group A\nHSSE Andi • First Aid Dedi"
     },
     {
       "isi": "Pagi 30 Des update 09.49\nPULAU LAYANG B1 ETB 14.00\nINTAN DAYA 4 B4 ETB 20.00\nICON CORINTUS B3 ETB 31/02.00",
@@ -61,15 +61,15 @@
   },
   "ringkasan": "84 kapal • 44.053 box • 52.490 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "merah",
-  "subjudul": "Rabu, 30 Desember 2026 • 13.20 WITA • TPK Banjarmasin",
+  "subjudul": "Rabu, 30 Desember 2026 • 14.15 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
     "ba_map_cek": "2026-12-30T11:17:00+08:00",
     "ba_map_update": "2026-12-30T09:49:00+08:00",
     "daily_meeting_cek": "2026-12-30T11:17:00+08:00",
-    "manning_cek": "2026-12-30T13:17:00+08:00",
-    "manning_masuk": "2026-12-30T01:57:00+08:00",
+    "manning_cek": "2026-12-30T14:15:00+08:00",
+    "manning_masuk": "2026-12-30T14:15:00+08:00",
     "rbm_cek": "2026-12-30T11:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
     "tos_cek": "2026-12-30T09:32:00+08:00",
