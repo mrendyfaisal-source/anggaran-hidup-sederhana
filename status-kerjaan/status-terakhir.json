@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-31T05:27:00+08:00",
+  "diperbarui_pada": "2026-12-31T07:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -11,14 +11,14 @@
     {
       "isi": "Shift 2 Kedua 30 Des 16–24\n83 personel • HT 23 tidak dobel\nShip Dwiki Bani Aris Munandar\nYard Thesar Raywulan",
       "nama": "Manning",
-      "status": "hijau",
-      "sumber": "Drive tepat 1 file tanpa dobel\nEdisi terakhir 30 Des, belum baru\nHSSE Andi • First Aid Dedi"
+      "status": "kuning",
+      "sumber": "Drive tepat 1 file tanpa dobel\nEdisi 31 Des belum masuk\nCek lokal 07.17 WITA"
     },
     {
       "isi": "Sore 30 Des update 16.11\nMERATUS B3 ETD 23.45 malam ini\nPULAU LAYANG B1 ETB 16.12\nINTAN DAYA 4 B4 ETB 19.00",
       "nama": "BA MAP",
-      "status": "hijau",
-      "sumber": "Drive tepat 1 file tanpa dobel\nBA_MAP_301226_sore.pdf\nBelum ada edisi 31 Des di Drive"
+      "status": "kuning",
+      "sumber": "Drive tepat 1 file tanpa dobel\nBA_MAP_301226_sore.pdf\nEdisi 31 Des belum masuk"
     },
     {
       "isi": "30 Des rapat 10.00\nPeserta Manning C Shift 1 Kedua\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -35,8 +35,8 @@
     {
       "isi": "86 kapal • 45.029 box\n53.562 TEU • Working 3\nRKAP 101,63% • YOR 55,31%\ndwelling 3,56 • gate 12,47/32,14*",
       "nama": "Website",
-      "status": "kuning",
-      "sumber": "Staging diperbarui snapshot 05.23\nLive propagasi_pending\n*gate baseline 1–28 Des"
+      "status": "merah",
+      "sumber": "Staging snapshot TOS 05.23\nLive belum ikut snapshot itu\n*gate baseline 1–28 Des"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • G Gemini 4 Carbon\nO GPT-6.3 Astra\nMode audit berempat hemat",
@@ -60,8 +60,8 @@
     "total": 86
   },
   "ringkasan": "86 kapal • 45.029 box • 53.562 TEU (UC gabung bongkar+muat)",
-  "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 31 Desember 2026 • 05.27 WITA • TPK Banjarmasin",
+  "ringkasan_status": "merah",
+  "subjudul": "Kamis, 31 Desember 2026 • 07.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
