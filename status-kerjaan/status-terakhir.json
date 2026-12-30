@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-30T10:35:00+08:00",
+  "diperbarui_pada": "2026-12-30T11:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -12,7 +12,7 @@
       "isi": "Group C Shift 1 Kedua\n30 Des 08–16 • 81 personel\nShip Radillah\nYard Kuswandi Ari Perdana",
       "nama": "Manning",
       "status": "hijau",
-      "sumber": "HSSE kosong • First Aid Surya\nDrive dicek 09.17, tanpa dobel"
+      "sumber": "HSSE kosong • First Aid Surya\nDrive dicek 11.17, tanpa dobel"
     },
     {
       "isi": "Pagi 30 Des update 09.49\nPULAU LAYANG B1 ETB 14.00\nINTAN DAYA 4 B4 ETB 20.00\nICON CORINTUS B3 ETB 31/02.00",
@@ -30,19 +30,19 @@
       "isi": "72 CONFIRMED • 10 FINALIZED\n0 DRAFT • 2 kosong\nSPIL RUMI + TANTO SEHAT\nTotal 84 kapal",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "RBM baru 30 Des dari Rendy\nQty RBM termasuk UC"
+      "sumber": "RBM baru 30 Des • Qty termasuk UC\nEkspor lokal 61/72, file 24 Des"
     },
     {
       "isi": "84 kapal • 44.053 box\n52.490 TEU • 2 Working\nYOR 53,97% • dwelling 3,52*\ngate In12,47 Out32,14*",
       "nama": "Website",
       "status": "kuning",
-      "sumber": "*baseline, tidak terbaca run ini\nTotal UC gabung disamakan 10.35"
+      "sumber": "Live dicek 11.19, sinkron 10.35\n*YOR/dwelling/gate baseline lama"
     },
     {
-      "isi": "KIRA — Muse Spark 1.3\nC Sonnet 5.6 • G Helium\nO GPT-6.2 Sol\nAudit Opus 5.6/Carbon/Astra",
+      "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • G Carbon\nO GPT-6.3 Astra\nMode audit berempat",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C/G/O harian dicek run 09.14\nSemua merespons"
+      "sumber": "C/G/O audit dicek 11.18\nSemua merespons"
     },
     {
       "isi": "Jeda B1 1j34 • B3 1j15\nBSH GBP TOS INTAN/MERATUS\nbelum terbaca nyata\nHO 31 Des: 5 kapal kategori 3",
@@ -61,19 +61,19 @@
   },
   "ringkasan": "84 kapal • 44.053 box • 52.490 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "kuning",
-  "subjudul": "Rabu, 30 Desember 2026 • 10.35 WITA • TPK Banjarmasin",
+  "subjudul": "Rabu, 30 Desember 2026 • 11.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
-    "asisten_cek": "2026-12-30T05:15:00+08:00",
-    "ba_map_cek": "2026-12-30T10:10:00+08:00",
+    "asisten_cek": "2026-12-30T11:18:00+08:00",
+    "ba_map_cek": "2026-12-30T11:17:00+08:00",
     "ba_map_update": "2026-12-30T09:49:00+08:00",
-    "daily_meeting_cek": "2026-12-30T09:02:00+08:00",
-    "manning_cek": "2026-12-30T09:17:00+08:00",
+    "daily_meeting_cek": "2026-12-30T11:17:00+08:00",
+    "manning_cek": "2026-12-30T11:17:00+08:00",
     "manning_masuk": "2026-12-30T01:57:00+08:00",
-    "rbm_cek": "2026-12-30T10:12:00+08:00",
+    "rbm_cek": "2026-12-30T11:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
     "tos_cek": "2026-12-30T09:32:00+08:00",
-    "tos_snapshot": "2026-12-30T01:34:00+08:00",
-    "website_live": "2026-12-30T01:34:00+08:00"
+    "tos_snapshot": "2026-12-30T09:32:00+08:00",
+    "website_live": "2026-12-30T10:35:00+08:00"
   }
 }
