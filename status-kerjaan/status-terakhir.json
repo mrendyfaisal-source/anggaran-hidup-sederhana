@@ -1,24 +1,24 @@
 {
-  "diperbarui_pada": "2026-12-30T21:17:00+08:00",
+  "diperbarui_pada": "2026-12-31T05:27:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "85 kapal • 44.399 box\n52.853 TEU • UC gabung\nWorking MERATUS B3\nDS selesai 215 • LD sisa 45",
+      "isi": "86 kapal • 45.029 box\n53.562 TEU • UC gabung\nWorking 3 kapal\nPULAU LAYANG B1 • INTAN 4 + ICON B3",
       "nama": "TOS",
       "status": "hijau",
-      "sumber": "TOS cloud 17.15–17.26 WITA\nTidak ada departed baru\nBSH GBP TOS 0 (belum terhitung)"
+      "sumber": "TOS cloud snapshot 05.20–05.23 WITA\nTidak ada departed baru\nSesi aktif, 0 submit login"
     },
     {
       "isi": "Shift 2 Kedua 30 Des 16–24\n83 personel • HT 23 tidak dobel\nShip Dwiki Bani Aris Munandar\nYard Thesar Raywulan",
       "nama": "Manning",
       "status": "hijau",
-      "sumber": "Drive tepat 1 file tanpa dobel\nNama file Group D, isi Group A\nHSSE Andi • First Aid Dedi"
+      "sumber": "Drive tepat 1 file tanpa dobel\nEdisi terakhir 30 Des, belum baru\nHSSE Andi • First Aid Dedi"
     },
     {
       "isi": "Sore 30 Des update 16.11\nMERATUS B3 ETD 23.45 malam ini\nPULAU LAYANG B1 ETB 16.12\nINTAN DAYA 4 B4 ETB 19.00",
       "nama": "BA MAP",
       "status": "hijau",
-      "sumber": "Drive tepat 1 file tanpa dobel\nBA_MAP_301226_sore.pdf\nICON B3 ETB 31/01.00"
+      "sumber": "Drive tepat 1 file tanpa dobel\nBA_MAP_301226_sore.pdf\nBelum ada edisi 31 Des di Drive"
     },
     {
       "isi": "30 Des rapat 10.00\nPeserta Manning C Shift 1 Kedua\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -27,16 +27,16 @@
       "sumber": "BA MAP sore 29 update 16.49\nTOS 01.34 • alat 07.55 Ready47\nPDF 3 halaman QA visual lolos"
     },
     {
-      "isi": "72 CONFIRMED • 10 FINALIZED\n0 DRAFT • 3 kosong\nSPIL RUMI, TANTO SEHAT\nINTAN DAYA 88 • total 85",
+      "isi": "72 CONFIRMED • 10 FINALIZED\n0 DRAFT • 4 kosong\nSPIL RUMI, TANTO SEHAT, INTAN 88\nMERATUS BJ605S • total 86",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Cek RBM 30 Des 21.17 WITA\nEkspor lokal 61/72, file 24 Des"
+      "sumber": "Menunggu billing\nPRAYA tidak dibuka run ini"
     },
     {
-      "isi": "85 kapal • 44.399 box\n52.853 TEU • 1 Working\nRKAP 101,51% • YOR 53,97%\ndwelling 3,52* • gate 12,47/32,14*",
+      "isi": "86 kapal • 45.029 box\n53.562 TEU • Working 3\nRKAP 101,63% • YOR 55,31%\ndwelling 3,56 • gate 12,47/32,14*",
       "nama": "Website",
-      "status": "merah",
-      "sumber": "Live dicek 19.17: total 85 sama\nWorking masih snapshot 14.45\nBelum ikut TOS 17.26"
+      "status": "kuning",
+      "sumber": "Staging diperbarui snapshot 05.23\nLive propagasi_pending\n*gate baseline 1–28 Des"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • G Gemini 4 Carbon\nO GPT-6.3 Astra\nMode audit berempat hemat",
@@ -45,10 +45,10 @@
       "sumber": "G aktif lagi 13.30 WITA\nKonteks G seperlunya"
     },
     {
-      "isi": "YOR 17.26 terbaca 51,84%\nBF3 0/700 tidak wajar\nYOR pagi 53,97% dipertahankan\nATD INTAN 88 TOS 15.04 vs rekap 14.45",
+      "isi": "ATD MERATUS layar TOS 01.05\nacuan Operation Report 01.02\nINTAN 4 + ICON sama-sama B3\nYOR BF3 tidak tampil",
       "nama": "Peringatan",
       "status": "kuning",
-      "sumber": "BF3 pagi 478/538 • BF2 102,38%\nATD tunggu Operation Report\nDwelling/gate baseline 1–28 Des"
+      "sumber": "Selisih dicatat, belum dikoreksi\nBlok terpadat BF2 102,38%\nDwelling 3,56 n=44.972 s.d. 05.25"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -56,24 +56,24 @@
     "confirmed": 72,
     "draft": 0,
     "finalized": 10,
-    "kosong": 3,
-    "total": 85
+    "kosong": 4,
+    "total": 86
   },
-  "ringkasan": "85 kapal • 44.399 box • 52.853 TEU (UC gabung bongkar+muat)",
-  "ringkasan_status": "merah",
-  "subjudul": "Rabu, 30 Desember 2026 • 21.17 WITA • TPK Banjarmasin",
+  "ringkasan": "86 kapal • 45.029 box • 53.562 TEU (UC gabung bongkar+muat)",
+  "ringkasan_status": "kuning",
+  "subjudul": "Kamis, 31 Desember 2026 • 05.27 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
-    "ba_map_cek": "2026-12-30T17:12:00+08:00",
+    "ba_map_cek": "2026-12-31T05:15:00+08:00",
     "ba_map_update": "2026-12-30T16:11:00+08:00",
     "daily_meeting_cek": "2026-12-30T11:17:00+08:00",
-    "manning_cek": "2026-12-30T14:15:00+08:00",
+    "manning_cek": "2026-12-31T05:15:00+08:00",
     "manning_masuk": "2026-12-30T14:15:00+08:00",
-    "rbm_cek": "2026-12-30T21:17:00+08:00",
+    "rbm_cek": "2026-12-31T01:59:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
-    "tos_cek": "2026-12-30T17:26:00+08:00",
-    "tos_snapshot": "2026-12-30T17:26:00+08:00",
+    "tos_cek": "2026-12-31T05:23:00+08:00",
+    "tos_snapshot": "2026-12-31T05:23:00+08:00",
     "website_live": "2026-12-30T14:46:00+08:00"
   }
 }
