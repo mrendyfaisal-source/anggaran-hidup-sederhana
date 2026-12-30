@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-30T13:20:00+08:00",
+  "diperbarui_pada": "2026-12-30T13:35:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "84 kapal • 44.053 box\n52.490 TEU • UC gabung\nLogin cloud tertahan 13.15\nData baru belum terambil",
+      "isi": "84 kapal • 44.053 box\n52.490 TEU • UC gabung\nLogin pulih 13.25\nBelum departed baru",
       "nama": "TOS",
-      "status": "merah",
-      "sumber": "Autofill user salah, 0 submit\nBaseline TOS 09.15–09.32\nINTAN DAYA 88 ATD belum terbukti"
+      "status": "hijau",
+      "sumber": "Snapshot TOS 13.25–13.29\nINTAN DAYA 88 masih Working B1\nETD TOS 15.10"
     },
     {
       "isi": "Group C Shift 1 Kedua\n30 Des 08–16 • 81 personel\nShip Radillah\nYard Kuswandi Ari Perdana",
@@ -39,16 +39,16 @@
       "sumber": "Live dicek 11.19, sinkron 10.35\n*YOR/dwelling/gate baseline lama"
     },
     {
-      "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • O GPT-6.3 Astra\nG stop sementara\nMode audit bertiga",
+      "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • G Gemini 4 Carbon\nO GPT-6.3 Astra\nMode audit berempat hemat",
       "nama": "Asisten",
-      "status": "kuning",
-      "sumber": "Audit run 13.17 WITA\nC dan O merespons\nG stop perintah Rendy 13.21"
+      "status": "hijau",
+      "sumber": "G aktif lagi 13.30 WITA\nKonteks G seperlunya"
     },
     {
-      "isi": "TOS perlu cek sesi laptop\natau pilih entri login benar\nWorking/YOR belum terambil\nHO 31 Des: 5 kapal kategori 3",
+      "isi": "YOR 13.25 terbaca 53,43%\nBF3 0/700 tidak wajar\nYOR pagi 53,97% dipertahankan\nHO 31 Des: 5 kapal kategori 3",
       "nama": "Peringatan",
-      "status": "merah",
-      "sumber": "Run 13.14 WITA, 0 submit\nAlat 07.55 Ready47 Catatan5\nBreakdown2"
+      "status": "kuning",
+      "sumber": "BF3 pagi 478/538\nVerifikasi ulang run berikutnya\nGate 30 Des 653 • 22,31 mnt"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
