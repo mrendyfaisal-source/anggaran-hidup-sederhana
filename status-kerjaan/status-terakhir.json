@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-30T17:12:00+08:00",
+  "diperbarui_pada": "2026-12-30T17:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -30,7 +30,7 @@
       "isi": "72 CONFIRMED • 10 FINALIZED\n0 DRAFT • 3 kosong\nSPIL RUMI, TANTO SEHAT\nINTAN DAYA 88 • total 85",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Cek RBM 30 Des 15.17 WITA\nEkspor lokal 61/72, file 24 Des"
+      "sumber": "Cek RBM 30 Des 17.17 WITA\nEkspor lokal 61/72, file 24 Des"
     },
     {
       "isi": "85 kapal • 44.399 box\n52.853 TEU • 1 Working\nRKAP 101,51% • YOR 53,97%\ndwelling 3,52* • gate 12,47/32,14*",
@@ -61,7 +61,7 @@
   },
   "ringkasan": "85 kapal • 44.399 box • 52.853 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "merah",
-  "subjudul": "Rabu, 30 Desember 2026 • 17.12 WITA • TPK Banjarmasin",
+  "subjudul": "Rabu, 30 Desember 2026 • 17.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
@@ -70,7 +70,7 @@
     "daily_meeting_cek": "2026-12-30T11:17:00+08:00",
     "manning_cek": "2026-12-30T14:15:00+08:00",
     "manning_masuk": "2026-12-30T14:15:00+08:00",
-    "rbm_cek": "2026-12-30T15:17:00+08:00",
+    "rbm_cek": "2026-12-30T17:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
     "tos_cek": "2026-12-30T14:45:00+08:00",
     "tos_snapshot": "2026-12-30T14:45:00+08:00",
