@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-30T10:10:00+08:00",
+  "diperbarui_pada": "2026-12-30T10:12:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -27,10 +27,10 @@
       "sumber": "BA MAP sore 29 update 16.49\nTOS 01.34 • alat 07.55 Ready47\nPDF 3 halaman QA visual lolos"
     },
     {
-      "isi": "64 CONFIRMED • 18 FINALIZED\n0 DRAFT • 2 kosong\nSPIL RUMI + TANTO SEHAT\nTotal 84 kapal",
+      "isi": "72 CONFIRMED • 10 FINALIZED\n0 DRAFT • 2 kosong\nSPIL RUMI + TANTO SEHAT\nTotal 84 kapal",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Data sore 29 Des, belum ada RBM baru\nPRAYA tidak dibuka run ini"
+      "sumber": "RBM baru 30 Des dari Rendy\nQty RBM termasuk UC"
     },
     {
       "isi": "84 kapal • 43.622 box\n52.002 TEU • 2 Working\nYOR 53,97% • dwelling 3,52*\ngate In12,47 Out32,14*",
@@ -53,15 +53,15 @@
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
   "rbm": {
-    "confirmed": 64,
+    "confirmed": 72,
     "draft": 0,
-    "finalized": 18,
+    "finalized": 10,
     "kosong": 2,
     "total": 84
   },
   "ringkasan": "84 kapal • 43.622 box • 52.002 TEU (audit UC)",
   "ringkasan_status": "kuning",
-  "subjudul": "Rabu, 30 Desember 2026 • 10.10 WITA • TPK Banjarmasin",
+  "subjudul": "Rabu, 30 Desember 2026 • 10.12 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T05:15:00+08:00",
@@ -70,7 +70,7 @@
     "daily_meeting_cek": "2026-12-30T09:02:00+08:00",
     "manning_cek": "2026-12-30T09:17:00+08:00",
     "manning_masuk": "2026-12-30T01:57:00+08:00",
-    "rbm_cek": "2026-12-30T09:44:00+08:00",
+    "rbm_cek": "2026-12-30T10:12:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
     "tos_cek": "2026-12-30T09:32:00+08:00",
     "tos_snapshot": "2026-12-30T01:34:00+08:00",
