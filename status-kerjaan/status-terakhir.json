@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-30T15:17:00+08:00",
+  "diperbarui_pada": "2026-12-30T17:05:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -15,10 +15,10 @@
       "sumber": "Drive tepat 1 file tanpa dobel\nNama file Group D, isi Group A\nHSSE Andi • First Aid Dedi"
     },
     {
-      "isi": "Pagi 30 Des update 09.49\nPULAU LAYANG B1 ETB 14.00\nINTAN DAYA 4 B4 ETB 20.00\nICON CORINTUS B3 ETB 31/02.00",
+      "isi": "Sore 30 Des update 16.11\nMERATUS B3 ETD 23.45 malam ini\nPULAU LAYANG B1 ETB 16.12\nINTAN DAYA 4 B4 ETB 20.00",
       "nama": "BA MAP",
       "status": "hijau",
-      "sumber": "Drive tepat 1 file tanpa dobel\nBA_MAP_301226_pagi.pdf • BOR 85%"
+      "sumber": "Drive tepat 1 file tanpa dobel\nBA_MAP_301226_sore.pdf\nICON B3 ETB 31/01.00"
     },
     {
       "isi": "30 Des rapat 10.00\nPeserta Manning C Shift 1 Kedua\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -61,12 +61,12 @@
   },
   "ringkasan": "85 kapal • 44.399 box • 52.853 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "merah",
-  "subjudul": "Rabu, 30 Desember 2026 • 15.17 WITA • TPK Banjarmasin",
+  "subjudul": "Rabu, 30 Desember 2026 • 17.05 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
-    "ba_map_cek": "2026-12-30T11:17:00+08:00",
-    "ba_map_update": "2026-12-30T09:49:00+08:00",
+    "ba_map_cek": "2026-12-30T17:05:00+08:00",
+    "ba_map_update": "2026-12-30T16:11:00+08:00",
     "daily_meeting_cek": "2026-12-30T11:17:00+08:00",
     "manning_cek": "2026-12-30T14:15:00+08:00",
     "manning_masuk": "2026-12-30T14:15:00+08:00",
