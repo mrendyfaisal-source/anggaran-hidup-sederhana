@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-30T09:56:00+08:00",
+  "diperbarui_pada": "2026-12-30T10:10:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -15,10 +15,10 @@
       "sumber": "HSSE kosong • First Aid Surya\nDrive dicek 09.17, tanpa dobel"
     },
     {
-      "isi": "Sore 29 Des update 16.49\nTANTO SEHAT B4 ETD 30/20.17\nAntrian INTAN DAYA 88\nETB 18.00",
+      "isi": "Pagi 30 Des update 09.49\nPULAU LAYANG B1 ETB 14.00\nINTAN DAYA 4 B4 ETB 20.00\nICON CORINTUS B3 ETB 31/02.00",
       "nama": "BA MAP",
       "status": "hijau",
-      "sumber": "Drive dicek 09.17, edisi pagi belum masuk\nBA_MAP_291226_sore.pdf"
+      "sumber": "Drive tepat 1 file tanpa dobel\nBA_MAP_301226_pagi.pdf • BOR 85%"
     },
     {
       "isi": "30 Des rapat 10.00\nPeserta Manning C Shift 1 Kedua\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
@@ -45,10 +45,10 @@
       "sumber": "C/G/O harian dicek run 09.14\nSemua merespons"
     },
     {
-      "isi": "Audit UC: total disamakan\nBlok YOR terpadat belum\nterverifikasi ulang\nDS MERATUS belum pasti",
+      "isi": "Jeda B1 1j34 • B3 1j15\nBSH GBP TOS INTAN/MERATUS\nbelum terbaca nyata\nHO 31 Des: 5 kapal kategori 3",
       "nama": "Peringatan",
       "status": "kuning",
-      "sumber": "Alat 07.55 Ready47 Catatan5\nBreakdown2 • BA MAP pagi belum masuk"
+      "sumber": "Alat 07.55 Ready47 Catatan5\nBreakdown2 • sheet HO diperbarui"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -61,12 +61,12 @@
   },
   "ringkasan": "84 kapal • 43.622 box • 52.002 TEU (audit UC)",
   "ringkasan_status": "kuning",
-  "subjudul": "Rabu, 30 Desember 2026 • 09.56 WITA • TPK Banjarmasin",
+  "subjudul": "Rabu, 30 Desember 2026 • 10.10 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T05:15:00+08:00",
-    "ba_map_cek": "2026-12-30T09:17:00+08:00",
-    "ba_map_update": "2026-12-29T16:49:00+08:00",
+    "ba_map_cek": "2026-12-30T10:10:00+08:00",
+    "ba_map_update": "2026-12-30T09:49:00+08:00",
     "daily_meeting_cek": "2026-12-30T09:02:00+08:00",
     "manning_cek": "2026-12-30T09:17:00+08:00",
     "manning_masuk": "2026-12-30T01:57:00+08:00",
