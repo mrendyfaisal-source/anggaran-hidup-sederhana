@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-30T14:15:00+08:00",
+  "diperbarui_pada": "2026-12-30T14:46:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "84 kapal • 44.053 box\n52.490 TEU • UC gabung\nLogin pulih 13.25\nBelum departed baru",
+      "isi": "85 kapal • 44.399 box\n52.853 TEU • UC gabung\nINTAN DAYA 88 departed 14.45\n346 box / 363 TEU • GBP 17,200",
       "nama": "TOS",
       "status": "hijau",
-      "sumber": "Snapshot TOS 13.25–13.29\nINTAN DAYA 88 masih Working B1\nETD TOS 15.10"
+      "sumber": "ATD 30 Des 14.45 WITA voyage 228\nDS146/147 • LD200/216\nWorking tersisa MERATUS B3"
     },
     {
       "isi": "Shift 2 Kedua 30 Des 16–24\n83 personel • HT 23 tidak dobel\nShip Dwiki Bani Aris Munandar\nYard Thesar Raywulan",
@@ -27,16 +27,16 @@
       "sumber": "BA MAP sore 29 update 16.49\nTOS 01.34 • alat 07.55 Ready47\nPDF 3 halaman QA visual lolos"
     },
     {
-      "isi": "72 CONFIRMED • 10 FINALIZED\n0 DRAFT • 2 kosong\nSPIL RUMI + TANTO SEHAT\nTotal 84 kapal",
+      "isi": "72 CONFIRMED • 10 FINALIZED\n0 DRAFT • 2 kosong\nSPIL RUMI + TANTO SEHAT\nTerdata 84 kapal, ke-85 menyusul",
       "nama": "RBM / Nota",
       "status": "kuning",
       "sumber": "RBM baru 30 Des • Qty termasuk UC\nEkspor lokal 61/72, file 24 Des"
     },
     {
-      "isi": "84 kapal • 44.053 box\n52.490 TEU • 2 Working\nYOR 53,97% • dwelling 3,52*\ngate In12,47 Out32,14*",
+      "isi": "85 kapal • 44.399 box\n52.853 TEU • 1 Working\nRKAP 101,51% • YOR 53,97%\ndwelling 3,52* • gate 12,47/32,14*",
       "nama": "Website",
       "status": "kuning",
-      "sumber": "Live dicek 11.19, sinkron 10.35\n*YOR/dwelling/gate baseline lama"
+      "sumber": "Update kapal 85 INTAN DAYA 88\n*YOR pagi/dwelling/gate baseline"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • G Gemini 4 Carbon\nO GPT-6.3 Astra\nMode audit berempat hemat",
@@ -59,9 +59,9 @@
     "kosong": 2,
     "total": 84
   },
-  "ringkasan": "84 kapal • 44.053 box • 52.490 TEU (UC gabung bongkar+muat)",
+  "ringkasan": "85 kapal • 44.399 box • 52.853 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "merah",
-  "subjudul": "Rabu, 30 Desember 2026 • 14.15 WITA • TPK Banjarmasin",
+  "subjudul": "Rabu, 30 Desember 2026 • 14.45 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
@@ -72,8 +72,8 @@
     "manning_masuk": "2026-12-30T14:15:00+08:00",
     "rbm_cek": "2026-12-30T11:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
-    "tos_cek": "2026-12-30T09:32:00+08:00",
-    "tos_snapshot": "2026-12-30T09:32:00+08:00",
-    "website_live": "2026-12-30T10:35:00+08:00"
+    "tos_cek": "2026-12-30T14:45:00+08:00",
+    "tos_snapshot": "2026-12-30T14:45:00+08:00",
+    "website_live": "2026-12-30T14:46:00+08:00"
   }
 }
