@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-31T14:50:00+08:00",
+  "diperbarui_pada": "2026-12-31T15:10:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -9,10 +9,10 @@
       "sumber": "INTAN DAYA 4 departed 31 Des 14.50 WITA\nSisa muat Working cek 13.20: 34/48\nPULAU LAYANG / ICON CORINTUS"
     },
     {
-      "isi": "Group B Shift 1 Pertama 31 Des\n08.00–16.00 • 81 personel\nDrive tepat 1 file",
+      "isi": "Group B Shift 1 Pertama 31 Des\n08.00–16.00 • 81 personel\nHT 24 tidak dobel • Drive tepat 1",
       "nama": "Manning",
-      "status": "hijau",
-      "sumber": "File kiriman Rendy 31 Des\nSudah terupload Drive"
+      "status": "kuning",
+      "sumber": "File nama Group C Shift 2 kiriman Rendy\nIsi dokumen Group B Shift 1, sudah di Drive"
     },
     {
       "isi": "Pagi 31 Des update 08.54\nFile Rendy BA_MAP_311226_pagi.pdf\nETC Working dari lapangan Rendy",
@@ -61,7 +61,7 @@
   },
   "ringkasan": "88 kapal • 45.332 box • 53.934 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 31 Desember 2026 • 14.50 WITA • TPK Banjarmasin",
+  "subjudul": "Kamis, 31 Desember 2026 • 15.10 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
