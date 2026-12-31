@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2027-01-01T00:27:00+08:00",
+  "diperbarui_pada": "2027-01-01T00:50:28+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "90 kapal • 46.659 box\n55.421 TEU • UC gabung\nICON CORINTUS masuk Desember, ATD kosong\nWorking: LUMOSO sisa DS 115 • YOR 52,16% 21.24",
+      "isi": "90 kapal • 46.659 box\n55.421 TEU • UC gabung\nICON CORINTUS ATD 31 Des 22.35\nWorking: LUMOSO sisa DS 115 • YOR 52,16% 21.24",
       "nama": "TOS",
       "status": "kuning",
-      "sumber": "Snapshot TOS 21.15–21.28 WITA\nICON ATD kosong, ETD bukan ATD"
+      "sumber": "Operation Report TOS ICON 31 Des\nICON masuk Desember, jangan Januari"
     },
     {
       "isi": "Group D Shift 3 Pertama 1 Jan\n00.00–08.00 • 81 personel\n18 penugasan HT • 14 HT tidak dobel",
@@ -30,10 +30,10 @@
       "isi": "71 CONFIRMED • 16 FINALIZED\n0 DRAFT • total tercatat 87\nINTAN+PULAU+ICON belum RBM • Ekspor 83",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 21.17 WITA\nICON ATD kosong, menunggu RBM"
+      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 21.17 WITA\nICON menunggu RBM"
     },
     {
-      "isi": "90 kapal • 46.659 box\n55.421 TEU • ICON masuk Desember, ATD kosong\nJan–Des 601.413,5 TEU • 101,9% RKAP\nPublish dua repo, live org tampil 90",
+      "isi": "90 kapal • 46.659 box\n55.421 TEU • ICON ATD 22.35\nJan–Des 601.413,5 TEU • 101,9% RKAP\nDetail .xlsm 90 kapal Drive",
       "nama": "Website",
       "status": "kuning",
       "sumber": "Commit 6a38b16 / 84f71a2 • cache sw v296\nLive org terverifikasi 22.43 WITA\niPhone dicek terpisah"
@@ -45,10 +45,10 @@
       "sumber": "Mode audit semua asisten"
     },
     {
-      "isi": "ICON CORINTUS ATD kosong\nLUMOSO BAHAGIA masih Working sisa DS 115\nDesember 90 kapal belum final, cek sesudah 24.00",
+      "isi": "ICON CORINTUS selesai ATD 22.35\nLUMOSO BAHAGIA masih Working sisa DS 115\nDesember 90 kapal final B/M",
       "nama": "Peringatan",
       "status": "kuning",
-      "sumber": "Keputusan masuk Desember versi 90\nATD ICON menunggu TOS/Operation Report"
+      "sumber": "Operation Report TOS 31 Des 2026\nICON jangan dihitung Januari"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -61,7 +61,7 @@
   },
   "ringkasan": "90 kapal • 46.659 box • 55.421 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 1 Januari 2027 • 00.27 WITA • TPK Banjarmasin",
+  "subjudul": "Jumat, 1 Januari 2027 • 00.50 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
