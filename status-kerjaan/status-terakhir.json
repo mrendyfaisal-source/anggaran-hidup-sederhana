@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-31T07:17:00+08:00",
+  "diperbarui_pada": "2026-12-31T09:18:15+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -21,10 +21,10 @@
       "sumber": "Drive tepat 1 file tanpa dobel\nBA_MAP_301226_sore.pdf\nEdisi 31 Des belum masuk"
     },
     {
-      "isi": "30 Des rapat 10.00\nPeserta Manning C Shift 1 Kedua\nIT TEAM • HSSE ALL TEAM\nExcel + PDF Drive tepat 1+1",
+      "isi": "31 Des rapat 10.00\nPeserta belum terkonfirmasi\nManning shift rapat belum masuk\nExcel + PDF Drive tepat 1+1",
       "nama": "Daily Meeting",
-      "status": "hijau",
-      "sumber": "BA MAP sore 29 update 16.49\nTOS 01.34 • alat 07.55 Ready47\nPDF 3 halaman QA visual lolos"
+      "status": "kuning",
+      "sumber": "BA MAP sore 30 update 16.11\nTOS 05.20 • alat 30/12 11.01\nPDF 3 halaman QA visual lolos"
     },
     {
       "isi": "72 CONFIRMED • 10 FINALIZED\n0 DRAFT • 4 kosong\nSPIL RUMI, TANTO SEHAT, INTAN 88\nMERATUS BJ605S • total 86",
@@ -61,13 +61,13 @@
   },
   "ringkasan": "86 kapal • 45.029 box • 53.562 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "merah",
-  "subjudul": "Kamis, 31 Desember 2026 • 07.17 WITA • TPK Banjarmasin",
+  "subjudul": "Kamis, 31 Desember 2026 • 09.18 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
     "ba_map_cek": "2026-12-31T05:15:00+08:00",
     "ba_map_update": "2026-12-30T16:11:00+08:00",
-    "daily_meeting_cek": "2026-12-30T11:17:00+08:00",
+    "daily_meeting_cek": "2026-12-31T09:05:00+08:00",
     "manning_cek": "2026-12-31T05:15:00+08:00",
     "manning_masuk": "2026-12-30T14:15:00+08:00",
     "rbm_cek": "2026-12-31T01:59:00+08:00",
