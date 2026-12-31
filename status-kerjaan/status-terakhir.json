@@ -1,9 +1,9 @@
 {
-  "diperbarui_pada": "2027-01-01T01:45:00+08:00",
+  "diperbarui_pada": "2027-01-01T06:10:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "90 kapal • 46.659 box\n55.421 TEU • UC gabung\nICON CORINTUS ATD 31 Des 22.35\nYOR 52,92% • 6.301/11.907 TEU 01.32",
+      "isi": "90 kapal • 46.659 box\n55.421 TEU • UC gabung\nICON CORINTUS ATD 31 Des 22.35\nYOR 52,92% • 6.301/11.907 TEU 01.32\nDwelling Des final 3,585 hari • n=46.266",
       "nama": "TOS",
       "status": "kuning",
       "sumber": "Operation Report TOS ICON 31 Des\nICON masuk Desember, jangan Januari"
@@ -33,16 +33,16 @@
       "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 21.17 WITA\nICON menunggu RBM"
     },
     {
-      "isi": "90 kapal • 46.659 box\n55.421 TEU • ICON ATD 22.35\nJan–Des 601.413,5 TEU • 101,9% RKAP\nDetail .xlsm 90 kapal Drive",
+      "isi": "90 kapal • 46.659 box\n55.421 TEU • ICON ATD 22.35\nJan–Des 601.413,5 TEU • 101,9% RKAP\nDwelling Des final 3,585 hari",
       "nama": "Website",
       "status": "kuning",
-      "sumber": "Commit 6a38b16 / 84f71a2 • cache sw v296\nLive org terverifikasi 22.43 WITA\niPhone dicek terpisah"
+      "sumber": "Dwelling final publish 1 Jan 06.10 WITA\niPhone dicek terpisah"
     },
     {
-      "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • G Gemini 4 Carbon\nO GPT-6.3 Astra\nAudit KIRA + C + G + O",
+      "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • O GPT-6.3 Astra\nAudit KIRA + C + O",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "Mode audit semua asisten"
+      "sumber": "Mode audit, G stop sementara"
     },
     {
       "isi": "ICON CORINTUS selesai ATD 22.35\nLUMOSO BAHAGIA masih Working sisa DS 115\nDesember 90 kapal final B/M",
@@ -61,7 +61,7 @@
   },
   "ringkasan": "90 kapal • 46.659 box • 55.421 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 1 Januari 2027 • 01.45 WITA • TPK Banjarmasin",
+  "subjudul": "Jumat, 1 Januari 2027 • 06.10 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
@@ -74,6 +74,7 @@
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
     "tos_cek": "2027-01-01T01:32:00+08:00",
     "tos_snapshot": "2027-01-01T01:32:00+08:00",
-    "website_live": "2026-12-31T22:42:00+08:00"
+    "website_live": "2026-12-31T22:42:00+08:00",
+    "dwelling_cek": "2027-01-01T06:02:00+08:00"
   }
 }
