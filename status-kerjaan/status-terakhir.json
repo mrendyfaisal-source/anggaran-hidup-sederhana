@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-31T21:28:00+08:00",
+  "diperbarui_pada": "2026-12-31T22:42:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "89 kapal • 46.072 box\n54.727 TEU • UC gabung\nWorking: ICON sisa LD 9 • LUMOSO sisa DS 115\nYOR 52,16% pukul 21.24",
+      "isi": "90 kapal • 46.659 box\n55.421 TEU • UC gabung\nICON CORINTUS masuk Desember, ATD kosong\nWorking: LUMOSO sisa DS 115 • YOR 52,16% 21.24",
       "nama": "TOS",
       "status": "kuning",
-      "sumber": "Snapshot TOS 21.15–21.28 WITA\nTidak ada departed baru\nATD PULAU rekap 16.00 vs TOS 17.06"
+      "sumber": "Snapshot TOS 21.15–21.28 WITA\nICON ATD kosong, ETD bukan ATD"
     },
     {
       "isi": "Group C Shift 2 Pertama 31 Des\n16.00–24.00 • 81 personel\n24 penugasan HT • 21 HT tidak dobel",
@@ -27,16 +27,16 @@
       "sumber": "Manning Group B Shift 1\nHSSE ALL TEAM • IT TEAM"
     },
     {
-      "isi": "71 CONFIRMED • 16 FINALIZED\n0 DRAFT • total tercatat 87\nINTAN+PULAU belum RBM • Ekspor 83",
+      "isi": "71 CONFIRMED • 16 FINALIZED\n0 DRAFT • total tercatat 87\nINTAN+PULAU+ICON belum RBM • Ekspor 83",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 21.17 WITA\nPULAU LAYANG ATD 16.00, menunggu RBM"
+      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 21.17 WITA\nICON ATD kosong, menunggu RBM"
     },
     {
-      "isi": "89 kapal • 46.072 box\n54.727 TEU • Working ICON+LUMOSO\nYOR 52,16% 21.24 • Dwelling 3,59 hari\nPublish dua repo selesai",
+      "isi": "90 kapal • 46.659 box\n55.421 TEU • ICON masuk Desember, ATD kosong\nJan–Des 601.413,5 TEU • 101,9% RKAP\nPublish dua repo selesai, cek live",
       "nama": "Website",
       "status": "kuning",
-      "sumber": "Publish terverifikasi a78674e/46beba3\nLive crawl masih 17.18\npropagasi_pending"
+      "sumber": "Commit 6a38b16 / 84f71a2\nCache sw v296\nLive + iPhone dicek terpisah"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • O GPT-6.3 Astra\nG Gemini berhenti sementara\nAudit KIRA + C + O",
@@ -45,10 +45,10 @@
       "sumber": "Perintah Rendy 17.46 WITA\nG jangan dipakai kecuali disuruh"
     },
     {
-      "isi": "ICON CORINTUS sisa muat 9\nbisa selesai sebelum 24.00\nLUMOSO Working sisa DS 115, LD belum tampil\nDesember belum final, cek sesudah 24.00",
+      "isi": "ICON CORINTUS ATD kosong\nLUMOSO BAHAGIA masih Working sisa DS 115\nDesember 90 kapal belum final, cek sesudah 24.00",
       "nama": "Peringatan",
       "status": "kuning",
-      "sumber": "TOS 21.15–21.28 WITA\nBA MAP sore update 15.43 WITA"
+      "sumber": "Keputusan masuk Desember versi 90\nATD ICON menunggu TOS/Operation Report"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -59,9 +59,9 @@
     "kosong": 0,
     "total": 87
   },
-  "ringkasan": "89 kapal • 46.072 box • 54.727 TEU (UC gabung bongkar+muat)",
+  "ringkasan": "90 kapal • 46.659 box • 55.421 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 31 Desember 2026 • 21.28 WITA • TPK Banjarmasin",
+  "subjudul": "Kamis, 31 Desember 2026 • 22.42 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
@@ -74,6 +74,6 @@
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
     "tos_cek": "2026-12-31T21:28:00+08:00",
     "tos_snapshot": "2026-12-31T21:28:00+08:00",
-    "website_live": "2026-12-31T21:28:00+08:00"
+    "website_live": "2026-12-31T22:42:00+08:00"
   }
 }
