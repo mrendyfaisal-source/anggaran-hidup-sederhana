@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-31T13:15:00+08:00",
+  "diperbarui_pada": "2026-12-31T13:18:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -30,7 +30,7 @@
       "isi": "71 CONFIRMED • 16 FINALIZED\n0 DRAFT • 0 kosong • total 87\nEkspor Desember 83 baris\n12 voyage di ekspor belum CONFIRMED",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 11.17 WITA\nSelisih ekspor dicatat, belum dikoreksi"
+      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 13.17 WITA\nSelisih ekspor dicatat, belum dikoreksi"
     },
     {
       "isi": "87 kapal • 45.034 box\n53.567 TEU • Working 3\nRKAP 101,63% • YOR 54,77%\ndwelling 3,57",
@@ -61,7 +61,7 @@
   },
   "ringkasan": "87 kapal • 45.034 box • 53.567 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "merah",
-  "subjudul": "Kamis, 31 Desember 2026 • 13.15 WITA • TPK Banjarmasin",
+  "subjudul": "Kamis, 31 Desember 2026 • 13.18 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
@@ -70,7 +70,7 @@
     "daily_meeting_cek": "2026-12-31T09:05:00+08:00",
     "manning_cek": "2026-12-31T13:15:00+08:00",
     "manning_masuk": "2026-12-30T14:15:00+08:00",
-    "rbm_cek": "2026-12-31T11:17:00+08:00",
+    "rbm_cek": "2026-12-31T13:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
     "tos_cek": "2026-12-31T13:15:00+08:00",
     "tos_snapshot": "2026-12-31T09:20:00+08:00",
