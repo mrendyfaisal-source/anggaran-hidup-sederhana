@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2026-12-31T15:58:00+08:00",
+  "diperbarui_pada": "2026-12-31T16:09:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "88 kapal • 45.332 box\n53.934 TEU • UC gabung\nINTAN DAYA 4 ATD 14.50\nWorking 2: PULAU LAYANG, ICON CORINTUS",
+      "isi": "89 kapal • 46.072 box\n54.727 TEU • UC gabung\nPULAU LAYANG ATD 16.00\nWorking 1: ICON CORINTUS",
       "nama": "TOS",
       "status": "kuning",
-      "sumber": "INTAN DAYA 4 departed 31 Des 14.50 WITA\nSisa muat Working cek 13.20: 34/48\nPULAU LAYANG / ICON CORINTUS"
+      "sumber": "PULAU LAYANG departed 31 Des 16.00 WITA\nWorking tersisa ICON CORINTUS saja"
     },
     {
       "isi": "Group B Shift 1 Pertama 31 Des\n08.00–16.00 • 81 personel\nHT 24 tidak dobel • Drive tepat 1",
@@ -27,15 +27,15 @@
       "sumber": "Manning Group B Shift 1\nHSSE ALL TEAM • IT TEAM"
     },
     {
-      "isi": "71 CONFIRMED • 16 FINALIZED\n0 DRAFT • total tercatat 87\nINTAN DAYA 4 belum masuk RBM\nEkspor Desember 83 baris",
+      "isi": "71 CONFIRMED • 16 FINALIZED\n0 DRAFT • total tercatat 87\nINTAN DAYA 4 + PULAU LAYANG\nbelum masuk RBM • Ekspor 83 baris",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 15.17 WITA\nINTAN DAYA 4 ATD 14.50, menunggu RBM"
+      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 15.17 WITA\nPULAU LAYANG ATD 16.00, menunggu RBM"
     },
     {
-      "isi": "Live 88 kapal • 45.332 box\n53.934 TEU • INTAN ATD 14.50\nJadwal BA sore 15.43 di papan",
+      "isi": "Live 88 kapal • 45.332 box\n53.934 TEU • INTAN ATD 14.50\nMenunggu update 89 kapal\nPULAU LAYANG ATD 16.00",
       "nama": "Website",
-      "status": "hijau",
+      "status": "kuning",
       "sumber": "Website live terverifikasi 88\nBA MAP sore update 15.43"
     },
     {
@@ -45,10 +45,10 @@
       "sumber": "G aktif lagi 13.30 WITA\nKonteks G seperlunya"
     },
     {
-      "isi": "PULAU LAYANG ETC BA 15.39\nICON CORINTUS ETC BA 19.39\nLUMOSO BAHAGIA ETB 16.30\nBeda ETC lapangan pagi, cek ATD",
+      "isi": "PULAU LAYANG ATD 16.00\nICON CORINTUS ETC BA 19.39\nLUMOSO BAHAGIA ETB 16.30\nWorking ICON CORINTUS saja",
       "nama": "Peringatan",
       "status": "kuning",
-      "sumber": "BA MAP sore update 15.43 WITA\nETC lapangan pagi 20.00/21.00"
+      "sumber": "BA MAP sore update 15.43 WITA\nPULAU LAYANG departed 16.00 WITA"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -59,9 +59,9 @@
     "kosong": 0,
     "total": 87
   },
-  "ringkasan": "88 kapal • 45.332 box • 53.934 TEU (UC gabung bongkar+muat)",
+  "ringkasan": "89 kapal • 46.072 box • 54.727 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 31 Desember 2026 • 15.58 WITA • TPK Banjarmasin",
+  "subjudul": "Kamis, 31 Desember 2026 • 16.09 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
@@ -72,7 +72,7 @@
     "manning_masuk": "2026-12-31T15:09:13+08:00",
     "rbm_cek": "2026-12-31T15:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
-    "tos_cek": "2026-12-31T14:50:00+08:00",
+    "tos_cek": "2026-12-31T16:00:00+08:00",
     "tos_snapshot": "2026-12-31T13:20:00+08:00",
     "website_live": "2026-12-31T11:53:00+08:00"
   }
