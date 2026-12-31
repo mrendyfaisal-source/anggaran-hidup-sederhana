@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-31T22:42:00+08:00",
+  "diperbarui_pada": "2027-01-01T00:27:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -9,10 +9,10 @@
       "sumber": "Snapshot TOS 21.15–21.28 WITA\nICON ATD kosong, ETD bukan ATD"
     },
     {
-      "isi": "Group C Shift 2 Pertama 31 Des\n16.00–24.00 • 81 personel\n24 penugasan HT • 21 HT tidak dobel",
+      "isi": "Group D Shift 3 Pertama 1 Jan\n00.00–08.00 • 81 personel\n18 penugasan HT • 14 HT tidak dobel",
       "nama": "Manning",
       "status": "hijau",
-      "sumber": "Isi dokumen sesuai nama file\nHT 03, 21, 24 dobel B2–B3 • Drive tepat 1"
+      "sumber": "HT 03, 14, 21, 24 dobel B2–B3 • Drive tepat 1"
     },
     {
       "isi": "Sore 31 Des update 15.43\nLUMOSO BAHAGIA ETB 16.30 B4\nGALATIA ETB 01/02.00 • CILEGON 01/12.00",
@@ -39,10 +39,10 @@
       "sumber": "Commit 6a38b16 / 84f71a2 • cache sw v296\nLive org terverifikasi 22.43 WITA\niPhone dicek terpisah"
     },
     {
-      "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • O GPT-6.3 Astra\nG Gemini berhenti sementara\nAudit KIRA + C + O",
+      "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • G Gemini 4 Carbon\nO GPT-6.3 Astra\nAudit KIRA + C + G + O",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "Perintah Rendy 17.46 WITA\nG jangan dipakai kecuali disuruh"
+      "sumber": "Mode audit semua asisten"
     },
     {
       "isi": "ICON CORINTUS ATD kosong\nLUMOSO BAHAGIA masih Working sisa DS 115\nDesember 90 kapal belum final, cek sesudah 24.00",
@@ -61,15 +61,15 @@
   },
   "ringkasan": "90 kapal • 46.659 box • 55.421 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 31 Desember 2026 • 22.42 WITA • TPK Banjarmasin",
+  "subjudul": "Jumat, 1 Januari 2027 • 00.27 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
     "ba_map_cek": "2026-12-31T15:58:00+08:00",
     "ba_map_update": "2026-12-31T15:43:00+08:00",
     "daily_meeting_cek": "2026-12-31T13:30:00+08:00",
-    "manning_cek": "2026-12-31T17:12:00+08:00",
-    "manning_masuk": "2026-12-31T17:11:38+08:00",
+    "manning_cek": "2027-01-01T00:27:00+08:00",
+    "manning_masuk": "2027-01-01T00:23:00+08:00",
     "rbm_cek": "2026-12-31T21:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
     "tos_cek": "2026-12-31T21:28:00+08:00",
