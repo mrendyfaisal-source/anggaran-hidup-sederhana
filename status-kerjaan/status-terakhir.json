@@ -1,9 +1,9 @@
 {
-  "diperbarui_pada": "2027-01-01T00:50:28+08:00",
+  "diperbarui_pada": "2027-01-01T01:45:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "90 kapal • 46.659 box\n55.421 TEU • UC gabung\nICON CORINTUS ATD 31 Des 22.35\nWorking: LUMOSO sisa DS 115 • YOR 52,16% 21.24",
+      "isi": "90 kapal • 46.659 box\n55.421 TEU • UC gabung\nICON CORINTUS ATD 31 Des 22.35\nYOR 52,92% • 6.301/11.907 TEU 01.32",
       "nama": "TOS",
       "status": "kuning",
       "sumber": "Operation Report TOS ICON 31 Des\nICON masuk Desember, jangan Januari"
@@ -61,7 +61,7 @@
   },
   "ringkasan": "90 kapal • 46.659 box • 55.421 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 1 Januari 2027 • 00.50 WITA • TPK Banjarmasin",
+  "subjudul": "Jumat, 1 Januari 2027 • 01.45 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
@@ -72,8 +72,8 @@
     "manning_masuk": "2027-01-01T00:23:00+08:00",
     "rbm_cek": "2026-12-31T21:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
-    "tos_cek": "2026-12-31T21:28:00+08:00",
-    "tos_snapshot": "2026-12-31T21:28:00+08:00",
+    "tos_cek": "2027-01-01T01:32:00+08:00",
+    "tos_snapshot": "2027-01-01T01:32:00+08:00",
     "website_live": "2026-12-31T22:42:00+08:00"
   }
 }
