@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-31T19:17:00+08:00",
+  "diperbarui_pada": "2026-12-31T21:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -30,7 +30,7 @@
       "isi": "71 CONFIRMED • 16 FINALIZED\n0 DRAFT • total tercatat 87\nINTAN+PULAU belum RBM • Ekspor 83",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 19.17 WITA\nPULAU LAYANG ATD 16.00, menunggu RBM"
+      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 21.17 WITA\nPULAU LAYANG ATD 16.00, menunggu RBM"
     },
     {
       "isi": "89 kapal • 46.072 box\n54.727 TEU • Working ICON\nYOR 51,52% 17.18\nPublish dua repo selesai",
@@ -61,7 +61,7 @@
   },
   "ringkasan": "89 kapal • 46.072 box • 54.727 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 31 Desember 2026 • 19.17 WITA • TPK Banjarmasin",
+  "subjudul": "Kamis, 31 Desember 2026 • 21.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
@@ -70,7 +70,7 @@
     "daily_meeting_cek": "2026-12-31T13:30:00+08:00",
     "manning_cek": "2026-12-31T17:12:00+08:00",
     "manning_masuk": "2026-12-31T17:11:38+08:00",
-    "rbm_cek": "2026-12-31T17:17:00+08:00",
+    "rbm_cek": "2026-12-31T21:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
     "tos_cek": "2026-12-31T17:21:00+08:00",
     "tos_snapshot": "2026-12-31T17:21:00+08:00",
