@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2026-12-31T15:10:00+08:00",
+  "diperbarui_pada": "2026-12-31T15:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -18,7 +18,7 @@
       "isi": "Pagi 31 Des update 08.54\nFile Rendy BA_MAP_311226_pagi.pdf\nETC Working dari lapangan Rendy",
       "nama": "BA MAP",
       "status": "hijau",
-      "sumber": "Drive cek ulang 13.15 WITA\nBelum ada edisi lebih baru"
+      "sumber": "Drive cek ulang 15.17 WITA\nBelum ada edisi lebih baru"
     },
     {
       "isi": "31 Des rapat 10.00\nPeserta persis Manning 31 Des\nExcel + PDF Drive tepat 1+1",
@@ -30,7 +30,7 @@
       "isi": "71 CONFIRMED • 16 FINALIZED\n0 DRAFT • total tercatat 87\nINTAN DAYA 4 belum masuk RBM\nEkspor Desember 83 baris",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 13.17 WITA\nINTAN DAYA 4 ATD 14.50, menunggu RBM"
+      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 15.17 WITA\nINTAN DAYA 4 ATD 14.50, menunggu RBM"
     },
     {
       "isi": "Staging 88 kapal • 45.332 box\n53.934 TEU • Working 2\nRKAP 101,69% • YOR 54,77%\ndwelling 3,57",
@@ -61,16 +61,16 @@
   },
   "ringkasan": "88 kapal • 45.332 box • 53.934 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "kuning",
-  "subjudul": "Kamis, 31 Desember 2026 • 15.10 WITA • TPK Banjarmasin",
+  "subjudul": "Kamis, 31 Desember 2026 • 15.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2026-12-30T13:17:00+08:00",
-    "ba_map_cek": "2026-12-31T13:15:00+08:00",
+    "ba_map_cek": "2026-12-31T15:17:00+08:00",
     "ba_map_update": "2026-12-31T08:54:00+08:00",
     "daily_meeting_cek": "2026-12-31T13:30:00+08:00",
-    "manning_cek": "2026-12-31T13:30:00+08:00",
-    "manning_masuk": "2026-12-30T14:15:00+08:00",
-    "rbm_cek": "2026-12-31T13:17:00+08:00",
+    "manning_cek": "2026-12-31T15:17:00+08:00",
+    "manning_masuk": "2026-12-31T15:09:13+08:00",
+    "rbm_cek": "2026-12-31T15:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
     "tos_cek": "2026-12-31T14:50:00+08:00",
     "tos_snapshot": "2026-12-31T13:20:00+08:00",
