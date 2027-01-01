@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2027-01-01T11:21:00+08:00",
+  "diperbarui_pada": "2027-01-01T13:18:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -18,7 +18,7 @@
       "isi": "Sore 31 Des update 15.43\nLUMOSO BAHAGIA ETB 16.30 B4\nGALATIA ETB 01/02.00 • CILEGON 01/12.00\nEdisi 1 Jan belum masuk Drive",
       "nama": "BA MAP",
       "status": "kuning",
-      "sumber": "File Rendy BA_MAP_311226_SORE.pdf\nCek Drive 11.17 WITA, umur 19,6 jam"
+      "sumber": "File Rendy BA_MAP_311226_SORE.pdf\nCek Drive 11.17 WITA, umur 21,6 jam pukul 13.17"
     },
     {
       "isi": "1 Jan rapat 10.00\nExcel + PDF tepat 1+1 di Drive\nPeserta Group B Shift 1 Kedua",
@@ -30,7 +30,7 @@
       "isi": "71 CONFIRMED • 19 FINALIZED\n0 DRAFT • 0 kosong • total 90\nEkspor 86 = 71 + 15 FINALIZED\n4 FINALIZED belum di ekspor",
       "nama": "RBM / Nota",
       "status": "hijau",
-      "sumber": "Monitoring RBM PRAYA 1 Jan\nCek lokal 11.17, Produksi 90 diperbarui"
+      "sumber": "Monitoring RBM PRAYA 1 Jan\nCek lokal 13.17, Produksi 90 diperbarui"
     },
     {
       "isi": "90 kapal • 46.659 box\n55.421 TEU • ICON ATD 22.35\nPanel Working 31 Des 21.15–21.28\nYOR website 52,16% • TOS 53,18%",
@@ -42,7 +42,7 @@
       "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • O GPT-6.3 Astra\nAudit KIRA + C + O",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C dan O merespons audit 11.20\nMode audit, G stop sementara"
+      "sumber": "C dan O merespons audit 13.18\nMode audit, G stop sementara"
     },
     {
       "isi": "GALATIA V ETD 09.40 sisa 540 box per 09.22\nStatus terkini belum dicek lagi\nBA MAP 1 Jan belum masuk, panel website basi\nDwelling Januari gagal ambil",
@@ -61,17 +61,17 @@
   },
   "ringkasan": "90 kapal • 46.659 box • 55.421 TEU (UC gabung bongkar+muat)",
   "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 1 Januari 2027 • 11.21 WITA • TPK Banjarmasin",
+  "subjudul": "Jumat, 1 Januari 2027 • 13.18 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
-    "asisten_cek": "2027-01-01T11:20:00+08:00",
+    "asisten_cek": "2027-01-01T13:18:00+08:00",
     "ba_map_cek": "2027-01-01T11:17:00+08:00",
     "ba_map_update": "2026-12-31T15:43:00+08:00",
     "daily_meeting_cek": "2027-01-01T10:10:00+08:00",
     "dwelling_cek": "2027-01-01T06:02:00+08:00",
     "manning_cek": "2027-01-01T10:10:00+08:00",
     "manning_masuk": "2027-01-01T05:25:00+08:00",
-    "rbm_cek": "2027-01-01T11:17:00+08:00",
+    "rbm_cek": "2027-01-01T13:17:00+08:00",
     "rbm_monitoring": "2027-01-01T10:15:00+08:00",
     "tos_cek": "2027-01-01T09:22:00+08:00",
     "tos_snapshot": "2027-01-01T09:22:00+08:00",
