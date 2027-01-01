@@ -1,24 +1,24 @@
 {
-  "diperbarui_pada": "2027-01-01T21:17:00+08:00",
+  "diperbarui_pada": "2027-01-02T01:32:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "Januari: 1 kapal • 452 box • 517 TEU\nWorking TOS 17.30 WITA\nGALATIA V sisa DS17 LD249 • BSH 31,524\nCILEGON B1 sisa DS158 LD337 • BSH 20,142\nYOR 56,53% • 6.731/11.907\nDwelling Januari 3,138 hari",
+      "isi": "Januari: 1 kapal • 452 box • 517 TEU\nWorking TOS 2 Jan 01.20–01.32 WITA\nGALATIA V B3 sisa LD65 • GBP 29,495\nCILEGON B1 sisa LD255 • GBP 26,032\nDERAJAT B4 sisa LD146 • GBP 20,870\nYOR 57,39% • 6.834/11.907\nDwelling Januari 3,299 hari n753",
       "nama": "TOS",
-      "status": "hijau",
-      "sumber": "Snapshot TOS 1 Jan 17.30 WITA\nBSH GBP TOS"
+      "status": "kuning",
+      "sumber": "Snapshot TOS 2 Jan 01.20–01.32 WITA\nGBP panel Vessel Productivity"
     },
     {
-      "isi": "Group C Shift 2 Kedua 1 Jan\n16.00–24.00 • 81 personel\nDrive Januari tepat 1 file shift ini\nMasuk 15.41 WITA, tidak dobel",
+      "isi": "Terakhir Group C Shift 2 Kedua 1 Jan\n16.00–24.00 • masuk Drive 15.41\nShift 3 2 Jan belum ada di Drive\nDicek 2 Jan 01.15 WITA",
       "nama": "Manning",
-      "status": "hijau",
-      "sumber": "Drive manning & deploy Januari\nCek langsung 17.21 WITA"
+      "status": "kuning",
+      "sumber": "Drive manning Januari\nCek langsung 01.15 WITA"
     },
     {
-      "isi": "1 Jan update 10.29 WITA\nCILEGON B1 ETB 12.00\nDERAJAT B4 ETB 18.00\nNEHEMIA B3 ETB 2 Jan 12.00\nEdisi sore belum masuk Drive",
+      "isi": "Terakhir 1 Jan update 10.29 WITA\nEdisi 2 Jan belum ada di Drive\nDicek 2 Jan 01.15 WITA",
       "nama": "BA MAP",
       "status": "kuning",
-      "sumber": "BA MAP 1 Jan 2027 di Drive\nUpdate 10.29, Drive dicek 21.17 WITA"
+      "sumber": "Drive BA MAP Januari\nCek 01.15 WITA"
     },
     {
       "isi": "1 Jan rapat 10.00\nExcel + PDF tepat 1+1 di Drive\nPeserta Group B Shift 1 Kedua",
@@ -33,22 +33,22 @@
       "sumber": "Monitoring RBM PRAYA 1 Jan\nCek lokal 21.17, hitungan sama"
     },
     {
-      "isi": "Januari 1 kapal • 452 box • 517 TEU\nRKAP 2027 menunggu\nWorking TOS 17.30 • YOR 56,53%\nDwelling Januari 3,138 hari\nArsip Des 90/46.659/55.421",
+      "isi": "Januari 1 kapal • 452 box • 517 TEU\nRKAP 2027 menunggu\nWorking/YOR/dwelling 2 Jan 01.32\nsedang dipublish, live belum terverifikasi\nArsip Des 90/46.659/55.421",
       "nama": "Website",
-      "status": "hijau",
-      "sumber": "Website direksi live dicek 19.18 WITA\nWorking TOS 17.30 tampil"
+      "status": "kuning",
+      "sumber": "Snapshot TOS 2 Jan 01.32 WITA\nPublish run ini"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • O GPT-6.3 Astra\nAudit KIRA + C + O",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C dan O merespons audit 21.18\nMode audit, G hemat/stop rutin"
+      "sumber": "C dan O merespons audit 01.45\nMode audit, G hemat"
     },
     {
-      "isi": "BA MAP edisi sore belum masuk Drive\nGALATIA V sisa 266 box, CILEGON 495 box\nSnapshot TOS 17.30 WITA\nDaily Report tetap stop",
+      "isi": "GALATIA ETD TOS lewat, sisa LD65\nDERAJAT ETD TOS 03.40 sisa LD146\nDERYA MAS ETB lewat belum ATB\nManning Shift3/BA MAP 2 Jan\nbelum ada di Drive per 01.15",
       "nama": "Peringatan",
       "status": "kuning",
-      "sumber": "Drive dicek 21.17, TOS 17.30 WITA"
+      "sumber": "TOS 2 Jan 01.32, Drive 01.15 WITA"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -61,21 +61,21 @@
   },
   "ringkasan": "Januari 2027: 1 kapal departed • 452 box • 517 TEU • RKAP 2027 menunggu",
   "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 1 Januari 2027 • 21.17 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 2 Januari 2027 • 01.32 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
-    "asisten_cek": "2027-01-01T21:18:00+08:00",
-    "ba_map_cek": "2027-01-01T21:17:00+08:00",
+    "asisten_cek": "2027-01-02T01:45:00+08:00",
+    "ba_map_cek": "2027-01-02T01:15:00+08:00",
     "ba_map_update": "2027-01-01T10:29:00+08:00",
     "daily_meeting_cek": "2027-01-01T10:10:00+08:00",
-    "dwelling_cek": "2027-01-01T17:30:00+08:00",
-    "manning_cek": "2027-01-01T17:21:00+08:00",
+    "dwelling_cek": "2027-01-02T01:28:00+08:00",
+    "manning_cek": "2027-01-02T01:15:00+08:00",
     "manning_masuk": "2027-01-01T15:41:37+08:00",
     "rbm_cek": "2027-01-01T21:17:00+08:00",
     "rbm_monitoring": "2027-01-01T10:15:00+08:00",
-    "tos_cek": "2027-01-01T17:40:00+08:00",
-    "tos_snapshot": "2027-01-01T17:30:00+08:00",
-    "website_live": "2027-01-01T19:18:00+08:00",
-    "website_cek": "2027-01-01T19:18:00+08:00"
+    "tos_cek": "2027-01-02T01:32:00+08:00",
+    "tos_snapshot": "2027-01-02T01:32:00+08:00",
+    "website_cek": "2027-01-02T01:32:00+08:00",
+    "website_live": "2027-01-01T19:18:00+08:00"
   }
 }
