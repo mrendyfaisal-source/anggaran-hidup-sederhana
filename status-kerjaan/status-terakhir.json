@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2027-01-01T17:40:00+08:00",
+  "diperbarui_pada": "2027-01-01T19:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -30,19 +30,19 @@
       "isi": "71 CONFIRMED • 19 FINALIZED\n0 DRAFT • 0 kosong • total 90\nEkspor 86 = 71 + 15 FINALIZED\n4 FINALIZED belum di ekspor",
       "nama": "RBM / Nota",
       "status": "hijau",
-      "sumber": "Monitoring RBM PRAYA 1 Jan\nCek lokal 17.17, hitungan sama"
+      "sumber": "Monitoring RBM PRAYA 1 Jan\nCek lokal 19.17, hitungan sama"
     },
     {
       "isi": "Januari 1 kapal • 452 box • 517 TEU\nRKAP 2027 menunggu\nWorking TOS 17.30 • YOR 56,53%\nDwelling Januari 3,138 hari\nArsip Des 90/46.659/55.421",
       "nama": "Website",
       "status": "hijau",
-      "sumber": "Publish organisasi + salinan\nVerifikasi live sesudah publish"
+      "sumber": "Website direksi live dicek 19.18 WITA\nWorking TOS 17.30 tampil"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • O GPT-6.3 Astra\nAudit KIRA + C + O",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C dan O merespons audit 17.22\nMode audit, G stop sementara"
+      "sumber": "C dan O merespons audit 19.18\nMode audit, G hemat/stop rutin"
     },
     {
       "isi": "GALATIA V sisa 266 box, CILEGON 495 box\nSnapshot TOS 17.30 WITA\nDaily Report tetap stop",
@@ -61,21 +61,21 @@
   },
   "ringkasan": "Januari 2027: 1 kapal departed • 452 box • 517 TEU • RKAP 2027 menunggu",
   "ringkasan_status": "hijau",
-  "subjudul": "Jumat, 1 Januari 2027 • 17.40 WITA • TPK Banjarmasin",
+  "subjudul": "Jumat, 1 Januari 2027 • 19.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
-    "asisten_cek": "2027-01-01T17:22:00+08:00",
+    "asisten_cek": "2027-01-01T19:18:00+08:00",
     "ba_map_cek": "2027-01-01T17:40:00+08:00",
     "ba_map_update": "2027-01-01T10:29:00+08:00",
     "daily_meeting_cek": "2027-01-01T10:10:00+08:00",
     "dwelling_cek": "2027-01-01T17:30:00+08:00",
     "manning_cek": "2027-01-01T17:21:00+08:00",
     "manning_masuk": "2027-01-01T15:41:37+08:00",
-    "rbm_cek": "2027-01-01T17:17:00+08:00",
+    "rbm_cek": "2027-01-01T19:17:00+08:00",
     "rbm_monitoring": "2027-01-01T10:15:00+08:00",
     "tos_cek": "2027-01-01T17:40:00+08:00",
     "tos_snapshot": "2027-01-01T17:30:00+08:00",
-    "website_live": "2027-01-01T07:19:00+08:00",
-    "website_cek": "2027-01-01T17:40:00+08:00"
+    "website_live": "2027-01-01T19:18:00+08:00",
+    "website_cek": "2027-01-01T19:18:00+08:00"
   }
 }
