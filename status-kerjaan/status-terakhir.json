@@ -1,12 +1,12 @@
 {
-  "diperbarui_pada": "2027-01-01T09:25:00+08:00",
+  "diperbarui_pada": "2027-01-01T09:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "90 kapal • 46.659 box\n55.421 TEU • UC gabung\nWorking LUMOSO sisa LD 18\nGALATIA V DS124/429 LD0/235\nYOR 53,18% • 6.332/11.907 09.22",
+      "isi": "90 kapal • 46.659 box\n55.421 TEU • UC gabung\nSnapshot terakhir 01.32, umur 7,8 jam\nYOR 52,92% • 6.301/11.907 TEU 01.32\nDwelling Des final 3,585 hari • n=46.266",
       "nama": "TOS",
-      "status": "hijau",
-      "sumber": "TOS cloud snapshot 09.16–09.22 WITA\nBelum ada departed Januari"
+      "status": "merah",
+      "sumber": "Alarm data basi 09.17 WITA\nTOS tidak dibuka pada run ini"
     },
     {
       "isi": "Group D Shift 3 Pertama 1 Jan\n00.00–08.00 • 81 personel\n18 penugasan HT • 14 HT tidak dobel",
@@ -42,13 +42,13 @@
       "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • O GPT-6.3 Astra\nAudit KIRA + C + O",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C dan O merespons audit 09.25\nMode audit, G stop sementara"
+      "sumber": "C dan O diperiksa audit 09.17\nMode audit, G stop sementara"
     },
     {
-      "isi": "GALATIA V ETD 09.40 sisa 540 box\nBA MAP edisi 1 Jan belum masuk\nDwelling Januari gagal ambil",
+      "isi": "Snapshot TOS 01.32 sudah 7,8 jam\nBA MAP edisi 1 Jan belum masuk\nLUMOSO BAHAGIA Working sisa DS 115",
       "nama": "Peringatan",
-      "status": "kuning",
-      "sumber": "TOS 09.22 + cek Drive 07.17 WITA\nDesember final jangan ditambah Januari"
+      "status": "merah",
+      "sumber": "Alarm + cek Drive 09.17 WITA\nICON jangan dihitung Januari"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -60,11 +60,11 @@
     "total": 90
   },
   "ringkasan": "90 kapal • 46.659 box • 55.421 TEU (UC gabung bongkar+muat)",
-  "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 1 Januari 2027 • 09.25 WITA • TPK Banjarmasin",
+  "ringkasan_status": "merah",
+  "subjudul": "Jumat, 1 Januari 2027 • 09.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
-    "asisten_cek": "2027-01-01T09:25:00+08:00",
+    "asisten_cek": "2027-01-01T09:17:00+08:00",
     "ba_map_cek": "2027-01-01T09:17:00+08:00",
     "ba_map_update": "2026-12-31T15:43:00+08:00",
     "daily_meeting_cek": "2027-01-01T09:17:00+08:00",
@@ -73,8 +73,8 @@
     "manning_masuk": "2027-01-01T00:23:00+08:00",
     "rbm_cek": "2027-01-01T09:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
-    "tos_cek": "2027-01-01T09:22:00+08:00",
-    "tos_snapshot": "2027-01-01T09:22:00+08:00",
+    "tos_cek": "2027-01-01T01:32:00+08:00",
+    "tos_snapshot": "2027-01-01T01:32:00+08:00",
     "website_live": "2027-01-01T07:19:00+08:00"
   }
 }
