@@ -3,10 +3,10 @@
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "Januari: 1 kapal • 452 box • 517 TEU\nLUMOSO BAHAGIA ATD 10.26\nGALATIA V sisa DS187 LD239\nYOR 54,04% • 6.435/11.907 13.20",
+      "isi": "Januari: 1 kapal • 452 box • 517 TEU\nLUMOSO BAHAGIA ATD 10.26\nGALATIA V sisa DS187 LD239\nYOR 55,81% • 6.645/11.907 15.33",
       "nama": "TOS",
       "status": "hijau",
-      "sumber": "TOS cloud user 103078 snapshot 13.15–13.26 WITA\nDesember final 90/46.659/55.421"
+      "sumber": "TOS 1 Jan 13.15 + YOR 15.33 WITA"
     },
     {
       "isi": "Group B Shift 1 Kedua 1 Jan\n08.00–16.00 • 81 personel\n20 penugasan HT • 20 HT tidak dobel",
@@ -33,10 +33,10 @@
       "sumber": "Monitoring RBM PRAYA 1 Jan\nCek lokal 15.17, Produksi 90 diperbarui"
     },
     {
-      "isi": "90 kapal • 46.659 box\n55.421 TEU • ICON ATD 22.35\nPanel Working 31 Des 21.15–21.28\nYOR website 52,16% • TOS 53,18%",
+      "isi": "Januari 1 kapal • 452 box • 517 TEU\nRKAP 2027 menunggu\nPanel GALATIA 13.15 • YOR 55,81% 15.33\nArsip Des 90/46.659/55.421",
       "nama": "Website",
       "status": "kuning",
-      "sumber": "Cek live 11.19 WITA, Desember final benar\nPanel belum sesudah TOS 09.22, alarm merah"
+      "sumber": "Website lokal Januari siap\nPublish live menunggu verifikasi"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • O GPT-6.3 Astra\nAudit KIRA + C + O",
@@ -45,10 +45,10 @@
       "sumber": "C dan O merespons audit 15.18\nMode audit, G stop sementara"
     },
     {
-      "isi": "GALATIA V ETD 09.40 lewat, sisa 426 box\nDERYA MAS & CILEGON ETB lewat, masih Planned\nRekap/Produksi/website Januari belum siap\nBA MAP 1 Jan belum masuk Drive",
+      "isi": "GALATIA V sisa 426 box snapshot 13.15\nLaporan Januari Drive siap\nSharePoint/OneDrive/website live cek\nDaily Report tetap stop",
       "nama": "Peringatan",
       "status": "kuning",
-      "sumber": "TOS 13.15–13.26 WITA + Drive 13.14 WITA\nDwelling Januari 2,571 hari n254 sementara"
+      "sumber": "Cek 1 Jan 17.00 WITA"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -59,9 +59,9 @@
     "kosong": 0,
     "total": 90
   },
-  "ringkasan": "90 kapal • 46.659 box • 55.421 TEU (UC gabung bongkar+muat)",
-  "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 1 Januari 2027 • 15.17 WITA • TPK Banjarmasin",
+  "ringkasan": "Januari 2027: 1 kapal departed • 452 box • 517 TEU • RKAP 2027 menunggu",
+  "ringkasan_status": "hijau",
+  "subjudul": "Jumat, 1 Januari 2027 • 17.00 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2027-01-01T15:18:00+08:00",
