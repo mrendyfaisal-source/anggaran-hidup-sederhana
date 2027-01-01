@@ -1,54 +1,54 @@
 {
-  "diperbarui_pada": "2027-01-01T06:10:00+08:00",
+  "diperbarui_pada": "2027-01-01T07:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "90 kapal • 46.659 box\n55.421 TEU • UC gabung\nICON CORINTUS ATD 31 Des 22.35\nYOR 52,92% • 6.301/11.907 TEU 01.32\nDwelling Des final 3,585 hari • n=46.266",
+      "isi": "90 kapal • 46.659 box\n55.421 TEU • UC gabung\nSnapshot terakhir 01.32, umur 5,8 jam\nYOR 52,92% • 6.301/11.907 TEU 01.32\nDwelling Des final 3,585 hari • n=46.266",
       "nama": "TOS",
-      "status": "kuning",
-      "sumber": "Operation Report TOS ICON 31 Des\nICON masuk Desember, jangan Januari"
+      "status": "merah",
+      "sumber": "Alarm data basi 07.17 WITA\nTOS tidak dibuka pada run ini"
     },
     {
       "isi": "Group D Shift 3 Pertama 1 Jan\n00.00–08.00 • 81 personel\n18 penugasan HT • 14 HT tidak dobel",
       "nama": "Manning",
       "status": "hijau",
-      "sumber": "HT 03, 14, 21, 24 dobel B2–B3 • Drive tepat 1"
+      "sumber": "Drive tepat 1, cek 07.17 WITA\nEdisi Shift 1 belum masuk Drive"
     },
     {
-      "isi": "Sore 31 Des update 15.43\nLUMOSO BAHAGIA ETB 16.30 B4\nGALATIA ETB 01/02.00 • CILEGON 01/12.00",
+      "isi": "Sore 31 Des update 15.43\nLUMOSO BAHAGIA ETB 16.30 B4\nGALATIA ETB 01/02.00 • CILEGON 01/12.00\nEdisi 1 Jan belum masuk Drive",
       "nama": "BA MAP",
-      "status": "hijau",
-      "sumber": "File Rendy BA_MAP_311226_SORE.pdf\nDrive tepat 1, infografis selesai"
+      "status": "kuning",
+      "sumber": "File Rendy BA_MAP_311226_SORE.pdf\nCek Drive 07.17 WITA, umur 15,6 jam"
     },
     {
-      "isi": "31 Des rapat 10.00\nPeserta persis Manning 31 Des\nExcel + PDF Drive tepat 1+1",
+      "isi": "1 Jan rapat 10.00 belum berlangsung\nFile hari ini belum ada di Drive\n31 Des Excel + PDF tepat 1+1",
       "nama": "Daily Meeting",
-      "status": "hijau",
-      "sumber": "Manning Group B Shift 1\nHSSE ALL TEAM • IT TEAM"
+      "status": "kuning",
+      "sumber": "Cek dobel Drive 07.17 WITA\nPeserta menunggu Manning Shift 1"
     },
     {
-      "isi": "71 CONFIRMED • 16 FINALIZED\n0 DRAFT • total tercatat 87\nINTAN+PULAU+ICON belum RBM • Ekspor 83",
+      "isi": "71 CONFIRMED • 16 FINALIZED\n0 DRAFT • 3 kosong • total 90\nINTAN+PULAU+ICON kosong\nEkspor 83, selisih 12 sama kemarin",
       "nama": "RBM / Nota",
       "status": "kuning",
-      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 21.17 WITA\nICON menunggu RBM"
+      "sumber": "Produksi + ekspor RBM lokal\nCek otomatis 07.17 WITA"
     },
     {
       "isi": "90 kapal • 46.659 box\n55.421 TEU • ICON ATD 22.35\nJan–Des 601.413,5 TEU • 101,9% RKAP\nDwelling Des final 3,585 hari",
       "nama": "Website",
-      "status": "kuning",
-      "sumber": "Dwelling final publish 1 Jan 06.10 WITA\niPhone dicek terpisah"
+      "status": "hijau",
+      "sumber": "Live terverifikasi 07.19 WITA\nTampil di iPhone belum dikonfirmasi"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • O GPT-6.3 Astra\nAudit KIRA + C + O",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "Mode audit, G stop sementara"
+      "sumber": "C dan O merespons audit 07.17\nMode audit, G stop sementara"
     },
     {
-      "isi": "ICON CORINTUS selesai ATD 22.35\nLUMOSO BAHAGIA masih Working sisa DS 115\nDesember 90 kapal final B/M",
+      "isi": "Snapshot TOS 01.32 sudah 5,8 jam\nBA MAP edisi 1 Jan belum masuk\nLUMOSO BAHAGIA Working sisa DS 115",
       "nama": "Peringatan",
-      "status": "kuning",
-      "sumber": "Operation Report TOS 31 Des 2026\nICON jangan dihitung Januari"
+      "status": "merah",
+      "sumber": "Alarm + cek Drive 07.17 WITA\nICON jangan dihitung Januari"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -56,25 +56,25 @@
     "confirmed": 71,
     "draft": 0,
     "finalized": 16,
-    "kosong": 0,
-    "total": 87
+    "kosong": 3,
+    "total": 90
   },
   "ringkasan": "90 kapal • 46.659 box • 55.421 TEU (UC gabung bongkar+muat)",
-  "ringkasan_status": "kuning",
-  "subjudul": "Jumat, 1 Januari 2027 • 06.10 WITA • TPK Banjarmasin",
+  "ringkasan_status": "merah",
+  "subjudul": "Jumat, 1 Januari 2027 • 07.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
-    "asisten_cek": "2026-12-30T13:17:00+08:00",
-    "ba_map_cek": "2026-12-31T15:58:00+08:00",
+    "asisten_cek": "2027-01-01T07:17:00+08:00",
+    "ba_map_cek": "2027-01-01T07:17:00+08:00",
     "ba_map_update": "2026-12-31T15:43:00+08:00",
-    "daily_meeting_cek": "2026-12-31T13:30:00+08:00",
-    "manning_cek": "2027-01-01T00:27:00+08:00",
+    "daily_meeting_cek": "2027-01-01T07:17:00+08:00",
+    "manning_cek": "2027-01-01T07:17:00+08:00",
     "manning_masuk": "2027-01-01T00:23:00+08:00",
-    "rbm_cek": "2026-12-31T21:17:00+08:00",
+    "rbm_cek": "2027-01-01T07:17:00+08:00",
     "rbm_monitoring": "2026-12-29T19:49:00+08:00",
     "tos_cek": "2027-01-01T01:32:00+08:00",
     "tos_snapshot": "2027-01-01T01:32:00+08:00",
-    "website_live": "2026-12-31T22:42:00+08:00",
+    "website_live": "2027-01-01T07:19:00+08:00",
     "dwelling_cek": "2027-01-01T06:02:00+08:00"
   }
 }
