@@ -1,9 +1,9 @@
 {
-  "diperbarui_pada": "2027-01-02T17:18:00+08:00",
+  "diperbarui_pada": "2027-01-02T17:30:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "Januari 4 kapal 2.061/2.394\nCILEGON ATD10.00 613/707\nNEHEMIA B3 Ready DIS12\nYOR52,43% dwelling3,138",
+      "isi": "Januari 4 kapal 2.061/2.394\nCILEGON ATD10.00 613/707\nNEHEMIA B3 Ready DIS12\nYOR52,43% dwelling3,138\nDERAJAT ATD terkoreksi 09.19",
       "nama": "TOS",
       "status": "hijau",
       "sumber": "Snapshot TOS 13.15–13.33\nBSH GBP TOS tidak tampil"
@@ -33,7 +33,7 @@
       "sumber": "Monitoring RBM PRAYA 1 Jan\nCek lokal 2 Jan 17.17, hitungan sama"
     },
     {
-      "isi": "Januari 4 kapal 2.061/2.394\nRKAP 2027 menunggu\nPublish dua repo selesai\nYOR52,43% snapshot 13.24",
+      "isi": "Januari 4 kapal 2.061/2.394\nRKAP 2027 menunggu\nPublish dua repo selesai\nKoreksi DERAJAT 09.19 live pending\nYOR52,43% snapshot 13.24",
       "nama": "Website",
       "status": "hijau",
       "sumber": "Live terverifikasi 15.18 WITA\nData snapshot TOS 13.15–13.33"
@@ -61,7 +61,7 @@
   },
   "ringkasan": "Januari 2027: 4 kapal • 2.061/2.394",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 2 Januari 2027 • 17.18 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 2 Januari 2027 • 17.30 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2027-01-02T17:18:00+08:00",
