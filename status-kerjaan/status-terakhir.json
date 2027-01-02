@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2027-01-02T11:17:00+08:00",
+  "diperbarui_pada": "2027-01-02T13:17:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -30,7 +30,7 @@
       "isi": "71 CONFIRMED • 19 FINALIZED\n0 DRAFT • 0 kosong • total 90\nEkspor 86 = 71 + 15 FINALIZED\n4 FINALIZED belum di ekspor",
       "nama": "RBM / Nota",
       "status": "hijau",
-      "sumber": "Monitoring RBM PRAYA 1 Jan\nCek lokal 2 Jan 11.17, hitungan sama"
+      "sumber": "Monitoring RBM PRAYA 1 Jan\nCek lokal 2 Jan 13.17, hitungan sama"
     },
     {
       "isi": "Januari 3 kapal 1.448/1.687\nRKAP 2027 menunggu\nLive terbukti 3 kapal DERAJAT\nYOR52,57% snapshot 09.24\nArsip Des 90/46.659/55.421",
@@ -61,7 +61,7 @@
   },
   "ringkasan": "Januari 2027: 3 kapal departed • 1.448 box • 1.687 TEU • RKAP 2027 menunggu",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 2 Januari 2027 • 11.17 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 2 Januari 2027 • 13.17 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2027-01-02T09:17:00+08:00",
@@ -71,7 +71,7 @@
     "dwelling_cek": "2027-01-02T09:29:00+08:00",
     "manning_cek": "2027-01-02T09:32:00+08:00",
     "manning_masuk": "2027-01-02T09:30:00+08:00",
-    "rbm_cek": "2027-01-02T11:17:00+08:00",
+    "rbm_cek": "2027-01-02T13:17:00+08:00",
     "rbm_monitoring": "2027-01-01T10:15:00+08:00",
     "tos_cek": "2027-01-02T09:29:00+08:00",
     "tos_snapshot": "2027-01-02T09:22:00+08:00",
