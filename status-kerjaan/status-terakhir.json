@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2027-01-02T21:27:00+08:00",
+  "diperbarui_pada": "2027-01-02T21:40:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -9,10 +9,10 @@
       "sumber": "Snapshot TOS 21.16–21.21\nBSH GBP TOS 36.027/29.319"
     },
     {
-      "isi": "Group B Shift 2 Pertama 2 Jan\n16.00–24.00 • 81 personel\nDrive tepat 1",
+      "isi": "Group B Shift 2 Pertama 2 Jan\n16.00–24.00 • 81 personel\nDrive PDF+JPG tepat 1+1",
       "nama": "Manning",
       "status": "hijau",
-      "sumber": "Upload Drive 17.23 WITA\nCek Drive 21.15 WITA"
+      "sumber": "File kiriman Rendy 21.38 WITA\nDrive Januari cek 21.39 WITA"
     },
     {
       "isi": "2 Jan malam update 20.12\nNEHEMIA B3 LUMOSO B1\nINTAN 17 B4 Drive tepat 1",
@@ -61,7 +61,7 @@
   },
   "ringkasan": "Januari 2027: 4 kapal • 2.061/2.394",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 2 Januari 2027 • 21.27 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 2 Januari 2027 • 21.40 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2027-01-02T21:27:00+08:00",
@@ -69,7 +69,7 @@
     "ba_map_update": "2027-01-02T20:12:00+08:00",
     "daily_meeting_cek": "2027-01-02T11:03:00+08:00",
     "dwelling_cek": "2027-01-02T21:21:00+08:00",
-    "manning_cek": "2027-01-02T21:15:00+08:00",
+    "manning_cek": "2027-01-02T21:39:00+08:00",
     "manning_masuk": "2027-01-02T17:23:00+08:00",
     "rbm_cek": "2027-01-02T21:17:00+08:00",
     "rbm_monitoring": "2027-01-01T10:15:00+08:00",
