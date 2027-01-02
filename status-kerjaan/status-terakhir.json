@@ -1,18 +1,18 @@
 {
-  "diperbarui_pada": "2027-01-02T21:17:00+08:00",
+  "diperbarui_pada": "2027-01-02T21:27:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
-      "isi": "Januari 4 kapal 2.061/2.394\nNEHEMIA B3 Working\nDS sisa 88 LD sisa 160\nYOR55,44% dwelling3,271",
+      "isi": "Januari 4 kapal 2.061/2.394\nNEHEMIA B3 DS0 LD sisa110\nLUMOSO B1 DS119 LD209\nYOR57,11% dwelling3,277",
       "nama": "TOS",
       "status": "hijau",
-      "sumber": "Snapshot TOS 17.17–17.23\nBSH GBP TOS 34.455"
+      "sumber": "Snapshot TOS 21.16–21.21\nBSH GBP TOS 36.027/29.319"
     },
     {
-      "isi": "Group A Shift 1 Pertama 2 Jan\n08.00–16.00 • 81 personel\nShift 2 belum masuk Drive",
+      "isi": "Group B Shift 2 Pertama 2 Jan\n16.00–24.00 • 81 personel\nDrive tepat 1",
       "nama": "Manning",
-      "status": "kuning",
-      "sumber": "File Rendy 09.30 WITA\nCek lokal 21.17, umur 11,8 jam"
+      "status": "hijau",
+      "sumber": "Upload Drive 17.23 WITA\nCek Drive 21.15 WITA"
     },
     {
       "isi": "2 Jan malam update 20.12\nNEHEMIA B3 LUMOSO B1\nINTAN 17 B4 Drive tepat 1",
@@ -33,22 +33,22 @@
       "sumber": "Monitoring RBM PRAYA 1 Jan\nCek lokal 2 Jan 21.17, hitungan sama"
     },
     {
-      "isi": "Januari 4 kapal 2.061/2.394\nRKAP 2027 menunggu\nPublish dua repo selesai\nYOR55,44% snapshot 17.21",
+      "isi": "Januari 4 kapal 2.061/2.394\nRKAP 2027 menunggu\nPublish dua repo selesai\nYOR57,11% snapshot 21.19",
       "nama": "Website",
       "status": "hijau",
-      "sumber": "Commit 652affb / 1e8ffe7\nData snapshot TOS 17.17–17.23"
+      "sumber": "Commit fbc9185 / 8f4a2a5\nData snapshot TOS 21.16–21.21"
     },
     {
       "isi": "KIRA — Muse Spark 1.3\nC Opus 5.6 • O GPT-6.3 Astra\nAudit KIRA + C + O",
       "nama": "Asisten",
       "status": "hijau",
-      "sumber": "C dan O merespons audit run 21.17\nMode audit, G hemat"
+      "sumber": "C dan O setuju audit run 21.14\nMode audit, G hemat"
     },
     {
-      "isi": "QC04 NEHEMIA/INTAN 17 bareng\nHT 15 dobel dua kapal\nBlok 3B 93,31% padat",
+      "isi": "QC04 NEHEMIA/INTAN 17 bareng\nHT 15 dobel dua kapal\nBlok 3B 95,72% padat",
       "nama": "Peringatan",
       "status": "kuning",
-      "sumber": "BA MAP malam 20.12\nTOS 17.17–17.23 WITA"
+      "sumber": "BA MAP malam 20.12\nTOS 21.16–21.21 WITA"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -61,21 +61,21 @@
   },
   "ringkasan": "Januari 2027: 4 kapal • 2.061/2.394",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 2 Januari 2027 • 21.17 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 2 Januari 2027 • 21.27 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
-    "asisten_cek": "2027-01-02T21:17:00+08:00",
-    "ba_map_cek": "2027-01-02T21:17:00+08:00",
+    "asisten_cek": "2027-01-02T21:27:00+08:00",
+    "ba_map_cek": "2027-01-02T21:15:00+08:00",
     "ba_map_update": "2027-01-02T20:12:00+08:00",
     "daily_meeting_cek": "2027-01-02T11:03:00+08:00",
-    "dwelling_cek": "2027-01-02T17:23:00+08:00",
-    "manning_cek": "2027-01-02T09:32:00+08:00",
-    "manning_masuk": "2027-01-02T09:30:00+08:00",
+    "dwelling_cek": "2027-01-02T21:21:00+08:00",
+    "manning_cek": "2027-01-02T21:15:00+08:00",
+    "manning_masuk": "2027-01-02T17:23:00+08:00",
     "rbm_cek": "2027-01-02T21:17:00+08:00",
     "rbm_monitoring": "2027-01-01T10:15:00+08:00",
-    "tos_cek": "2027-01-02T17:23:00+08:00",
-    "tos_snapshot": "2027-01-02T17:23:00+08:00",
-    "website_cek": "2027-01-02T19:18:00+08:00",
+    "tos_cek": "2027-01-02T21:21:00+08:00",
+    "tos_snapshot": "2027-01-02T21:21:00+08:00",
+    "website_cek": "2027-01-02T21:27:00+08:00",
     "website_live": "2027-01-02T19:18:00+08:00"
   }
 }
