@@ -158,22 +158,27 @@
   .step .ref-line{margin:10px 0 0;color:var(--muted);font-size:.84rem;font-weight:600}
 
   .counter{margin-top:16px;text-align:center}
-  .counter-pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-  .counter-pills span{
-    padding:8px 14px;border-radius:999px;background:var(--surface-2);
-    font-weight:700;font-size:.9rem;color:var(--muted);
+  .counter-pills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%}
+  .counter-pills>span{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    min-width:0;min-height:58px;box-sizing:border-box;padding:8px 4px;
+    border-radius:999px;background:var(--surface-2);
+    font-weight:700;color:var(--muted);text-align:center;
   }
-  .counter-pills span.active{background:var(--accent);color:var(--accent-ink)}
-  .counter-pills span.finished{background:var(--gold);color:#fff}
-  @media (prefers-color-scheme: dark){.counter-pills span.finished{color:#241a02}}
+  .counter-pills .pill-name{display:block;max-width:100%;font-size:clamp(10.5px,3.1vw,13px);line-height:1.25;white-space:nowrap}
+  .counter-pills .pill-count{display:block;font-size:13px;line-height:1.35;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .counter-pills>span.active{background:var(--accent);color:var(--accent-ink)}
+  .counter-pills>span.finished{background:var(--gold);color:#fff}
+  @media (prefers-color-scheme: dark){.counter-pills>span.finished{color:#241a02}}
   .tap{
-    display:block;width:100%;margin-top:14px;border:0;border-radius:20px;
+    display:block;width:100%;min-height:168px;box-sizing:border-box;margin-top:14px;border:0;border-radius:20px;
     background:var(--accent);color:var(--accent-ink);padding:20px 16px;
+    touch-action:manipulation;-webkit-tap-highlight-color:transparent;
   }
   .tap:active{transform:scale(.99)}
-  .tap .tap-name{display:block;font-size:1.25rem;font-weight:800}
-  .tap .tap-count{display:block;font-size:2.6rem;font-weight:800;line-height:1.2;margin-top:2px}
-  .tap .tap-hint{display:block;font-size:.9rem;font-weight:600;opacity:.85}
+  .tap .tap-name{display:block;min-height:1.5rem;font-size:1.25rem;font-weight:800;line-height:1.2}
+  .tap .tap-count{display:block;min-height:3.12rem;font-size:2.6rem;font-weight:800;line-height:1.2;margin-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .tap .tap-hint{display:block;min-height:1.35rem;font-size:.9rem;font-weight:600;line-height:1.5;opacity:.85}
   .tap.done-all{background:var(--gold);color:#fff}
   @media (prefers-color-scheme: dark){.tap.done-all{color:#241a02}}
   .reset{
@@ -185,8 +190,8 @@
   /* ---------- shalawat 10.000 ---------- */
   .shalawat-progress{height:12px;border-radius:999px;background:var(--surface-2);overflow:hidden;margin-top:16px}
   .shalawat-bar{height:100%;width:0;background:var(--gold);border-radius:999px;transition:width .2s ease}
-  .shalawat-sisa{margin:12px 0 0;text-align:center;color:var(--muted);font-weight:700;line-height:1.6}
-  .shalawat-tap{touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+  .shalawat-sisa{min-height:1.6em;margin:12px 0 0;text-align:center;color:var(--muted);font-weight:700;line-height:1.6;font-variant-numeric:tabular-nums}
+  .shalawat-tap{min-height:190px;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
   .shalawat-tap .tap-count{font-size:3.2rem}
 
   /* ---------- widget ---------- */
@@ -345,9 +350,9 @@
 
     <div class="counter">
       <div class="counter-pills" aria-hidden="true">
-        <span id="pill0" class="active">Subhanallah 0/33</span>
-        <span id="pill1">Alhamdulillah 0/33</span>
-        <span id="pill2">Allahu Akbar 0/33</span>
+        <span id="pill0" class="active"><span class="pill-name">Subhanallah</span><span class="pill-count">0/33</span></span>
+        <span id="pill1"><span class="pill-name">Alhamdulillah</span><span class="pill-count">0/33</span></span>
+        <span id="pill2"><span class="pill-name">Allahu Akbar</span><span class="pill-count">0/33</span></span>
       </div>
       <button type="button" class="tap" id="tapBtn" aria-label="Ketuk untuk menghitung dzikir">
         <span class="tap-name" id="tapName">Subhanallah</span>
@@ -450,7 +455,7 @@
   function renderCounter(){
     for (var i = 0; i < 3; i++){
       var pill = document.getElementById("pill" + i);
-      pill.textContent = names[i] + " " + counts[i] + "/33";
+      pill.querySelector(".pill-count").textContent = counts[i] + "/33";
       pill.className = counts[i] >= 33 ? "finished" : (i === current ? "active" : "");
     }
     if (current >= 3){
