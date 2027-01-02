@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2027-01-02T09:17:00+08:00",
+  "diperbarui_pada": "2027-01-02T09:33:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -9,10 +9,10 @@
       "sumber": "Snapshot TOS 2 Jan 05.18–05.35 WITA\nGBP panel Vessel Productivity"
     },
     {
-      "isi": "Terakhir Group C Shift 2 Kedua 1 Jan\n16.00–24.00 • masuk Drive 15.41\nShift 3 2 Jan belum ada di Drive\nDicek 2 Jan 07.18 WITA",
+      "isi": "Group A Shift 1 Pertama 2 Jan\n08.00–16.00 • 81 personel\nPDF + JPG tepat 1 di Drive",
       "nama": "Manning",
-      "status": "kuning",
-      "sumber": "Drive manning Januari\nCek langsung 07.18 WITA"
+      "status": "hijau",
+      "sumber": "File Rendy 09.30 WITA\nDrive terverifikasi 09.32"
     },
     {
       "isi": "Terakhir 1 Jan update 10.29 WITA\nEdisi 2 Jan belum ada di Drive\nDicek 2 Jan 07.18 WITA",
@@ -21,10 +21,10 @@
       "sumber": "Drive BA MAP Januari\nCek 07.18 WITA"
     },
     {
-      "isi": "2 Jan rapat 10.00\nExcel + PDF tepat 1+1 di Drive\nPeserta menunggu Manning shift rapat",
+      "isi": "2 Jan rapat 10.00 revisi Manning\nPeserta Group A Shift 1 Pertama\nExcel + PDF tepat 1+1 di Drive",
       "nama": "Daily Meeting",
-      "status": "kuning",
-      "sumber": "Drive tepat 1+1\nCek 09.02 WITA"
+      "status": "hijau",
+      "sumber": "Drive tepat 1+1\nCek 09.32 WITA"
     },
     {
       "isi": "71 CONFIRMED • 19 FINALIZED\n0 DRAFT • 0 kosong • total 90\nEkspor 86 = 71 + 15 FINALIZED\n4 FINALIZED belum di ekspor",
@@ -61,16 +61,16 @@
   },
   "ringkasan": "Januari 2027: 2 kapal departed • 1.152 box • 1.391 TEU • RKAP 2027 menunggu",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 2 Januari 2027 • 09.17 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 2 Januari 2027 • 09.33 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2027-01-02T09:17:00+08:00",
     "ba_map_cek": "2027-01-02T07:18:00+08:00",
     "ba_map_update": "2027-01-01T10:29:00+08:00",
-    "daily_meeting_cek": "2027-01-02T09:02:00+08:00",
+    "daily_meeting_cek": "2027-01-02T09:32:00+08:00",
     "dwelling_cek": "2027-01-02T05:31:00+08:00",
-    "manning_cek": "2027-01-02T07:18:00+08:00",
-    "manning_masuk": "2027-01-01T15:41:37+08:00",
+    "manning_cek": "2027-01-02T09:32:00+08:00",
+    "manning_masuk": "2027-01-02T09:30:00+08:00",
     "rbm_cek": "2027-01-02T09:17:00+08:00",
     "rbm_monitoring": "2027-01-01T10:15:00+08:00",
     "tos_cek": "2027-01-02T05:35:00+08:00",
