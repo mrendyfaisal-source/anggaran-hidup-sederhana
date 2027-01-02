@@ -15,10 +15,10 @@
       "sumber": "File Rendy 09.30 WITA\nDrive terverifikasi 09.32"
     },
     {
-      "isi": "Edisi 2 Jan update 09.57 WITA\nBOR 68% • 3 Jan 92%\nNEHEMIA 12.00 B3 • LUMOSO 18.00 B1\nHOKI 22.00 B4 • Drive tepat 1",
+      "isi": "Edisi 2 Jan update 10.43 WITA\nBOR 68% • 3 Jan 88%\nNEHEMIA 12.00 B3 • LUMOSO 18.00 B1\nHOKI 22.00 B4 • Drive tepat 1",
       "nama": "BA MAP",
       "status": "hijau",
-      "sumber": "BA_MAP_020127.PDF\nDrive terverifikasi 10.14 WITA"
+      "sumber": "BA_MAP_02012027_REVISI.PDF\nDrive terverifikasi 11.03 WITA"
     },
     {
       "isi": "2 Jan rapat 10.00 revisi BA MAP\nPeserta Group A Shift 1 Pertama\nExcel + PDF tepat 1+1 di Drive",
@@ -48,7 +48,7 @@
       "isi": "QC (04) NEHEMIA/HOKI bersamaan\nHT 15 dobel di dua kapal\nBlok 3C 94,42% hampir penuh",
       "nama": "Peringatan",
       "status": "kuning",
-      "sumber": "BA MAP 2 Jan 09.57\nTOS 09.16-09.25 WITA"
+      "sumber": "BA MAP 2 Jan 10.43\nTOS 09.16-09.25 WITA"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -65,9 +65,9 @@
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2027-01-02T09:17:00+08:00",
-    "ba_map_cek": "2027-01-02T10:14:00+08:00",
-    "ba_map_update": "2027-01-02T09:57:00+08:00",
-    "daily_meeting_cek": "2027-01-02T10:14:00+08:00",
+    "ba_map_cek": "2027-01-02T11:03:00+08:00",
+    "ba_map_update": "2027-01-02T10:43:00+08:00",
+    "daily_meeting_cek": "2027-01-02T11:03:00+08:00",
     "dwelling_cek": "2027-01-02T09:29:00+08:00",
     "manning_cek": "2027-01-02T09:32:00+08:00",
     "manning_masuk": "2027-01-02T09:30:00+08:00",
