@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2027-01-02T09:59:00+08:00",
+  "diperbarui_pada": "2027-01-02T10:15:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -15,16 +15,16 @@
       "sumber": "File Rendy 09.30 WITA\nDrive terverifikasi 09.32"
     },
     {
-      "isi": "Terakhir 1 Jan update 10.29 WITA\nEdisi 2 Jan belum ada di Drive\nDicek 2 Jan 09.15 WITA",
+      "isi": "Edisi 2 Jan update 09.57 WITA\nBOR 68% • 3 Jan 92%\nNEHEMIA 12.00 B3 • LUMOSO 18.00 B1\nHOKI 22.00 B4 • Drive tepat 1",
       "nama": "BA MAP",
-      "status": "kuning",
-      "sumber": "Drive BA MAP Januari\nCek 09.15 WITA"
+      "status": "hijau",
+      "sumber": "BA_MAP_020127.PDF\nDrive terverifikasi 10.14 WITA"
     },
     {
-      "isi": "2 Jan rapat 10.00 revisi Manning\nPeserta Group A Shift 1 Pertama\nExcel + PDF tepat 1+1 di Drive",
+      "isi": "2 Jan rapat 10.00 revisi BA MAP\nPeserta Group A Shift 1 Pertama\nExcel + PDF tepat 1+1 di Drive",
       "nama": "Daily Meeting",
       "status": "hijau",
-      "sumber": "Drive tepat 1+1\nCek 09.32 WITA"
+      "sumber": "Drive tepat 1+1\nRevisi 10.14 WITA"
     },
     {
       "isi": "71 CONFIRMED • 19 FINALIZED\n0 DRAFT • 0 kosong • total 90\nEkspor 86 = 71 + 15 FINALIZED\n4 FINALIZED belum di ekspor",
@@ -45,10 +45,10 @@
       "sumber": "C dan O merespons audit 09.17\nMode audit, G hemat"
     },
     {
-      "isi": "DERYA MAS ETB lewat belum ATB\nBlok 3C 94,42% hampir penuh\nBA MAP 2 Jan belum di Drive\nper cek 09.15 WITA",
+      "isi": "QC (04) NEHEMIA/HOKI bersamaan\nHT 15 dobel di dua kapal\nBlok 3C 94,42% hampir penuh",
       "nama": "Peringatan",
       "status": "kuning",
-      "sumber": "TOS 2 Jan 09.16–09.25\nDrive cek 09.15 WITA"
+      "sumber": "BA MAP 2 Jan 09.57\nTOS 09.16-09.25 WITA"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -61,13 +61,13 @@
   },
   "ringkasan": "Januari 2027: 3 kapal departed • 1.448 box • 1.687 TEU • RKAP 2027 menunggu",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 2 Januari 2027 • 09.59 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 2 Januari 2027 • 10.15 WITA • TPK Banjarmasin",
   "sumber_data": {
     "alat_cek": "2026-12-30T07:55:00+08:00",
     "asisten_cek": "2027-01-02T09:17:00+08:00",
-    "ba_map_cek": "2027-01-02T09:15:00+08:00",
-    "ba_map_update": "2027-01-01T10:29:00+08:00",
-    "daily_meeting_cek": "2027-01-02T09:32:00+08:00",
+    "ba_map_cek": "2027-01-02T10:14:00+08:00",
+    "ba_map_update": "2027-01-02T09:57:00+08:00",
+    "daily_meeting_cek": "2027-01-02T10:14:00+08:00",
     "dwelling_cek": "2027-01-02T09:29:00+08:00",
     "manning_cek": "2027-01-02T09:32:00+08:00",
     "manning_masuk": "2027-01-02T09:30:00+08:00",
