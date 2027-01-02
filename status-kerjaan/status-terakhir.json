@@ -1,5 +1,5 @@
 {
-  "diperbarui_pada": "2027-01-02T21:40:00+08:00",
+  "diperbarui_pada": "2027-01-02T21:49:00+08:00",
   "judul": "Papan Status Kerjaan",
   "kartu": [
     {
@@ -45,10 +45,10 @@
       "sumber": "C dan O setuju audit run 21.14\nMode audit, G hemat"
     },
     {
-      "isi": "QC04 NEHEMIA/INTAN 17 bareng\nHT 15 dobel dua kapal\nBlok 3B 95,72% padat",
+      "isi": "Alat ready 47/54, breakdown 3\nRTG-11, HDT-09, HDT-11\nQC04 bareng, HT 15 dobel\nBlok 3B 95,72% padat",
       "nama": "Peringatan",
       "status": "kuning",
-      "sumber": "BA MAP malam 20.12\nTOS 21.16–21.21 WITA"
+      "sumber": "Laporan alat 2 Jan 2027 TOSNUS\nBA MAP malam 20.12, TOS 21.21"
     }
   ],
   "output": "Papan-Status-Kerjaan-2026-12-22-1005.png",
@@ -61,9 +61,9 @@
   },
   "ringkasan": "Januari 2027: 4 kapal • 2.061/2.394",
   "ringkasan_status": "kuning",
-  "subjudul": "Sabtu, 2 Januari 2027 • 21.40 WITA • TPK Banjarmasin",
+  "subjudul": "Sabtu, 2 Januari 2027 • 21.49 WITA • TPK Banjarmasin",
   "sumber_data": {
-    "alat_cek": "2026-12-30T07:55:00+08:00",
+    "alat_cek": "2027-01-02T21:47:00+08:00",
     "asisten_cek": "2027-01-02T21:27:00+08:00",
     "ba_map_cek": "2027-01-02T21:15:00+08:00",
     "ba_map_update": "2027-01-02T20:12:00+08:00",
