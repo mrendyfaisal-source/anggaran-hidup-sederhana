@@ -181,6 +181,14 @@
     color:var(--muted);border-radius:999px;padding:8px 18px;font-weight:700;font-size:.9rem;
   }
 
+
+  /* ---------- shalawat 10.000 ---------- */
+  .shalawat-progress{height:12px;border-radius:999px;background:var(--surface-2);overflow:hidden;margin-top:16px}
+  .shalawat-bar{height:100%;width:0;background:var(--gold);border-radius:999px;transition:width .2s ease}
+  .shalawat-sisa{margin:12px 0 0;text-align:center;color:var(--muted);font-weight:700;line-height:1.6}
+  .shalawat-tap{touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+  .shalawat-tap .tap-count{font-size:3.2rem}
+
   /* ---------- widget ---------- */
   .widget{display:none}
   html[data-hatch-view="widget"] .app{display:none}
@@ -277,6 +285,7 @@
   <nav class="jump" aria-label="Pilih bacaan">
     <a href="#sayyidul">Sayyidul Istighfar</a>
     <a href="#dzikir">Dzikir sesudah shalat</a>
+    <a href="#shalawat">Shalawat 10.000</a>
     <a href="#quran">Quran Online</a>
   </nav>
 
@@ -358,6 +367,28 @@
     <p class="ref-line">HR. Muslim no. 597</p>
   </section>
 
+
+
+  <!-- ===== Shalawat 10.000 ===== -->
+  <div class="section-head" id="shalawat">
+    <h2>Shalawat 10.000</h2>
+    <p>Target <b>10.000 kali hari ini</b>. Ketuk tombol besar tiap selesai satu shalawat. Hitungan tersimpan di HP ini dan mulai lagi dari nol besok.</p>
+  </div>
+  <section class="step" aria-label="Penghitung shalawat sepuluh ribu kali">
+    <p class="arab" lang="ar" dir="rtl">اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ</p>
+    <p class="latin-line">Allahumma shalli ‘alaa Muhammad wa ‘alaa aali Muhammad.</p>
+    <p class="arti-line">Ya Allah, limpahkan shalawat kepada Muhammad dan keluarga Muhammad.</p>
+    <div class="counter">
+      <button type="button" class="tap shalawat-tap" id="shalawatBtn" aria-label="Ketuk untuk menghitung shalawat">
+        <span class="tap-name" id="shalawatName">Shalawat hari ini</span>
+        <span class="tap-count" id="shalawatCount">0 / 10.000</span>
+        <span class="tap-hint" id="shalawatHint">Ketuk tiap selesai satu shalawat</span>
+      </button>
+      <div class="shalawat-progress" aria-hidden="true"><div class="shalawat-bar" id="shalawatBar"></div></div>
+      <p class="shalawat-sisa" id="shalawatSisa">Sisa 10.000 lagi</p>
+      <button type="button" class="reset" id="shalawatReset">Ulangi dari nol</button>
+    </div>
+  </section>
 
   <!-- ===== Quran Online ===== -->
   <div class="section-head" id="quran">
@@ -447,6 +478,88 @@
     counts = [0, 0, 0]; current = 0; renderCounter();
   });
   renderCounter();
+  // Penghitung shalawat target 10.000 per hari, tersimpan di HP (localStorage)
+  (function(){
+    var TARGET = 10000;
+    var KEY = "shalawat-10000";
+    var btn = document.getElementById("shalawatBtn");
+    var nameEl = document.getElementById("shalawatName");
+    var countEl = document.getElementById("shalawatCount");
+    var hintEl = document.getElementById("shalawatHint");
+    var sisaEl = document.getElementById("shalawatSisa");
+    var barEl = document.getElementById("shalawatBar");
+    if (!btn) return;
+    function today(){
+      var d = new Date();
+      function pad(n){ return (n < 10 ? "0" : "") + n; }
+      return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+    }
+    function load(){
+      try {
+        var raw = localStorage.getItem(KEY);
+        if (!raw) return {tanggal: today(), count: 0};
+        var data = JSON.parse(raw);
+        var count = Math.floor(Number(data && data.count));
+        if (!data || data.tanggal !== today() || !isFinite(count) || count < 0) {
+          return {tanggal: today(), count: 0};
+        }
+        return {tanggal: data.tanggal, count: Math.min(count, TARGET)};
+      } catch(e) {
+        return {tanggal: today(), count: 0};
+      }
+    }
+    function save(state){
+      try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {}
+    }
+    function fmt(n){ return n.toLocaleString("id-ID"); }
+    var state = load();
+    save(state);
+    function render(){
+      var sisa = TARGET - state.count;
+      countEl.textContent = fmt(state.count) + " / " + fmt(TARGET);
+      barEl.style.width = (state.count / TARGET * 100) + "%";
+      if (state.count >= TARGET) {
+        btn.classList.add("done-all");
+        nameEl.textContent = "Alhamdulillah, target tercapai";
+        hintEl.textContent = "10.000 shalawat hari ini selesai";
+        sisaEl.textContent = "Sisa 0 — target hari ini tercapai";
+      } else {
+        btn.classList.remove("done-all");
+        nameEl.textContent = "Shalawat hari ini";
+        hintEl.textContent = "Ketuk tiap selesai satu shalawat";
+        sisaEl.textContent = "Sisa " + fmt(sisa) + " lagi";
+      }
+    }
+    function refreshDay(){
+      if (state.tanggal !== today()) {
+        state = {tanggal: today(), count: 0};
+        save(state);
+        render();
+      }
+    }
+    btn.addEventListener("click", function(){
+      refreshDay();
+      state = load();
+      if (state.count >= TARGET) { render(); return; }
+      state.count = Math.min(state.count + 1, TARGET);
+      save(state);
+      render();
+      if (state.count >= TARGET && navigator.vibrate) navigator.vibrate([80, 60, 80]);
+    });
+    document.getElementById("shalawatReset").addEventListener("click", function(){
+      if (!confirm("Ulangi hitungan shalawat hari ini dari nol?")) return;
+      state = {tanggal: today(), count: 0};
+      save(state);
+      render();
+    });
+    document.addEventListener("visibilitychange", function(){
+      if (!document.hidden) { refreshDay(); state = load(); render(); }
+    });
+    window.addEventListener("storage", function(e){
+      if (e.key === KEY) { state = load(); render(); }
+    });
+    render();
+  })();
 })();
 </script>
 
